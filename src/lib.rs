@@ -727,8 +727,12 @@ impl Controller {
             // Staged descent with a long settle at the release height so the
             // hanging pen (a ~117 mm pendulum) stops swinging before it is let
             // go -- the dominant cause of off-center landings and lean.
-            for &(d, z, g) in &[(-60., 230., 5.), (0., 230., 5.), (0., 185., 5.), (0., 145., 5.), (0., 145., 5.), (0., 145., 28.), (0., 200., 28.), (-70., 200., 28.)] {
-                if !self.move_ik(i, tx_ + d * ux, ty_ + d * uy, z, 10., g, 0.0, 30) { return; }
+            for &(d, z, g, h) in &[
+                (-60., 230., 5., 30), (0., 230., 5., 160), (0., 185., 5., 30),
+                (0., 145., 5., 30), (0., 145., 5., 30), (0., 145., 28., 30),
+                (0., 200., 28., 30), (-70., 200., 28., 30),
+            ] {
+                if !self.move_ik(i, tx_ + d * ux, ty_ + d * uy, z, 10., g, 0.0, h) { return; }
             }
             if !self.park_arm(i, 20) { return; }
         }
