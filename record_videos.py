@@ -105,7 +105,7 @@ def main() -> int:
     ap.add_argument("--task", choices=TASKS, default=None)
     ap.add_argument("--width", type=int, default=640)
     ap.add_argument("--height", type=int, default=480)
-    ap.add_argument("--every", type=int, default=2, help="capture every N sim steps")
+    ap.add_argument("--every", type=int, default=10, help="capture every N sim steps (10 => 2x slow-motion at 25 fps)")
     ap.add_argument("--fps", type=int, default=25)
     args = ap.parse_args()
 
