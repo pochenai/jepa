@@ -1,0 +1,1000 @@
+{"task": "marker_insertion", "seed": 6772125223518560331, "offsets": {"marker": [-0.296503, -0.591566], "holder": [0.152214, 0.817469]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1487100923535146356, "offsets": {"marker": [-0.774732, -0.752189], "holder": [0.974173, 0.230771]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4793343741080802267, "offsets": {"marker": [0.771634, -0.92654], "holder": [0.546499, -0.697642]}, "regime": "standard"}
+{"task": "jepa", "seed": 7377283296707701545, "offsets": {"J": [-0.242703, 0.410382], "E": [-0.253307, -0.043166], "P": [0.984166, -0.180756], "A": [-0.231834, -0.218248]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1431954743482193904, "offsets": {"cube": [-0.733623, -0.311632]}, "regime": "standard"}
+{"task": "jepa", "seed": 5217714957426804452, "offsets": {"J": [0.620405, 0.250861], "E": [-0.248841, -0.253799], "P": [-0.190759, 0.216124], "A": [-0.292309, -0.370317]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7413846572819901406, "offsets": {"case": [0.817624, 0.653479], "target": [0.475843, 0.951404]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8595866621385605179, "offsets": {"cube": [0.483379, -0.766294]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2176420577579723046, "offsets": {"cube": [0.309068, 0.474554]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 320767767317586156, "offsets": {"case": [-0.528115, -0.924619], "target": [-0.52543, 0.023023]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2820442615013379750, "offsets": {"case": [-0.702262, -0.28316], "target": [-0.977235, -0.757006]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1937238158501669780, "offsets": {"marker": [0.146642, -0.40801], "holder": [-0.06007, -0.434899]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 780224488929097298, "offsets": {"marker": [-0.679707, -0.659907], "holder": [0.037377, -0.769116]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 779754069532570761, "offsets": {"cube": [-0.394381, 0.514662]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2478432714573723708, "offsets": {"J": [0.696231, -0.30935], "E": [-0.930515, -0.418203], "P": [-0.850873, -0.298646], "A": [0.639369, -0.43988]}, "perturbation": {"block": "J", "new_offset": [0.36839, 0.792647]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5972733601723350558, "offsets": {"case": [-0.077486, -0.613994], "target": [-0.193183, -0.949118]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4471916016905187053, "offsets": {"cube": [0.556256, -0.739235]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1246186893066495532, "offsets": {"J": [0.258011, -0.225324], "E": [0.580165, -0.7983], "P": [-0.313848, 0.094029], "A": [0.227254, 0.826789]}, "perturbation": {"block": "J", "new_offset": [0.951082, -0.049915]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4729377601912151903, "offsets": {"cube": [-0.303038, 0.926541]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1485771842193098049, "offsets": {"case": [0.065217, 0.291415], "target": [-0.444013, 0.702369]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1993381464441855926, "offsets": {"cube": [0.346894, 0.029882]}, "regime": "standard"}
+{"task": "jepa", "seed": 2646019319289792152, "offsets": {"J": [-0.177069, 0.803149], "E": [0.563973, -0.126045], "P": [-0.87778, 0.732761], "A": [0.860802, 0.43162]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 547504705551338370, "offsets": {"cube": [0.673112, 0.850131]}, "regime": "standard"}
+{"task": "jepa", "seed": 2378770120293246896, "offsets": {"J": [0.915188, 0.476812], "E": [-0.144692, -0.494929], "P": [-0.72249, 0.487672], "A": [0.195859, 0.788196]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1423542089799647959, "offsets": {"J": [0.177407, -0.647402], "E": [0.508684, -0.484047], "P": [-0.234934, -0.123297], "A": [0.861869, 0.722571]}, "perturbation": {"block": "A", "new_offset": [-0.607726, 0.076737]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6418696270939270050, "offsets": {"cube": [-0.919154, 0.726991]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3618233797158180433, "offsets": {"J": [0.674087, 0.549595], "E": [-0.644744, 0.958766], "P": [-0.714423, -0.021726], "A": [-0.655798, -0.986519]}, "perturbation": {"block": "E", "new_offset": [0.128278, -0.189388]}, "regime": "standard"}
+{"task": "jepa", "seed": 8368742636686338313, "offsets": {"J": [-0.784746, -0.991888], "E": [-0.346219, 0.365177], "P": [-0.424124, -0.637119], "A": [0.09187, 0.208515]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8711622491370134427, "offsets": {"cube": [0.891777, -0.324877]}, "regime": "standard"}
+{"task": "jepa", "seed": 8318746915614264096, "offsets": {"J": [-0.992073, 0.45461], "E": [-0.20762, 0.707], "P": [0.33856, 0.526034], "A": [0.772185, 0.251267]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6122969960811318970, "offsets": {"marker": [0.407748, -0.652319], "holder": [-0.821589, -0.676717]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2707384356004415967, "offsets": {"cube": [-0.10554, -0.136316]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2274097491137301514, "offsets": {"J": [0.412472, 0.426638], "E": [-0.964996, -0.36419], "P": [-0.149241, -0.005865], "A": [-0.653307, -0.258362]}, "perturbation": {"block": "P", "new_offset": [0.772115, -0.621911]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1878630726038164034, "offsets": {"J": [-0.555872, -0.540542], "E": [0.929463, -0.589541], "P": [-0.517248, -0.863141], "A": [0.92236, -0.364354]}, "perturbation": {"block": "E", "new_offset": [0.274755, 0.734798]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 159461886347470088, "offsets": {"marker": [0.889243, -0.594317], "holder": [-0.943509, -0.983613]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6413032332604616388, "offsets": {"cube": [0.587899, 0.116276]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7001303049154606658, "offsets": {"marker": [0.210843, -0.230595], "holder": [0.882806, 0.982659]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4130746561607980784, "offsets": {"case": [-0.907789, -0.747679], "target": [0.699754, 0.407753]}, "regime": "standard"}
+{"task": "jepa", "seed": 8961925699397376245, "offsets": {"J": [-0.71292, -0.616127], "E": [-0.766059, -0.906297], "P": [0.640077, 0.128281], "A": [-0.537825, 0.026235]}, "regime": "standard"}
+{"task": "jepa", "seed": 7042527629626820979, "offsets": {"J": [-0.347357, 0.509767], "E": [-0.327624, 0.041408], "P": [-0.397463, -0.64757], "A": [-0.826888, -0.683244]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8319033385387796961, "offsets": {"J": [-0.647614, -0.165154], "E": [0.285155, 0.106422], "P": [0.889224, 0.1563], "A": [-0.697, 0.61028]}, "perturbation": {"block": "E", "new_offset": [0.873582, -0.667922]}, "regime": "standard"}
+{"task": "jepa", "seed": 390442845226879182, "offsets": {"J": [-0.620661, 0.397628], "E": [0.982295, -0.391457], "P": [-0.295748, -0.374229], "A": [-0.840536, 0.719917]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4964883954812855349, "offsets": {"case": [0.604844, 0.295538], "target": [0.058715, 0.72265]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2274863775467815045, "offsets": {"J": [0.330943, -0.903522], "E": [-0.432765, 0.906441], "P": [0.999946, 0.010112], "A": [0.196613, -0.5976]}, "perturbation": {"block": "P", "new_offset": [0.438404, -0.495867]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2799915697828359060, "offsets": {"case": [0.35651, -0.550811], "target": [-0.66967, -0.18664]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1533569029658812767, "offsets": {"marker": [0.657344, -0.93429], "holder": [-0.729736, 0.47967]}, "regime": "standard"}
+{"task": "jepa", "seed": 8119066260830941438, "offsets": {"J": [0.347947, 0.18303], "E": [0.393445, -0.543114], "P": [0.259973, 0.498379], "A": [-0.853476, -0.269727]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3622887799640027875, "offsets": {"J": [0.866792, 0.53454], "E": [0.758102, 0.208657], "P": [-0.100222, 0.618196], "A": [-0.610105, 0.562553]}, "perturbation": {"block": "A", "new_offset": [-0.503464, -0.193633]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8282508441064592851, "offsets": {"case": [-0.201718, -0.100547], "target": [-0.338389, 0.652658]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4698292702654191754, "offsets": {"case": [-0.073032, 0.286188], "target": [-0.335686, 0.263428]}, "regime": "standard"}
+{"task": "jepa", "seed": 8170046288328172547, "offsets": {"J": [0.945677, -0.098364], "E": [-0.362201, 0.564903], "P": [-0.741677, 0.779657], "A": [-0.183781, -0.959069]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6032774863268144252, "offsets": {"J": [0.928928, -0.484938], "E": [-0.972879, 0.254305], "P": [0.797702, 0.819101], "A": [0.508013, 0.536243]}, "perturbation": {"block": "E", "new_offset": [0.155504, -0.332952]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8174177490784845180, "offsets": {"J": [0.640669, -0.310412], "E": [-0.008153, -0.25942], "P": [0.552739, -0.18734], "A": [0.038389, -0.797255]}, "perturbation": {"block": "J", "new_offset": [-0.188909, -0.161358]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 331871845299121003, "offsets": {"J": [-0.447787, -0.900747], "E": [-0.373857, 0.623536], "P": [-0.446264, -0.7342], "A": [-0.803301, -0.88754]}, "perturbation": {"block": "J", "new_offset": [0.445698, 0.124079]}, "regime": "standard"}
+{"task": "jepa", "seed": 260114069148540162, "offsets": {"J": [-0.885898, 0.764562], "E": [-0.099668, -0.701565], "P": [0.999842, 0.11808], "A": [-0.540017, 0.545969]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8637709320320707410, "offsets": {"marker": [0.935501, 0.22791], "holder": [-0.694269, 0.572901]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8622133183203675805, "offsets": {"case": [0.388046, 0.469667], "target": [-0.627044, 0.178972]}, "regime": "standard"}
+{"task": "jepa", "seed": 8727688965311189580, "offsets": {"J": [-0.042448, 0.484389], "E": [-0.041751, -0.621712], "P": [0.690213, 0.754529], "A": [0.934888, 0.655363]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 513295354569495228, "offsets": {"J": [-0.431704, 0.069995], "E": [0.119448, -0.93776], "P": [-0.133683, -0.155058], "A": [0.566144, -0.174334]}, "perturbation": {"block": "J", "new_offset": [0.492836, 0.662542]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 262695655437340444, "offsets": {"case": [0.585696, -0.918986], "target": [0.538582, 0.664691]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7194178123300337040, "offsets": {"J": [-0.975976, 0.510776], "E": [0.734122, -0.531458], "P": [0.212937, -0.02249], "A": [-0.796741, -0.331384]}, "perturbation": {"block": "P", "new_offset": [0.799174, -0.929843]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5908917356857115529, "offsets": {"marker": [-0.933884, -0.659381], "holder": [0.192086, -0.740985]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3178916812093011414, "offsets": {"cube": [-0.450691, -0.812193]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2360609192670829707, "offsets": {"J": [-0.058138, -0.024701], "E": [0.941331, 0.062783], "P": [-0.129801, -0.67137], "A": [-0.220132, 0.002414]}, "perturbation": {"block": "P", "new_offset": [-0.986319, -0.125278]}, "regime": "standard"}
+{"task": "jepa", "seed": 204984523916856865, "offsets": {"J": [-0.057639, 0.285794], "E": [-0.502081, 0.515239], "P": [0.866388, -0.28659], "A": [-0.298831, 0.536252]}, "regime": "standard"}
+{"task": "jepa", "seed": 2528236177940235850, "offsets": {"J": [-0.213885, -0.469235], "E": [0.915387, -0.357805], "P": [0.685552, -0.149445], "A": [0.64497, -0.842315]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 9096587795501258606, "offsets": {"marker": [0.689674, -0.048661], "holder": [-0.959855, 0.411322]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5903813037877033531, "offsets": {"J": [0.953175, -0.822431], "E": [0.436729, -0.81249], "P": [-0.954275, -0.794155], "A": [0.823543, 0.878768]}, "perturbation": {"block": "E", "new_offset": [-0.769509, 0.990472]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2721846058896827219, "offsets": {"marker": [0.136579, 0.349352], "holder": [-0.569751, -0.089327]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3117221570170283812, "offsets": {"marker": [-0.073314, -0.776914], "holder": [0.403682, -0.677218]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8040621047731130096, "offsets": {"cube": [0.887779, 0.033722]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4133987966186792893, "offsets": {"J": [-0.758445, -0.189182], "E": [-0.33251, -0.603724], "P": [0.010683, -0.299392], "A": [0.231431, 0.622678]}, "perturbation": {"block": "E", "new_offset": [0.986707, 0.546889]}, "regime": "standard"}
+{"task": "jepa", "seed": 3672638528785490911, "offsets": {"J": [-0.755637, 0.721339], "E": [-0.279062, -0.925063], "P": [0.65721, 0.494767], "A": [-0.442716, 0.796448]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8503790508299229025, "offsets": {"case": [-0.984651, 0.752834], "target": [0.019157, 0.863763]}, "regime": "standard"}
+{"task": "jepa", "seed": 3407175831968113512, "offsets": {"J": [0.052856, 0.425387], "E": [-0.173144, 0.94439], "P": [0.532617, -0.039632], "A": [-0.503941, -0.87799]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5433355998719628673, "offsets": {"marker": [0.141164, -0.687442], "holder": [0.486296, 0.731844]}, "regime": "standard"}
+{"task": "jepa", "seed": 1413029250472087381, "offsets": {"J": [-0.134105, 0.059575], "E": [0.191836, -0.461892], "P": [-0.194678, 0.693368], "A": [0.797491, -0.048093]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7111797232512597057, "offsets": {"case": [-0.120904, -0.1931], "target": [-0.21476, -0.894704]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7847692671074169029, "offsets": {"cube": [0.331661, -0.357267]}, "regime": "standard"}
+{"task": "jepa", "seed": 6199217828032205533, "offsets": {"J": [0.28648, 0.930902], "E": [0.169878, 0.513029], "P": [-0.528538, -0.273794], "A": [-0.92344, -0.167669]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 241983293976049803, "offsets": {"cube": [-0.614956, 0.570969]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1711700597105978886, "offsets": {"marker": [0.115615, -0.7506], "holder": [-0.552508, -0.998843]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1683451091816280114, "offsets": {"J": [0.931042, -0.898297], "E": [-0.983477, 0.480849], "P": [0.65057, -0.687258], "A": [0.789351, -0.375469]}, "perturbation": {"block": "J", "new_offset": [-0.312275, 0.667447]}, "regime": "standard"}
+{"task": "jepa", "seed": 1744690987865688743, "offsets": {"J": [-0.364568, 0.081585], "E": [0.725586, -0.606443], "P": [0.982624, 0.390493], "A": [-0.165233, -0.693764]}, "regime": "standard"}
+{"task": "jepa", "seed": 7009445120563848869, "offsets": {"J": [-0.20071, 0.128462], "E": [0.039504, 0.829495], "P": [-0.993293, -0.76236], "A": [0.04017, 0.397074]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5484610943010101181, "offsets": {"case": [0.051671, -0.036991], "target": [-0.113815, -0.926163]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5399211190061162645, "offsets": {"case": [-0.320197, 0.193632], "target": [-0.448912, 0.702876]}, "regime": "standard"}
+{"task": "jepa", "seed": 6973085579349168194, "offsets": {"J": [-0.314041, 0.498058], "E": [0.934673, 0.169123], "P": [0.753762, 0.482982], "A": [-0.663264, -0.358041]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2488669689647628512, "offsets": {"cube": [-0.253281, 0.68404]}, "regime": "standard"}
+{"task": "jepa", "seed": 4938339573410995583, "offsets": {"J": [-0.206923, -0.710715], "E": [-0.782175, -0.371077], "P": [-0.129761, 0.706273], "A": [-0.737679, -0.249152]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3055790504775425969, "offsets": {"cube": [0.135409, -0.478191]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6577257827192046858, "offsets": {"J": [-0.867269, -0.258475], "E": [-0.334845, 0.725908], "P": [0.484645, -0.157555], "A": [0.154043, -0.032295]}, "perturbation": {"block": "E", "new_offset": [-0.685337, 0.168155]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3426609513168120361, "offsets": {"case": [-0.811492, -0.147124], "target": [-0.199423, -0.390608]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3344235830620060862, "offsets": {"J": [0.562763, -0.367385], "E": [-0.21908, 0.438683], "P": [0.404338, -0.372344], "A": [0.939734, 0.011469]}, "perturbation": {"block": "E", "new_offset": [0.457462, -0.567436]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 624881104515485836, "offsets": {"J": [-0.340498, 0.863256], "E": [-0.909953, 0.337352], "P": [0.071794, 0.785907], "A": [0.090418, 0.128474]}, "perturbation": {"block": "A", "new_offset": [-0.116105, 0.671068]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 672859061511432304, "offsets": {"J": [0.644159, 0.719686], "E": [-0.285222, 0.341732], "P": [0.589845, 0.292666], "A": [0.466441, -0.295801]}, "perturbation": {"block": "J", "new_offset": [0.135171, 0.878194]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4250356364284504773, "offsets": {"case": [0.503421, 0.638168], "target": [-0.129919, -0.087791]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2610743557379439354, "offsets": {"marker": [-0.119135, -0.891057], "holder": [-0.07124, -0.863709]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3564803082029015493, "offsets": {"marker": [0.533306, -0.480142], "holder": [-0.657171, 0.134943]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6424391532799964622, "offsets": {"cube": [0.041701, 0.913024]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6732101328782853743, "offsets": {"marker": [-0.224522, -0.229953], "holder": [-0.144588, 0.346042]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2469132033381274598, "offsets": {"case": [-0.54135, -0.057735], "target": [0.368579, 0.969179]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 856962708868413121, "offsets": {"cube": [0.644173, 0.651195]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 282744948995329983, "offsets": {"J": [-0.578907, -0.520777], "E": [0.494273, -0.950794], "P": [-0.179245, -0.241861], "A": [-0.338156, -0.624991]}, "perturbation": {"block": "P", "new_offset": [0.425018, -0.490066]}, "regime": "standard"}
+{"task": "jepa", "seed": 863347729763683180, "offsets": {"J": [-0.348849, -0.65893], "E": [0.170757, -0.05913], "P": [-0.071834, 0.686429], "A": [-0.39561, 0.77934]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5725529073971882696, "offsets": {"J": [-0.201857, 0.258286], "E": [-0.003511, -0.893691], "P": [-0.510586, 0.467642], "A": [-0.469563, 0.328507]}, "perturbation": {"block": "P", "new_offset": [0.929584, 0.276241]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4789313925425042102, "offsets": {"cube": [0.703466, -0.085997]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3120178000028645974, "offsets": {"cube": [-0.14734, -0.84011]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 547590091494495644, "offsets": {"J": [-0.459604, 0.024246], "E": [0.625083, 0.217982], "P": [0.157416, 0.581484], "A": [-0.616911, -0.185997]}, "perturbation": {"block": "J", "new_offset": [0.766186, 0.031036]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7881540201095086277, "offsets": {"J": [-0.001946, 0.863568], "E": [-0.911074, 0.214631], "P": [-0.018011, -0.817598], "A": [0.516264, -0.2705]}, "perturbation": {"block": "J", "new_offset": [-0.458657, -0.202445]}, "regime": "standard"}
+{"task": "jepa", "seed": 1851338108133106941, "offsets": {"J": [0.319569, 0.796497], "E": [0.548859, 0.833575], "P": [0.412939, -0.075138], "A": [0.44974, 0.598955]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2997840291889844936, "offsets": {"J": [-0.812159, 0.398469], "E": [-0.1641, -0.925674], "P": [-0.536421, -0.332823], "A": [0.44274, 0.085904]}, "perturbation": {"block": "P", "new_offset": [0.650785, -0.200941]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7945288755994094282, "offsets": {"marker": [0.398321, -0.610365], "holder": [-0.983959, -0.850639]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6086309124433984464, "offsets": {"case": [0.265622, -0.185371], "target": [-0.119869, -0.417598]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 137377349017874924, "offsets": {"marker": [0.238933, -0.890174], "holder": [-0.408323, -0.719021]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3113841806148162573, "offsets": {"J": [0.921398, 0.553961], "E": [-0.542263, -0.705467], "P": [-0.351427, 0.547296], "A": [-0.285175, 0.176344]}, "perturbation": {"block": "J", "new_offset": [-0.057498, 0.113992]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4057995488943938490, "offsets": {"J": [-0.856784, 0.159478], "E": [-0.660677, -0.801546], "P": [-0.434333, -0.931907], "A": [0.567165, -0.902501]}, "perturbation": {"block": "J", "new_offset": [0.562052, -0.835817]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1436134110329641249, "offsets": {"case": [0.492747, -0.582416], "target": [-0.508206, 0.583037]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4309291810196173491, "offsets": {"cube": [-0.869011, -0.04793]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1329851270403908521, "offsets": {"J": [0.687746, 0.923588], "E": [-0.492071, 0.124108], "P": [-0.485481, 0.657951], "A": [0.727481, -0.481109]}, "perturbation": {"block": "J", "new_offset": [0.635224, -0.529249]}, "regime": "standard"}
+{"task": "jepa", "seed": 4692384243560859859, "offsets": {"J": [0.532024, -0.174936], "E": [0.278443, 0.124412], "P": [-0.522148, -0.269268], "A": [0.201176, -0.305955]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5491191138651918933, "offsets": {"J": [-0.897038, 0.047213], "E": [0.55226, 0.76528], "P": [0.170845, 0.002262], "A": [0.704445, -0.758641]}, "perturbation": {"block": "E", "new_offset": [0.090305, -0.811073]}, "regime": "standard"}
+{"task": "jepa", "seed": 4257834481768845410, "offsets": {"J": [0.415826, 0.792223], "E": [-0.894547, -0.251717], "P": [-0.168754, -0.88999], "A": [0.474311, -0.541167]}, "regime": "standard"}
+{"task": "jepa", "seed": 4252426964900590426, "offsets": {"J": [-0.294952, -0.753315], "E": [0.047869, 0.661418], "P": [-0.042528, -0.302127], "A": [0.229225, -0.45873]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3603694055470407887, "offsets": {"cube": [-0.41228, 0.173666]}, "regime": "standard"}
+{"task": "jepa", "seed": 8632113067707496332, "offsets": {"J": [-0.378591, -0.060257], "E": [-0.669486, 0.420035], "P": [0.331111, -0.498803], "A": [-0.853292, 0.03347]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4897380300477613868, "offsets": {"J": [0.405616, 0.781256], "E": [0.701865, 0.487855], "P": [-0.973914, -0.329139], "A": [0.896349, 0.530107]}, "perturbation": {"block": "J", "new_offset": [-0.739892, -0.628901]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4517541923062888875, "offsets": {"marker": [-0.386364, -0.849218], "holder": [0.66833, 0.523922]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8175530911361706224, "offsets": {"cube": [0.230469, 0.834512]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6092917226087738140, "offsets": {"J": [0.751521, -0.883482], "E": [-0.673524, 0.553646], "P": [0.496864, 0.22556], "A": [-0.627801, 0.647154]}, "perturbation": {"block": "E", "new_offset": [0.463282, 0.294526]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5026365960699414028, "offsets": {"cube": [0.430818, -0.666485]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4586250594338998880, "offsets": {"case": [-0.175686, 0.339997], "target": [-0.793609, 0.032812]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5213804277444508716, "offsets": {"marker": [0.104759, 0.94376], "holder": [-0.22974, -0.839196]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 766240949754690700, "offsets": {"J": [0.962165, -0.907183], "E": [0.581684, -0.843616], "P": [-0.044208, 0.328008], "A": [0.302573, -0.373208]}, "perturbation": {"block": "J", "new_offset": [0.380943, -0.47128]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7194062584654539605, "offsets": {"case": [0.402396, 0.678311], "target": [0.566912, 0.066476]}, "regime": "standard"}
+{"task": "jepa", "seed": 4462260869248435573, "offsets": {"J": [0.474271, 0.537136], "E": [0.76656, 0.59429], "P": [0.258449, 0.689624], "A": [-0.160582, -0.416715]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6395259116254712214, "offsets": {"marker": [-0.054212, -0.76608], "holder": [-0.022493, -0.814777]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5591308390552062545, "offsets": {"case": [-0.952276, -0.72986], "target": [0.531102, -0.359762]}, "regime": "standard"}
+{"task": "jepa", "seed": 263511613149762192, "offsets": {"J": [-0.389189, -0.125348], "E": [0.25392, 0.92195], "P": [-0.94041, 0.154205], "A": [0.603986, -0.49794]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1256235949720052353, "offsets": {"cube": [0.936867, -0.781739]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8912567547034855188, "offsets": {"case": [-0.170484, -0.080804], "target": [0.110973, -0.534571]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6325081489414905992, "offsets": {"J": [-0.62949, 0.242393], "E": [-0.295941, 0.284367], "P": [-0.783364, 0.102995], "A": [0.267997, 0.095394]}, "perturbation": {"block": "P", "new_offset": [-0.386039, 0.463729]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2978854043878832600, "offsets": {"cube": [0.854461, -0.910305]}, "regime": "standard"}
+{"task": "jepa", "seed": 7270084777932055217, "offsets": {"J": [0.045479, 0.475254], "E": [-0.009714, 0.313978], "P": [-0.207003, 0.812002], "A": [-0.105337, 0.777556]}, "regime": "standard"}
+{"task": "jepa", "seed": 6469556568358669701, "offsets": {"J": [0.651705, -0.549523], "E": [-0.272346, -0.279747], "P": [-0.564701, 0.300784], "A": [0.367409, 0.680557]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 78698646782333697, "offsets": {"J": [0.688035, -0.704372], "E": [0.102185, -0.481481], "P": [-0.355919, -0.295367], "A": [-0.850802, -0.563272]}, "perturbation": {"block": "E", "new_offset": [0.892249, -0.025803]}, "regime": "standard"}
+{"task": "jepa", "seed": 4495727492145206500, "offsets": {"J": [0.536141, -0.298497], "E": [0.069845, -0.084013], "P": [-0.05017, 0.64747], "A": [-0.52315, 0.086791]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8720678733871080379, "offsets": {"cube": [0.955278, 0.966048]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1986503621062955948, "offsets": {"cube": [-0.341499, -0.041809]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4134653808434253959, "offsets": {"case": [0.946413, 0.706962], "target": [0.136064, -0.703187]}, "regime": "standard"}
+{"task": "jepa", "seed": 245838095502341845, "offsets": {"J": [0.062314, 0.149869], "E": [0.911189, -0.579409], "P": [0.72792, -0.792161], "A": [-0.42946, 0.604078]}, "regime": "standard"}
+{"task": "jepa", "seed": 7554266977522340513, "offsets": {"J": [0.008004, -0.435382], "E": [0.675623, 0.932554], "P": [0.897516, 0.440494], "A": [0.686769, 0.537602]}, "regime": "standard"}
+{"task": "jepa", "seed": 1056087420045585482, "offsets": {"J": [-0.75732, -0.074648], "E": [-0.373066, -0.991049], "P": [0.508467, 0.632131], "A": [0.907002, -0.904363]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1333096991591513955, "offsets": {"case": [-0.450683, -0.8799], "target": [0.994595, 0.046547]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7234152435176445744, "offsets": {"case": [0.455772, 0.33023], "target": [-0.800052, 0.643208]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6687224866119351276, "offsets": {"cube": [-0.488312, 0.450898]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8088458574886537360, "offsets": {"cube": [-0.143411, -0.63593]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3883706493694230993, "offsets": {"marker": [0.333534, 0.766253], "holder": [0.5991, 0.313022]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6414325213652317504, "offsets": {"marker": [-0.478227, -0.294049], "holder": [0.494581, -0.938982]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3911648519344605952, "offsets": {"J": [-0.321651, 0.489037], "E": [-0.63502, 0.532942], "P": [-0.092846, -0.762362], "A": [0.60443, -0.485173]}, "perturbation": {"block": "P", "new_offset": [0.901226, -0.161656]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8578651916273717638, "offsets": {"J": [0.100174, 0.853592], "E": [-0.542946, -0.904352], "P": [0.452075, 0.638898], "A": [0.134308, 0.38646]}, "perturbation": {"block": "P", "new_offset": [0.976811, -0.658672]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2262800742888529547, "offsets": {"J": [-0.572056, 0.861312], "E": [0.500955, 0.562795], "P": [-0.843383, -0.419053], "A": [-0.781245, 0.768132]}, "perturbation": {"block": "A", "new_offset": [0.369329, 0.392834]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1391165648039152558, "offsets": {"J": [0.665608, -0.793781], "E": [0.257435, 0.619932], "P": [-0.405398, 0.576456], "A": [0.009748, 0.939827]}, "perturbation": {"block": "A", "new_offset": [0.858794, 0.165245]}, "regime": "standard"}
+{"task": "jepa", "seed": 5116676618037863204, "offsets": {"J": [-0.597763, -0.936308], "E": [-0.118373, -0.290541], "P": [-0.788458, 0.773681], "A": [0.306391, 0.53288]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 849677332573166926, "offsets": {"case": [0.602691, 0.481247], "target": [-0.597558, 0.168745]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 900951747017434259, "offsets": {"cube": [0.084924, 0.797603]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7399086973166966368, "offsets": {"J": [0.561657, -0.706153], "E": [0.469777, 0.117052], "P": [-0.904071, -0.79765], "A": [0.351177, -0.744751]}, "perturbation": {"block": "J", "new_offset": [0.029766, 0.215685]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2453553051200574620, "offsets": {"marker": [-0.221972, -0.057115], "holder": [-0.961957, 0.877076]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 277166985621743440, "offsets": {"cube": [-0.040054, 0.686268]}, "regime": "standard"}
+{"task": "jepa", "seed": 7574756609151188970, "offsets": {"J": [0.388539, 0.347403], "E": [0.59336, -0.140925], "P": [-0.809189, -0.515501], "A": [0.312834, -0.208935]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2000643415279152922, "offsets": {"marker": [0.803604, 0.927518], "holder": [0.902716, 0.072831]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 467757113392158841, "offsets": {"cube": [0.910632, -0.523838]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5074517654516776306, "offsets": {"marker": [0.618002, -0.453141], "holder": [-0.827772, -0.621307]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2829214651689469882, "offsets": {"case": [0.281329, 0.114034], "target": [0.125056, -0.331586]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4439230223432087706, "offsets": {"cube": [-0.020489, -0.754429]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8932523014297668999, "offsets": {"J": [-0.192707, -0.663739], "E": [-0.4645, 0.735139], "P": [-0.806622, -0.407246], "A": [-0.334825, -0.824827]}, "perturbation": {"block": "J", "new_offset": [-0.887069, -0.226177]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5681456457962213792, "offsets": {"J": [0.986814, -0.629436], "E": [0.846104, -0.933022], "P": [0.374611, 0.723324], "A": [0.23677, -0.303257]}, "perturbation": {"block": "J", "new_offset": [0.668591, 0.024175]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1008956996383954604, "offsets": {"marker": [-0.980028, 0.985363], "holder": [0.457056, -0.565434]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 253958314998809507, "offsets": {"case": [0.378999, 0.334783], "target": [0.172447, 0.063008]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 949373414712423538, "offsets": {"marker": [0.387481, 0.068115], "holder": [0.658575, -0.195723]}, "regime": "standard"}
+{"task": "jepa", "seed": 7807420260265262922, "offsets": {"J": [-0.866235, -0.702898], "E": [-0.934239, -0.859448], "P": [-0.687545, -0.074663], "A": [0.222582, 0.646802]}, "regime": "standard"}
+{"task": "jepa", "seed": 9174404963274456078, "offsets": {"J": [0.843136, 0.183119], "E": [0.373257, 0.4609], "P": [-0.790991, -0.709592], "A": [0.871265, -0.727687]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8143639641784030329, "offsets": {"J": [0.954952, 0.683043], "E": [-0.649841, -0.902715], "P": [0.130084, -0.319498], "A": [0.867059, 0.969021]}, "perturbation": {"block": "P", "new_offset": [0.187474, 0.683348]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8697355125433059779, "offsets": {"cube": [0.179479, -0.165534]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5801997275384864923, "offsets": {"marker": [0.914006, -0.108594], "holder": [0.393363, -0.622433]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1490504567140734944, "offsets": {"case": [-0.146435, 0.344764], "target": [0.112093, 0.613413]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7119409431379517913, "offsets": {"case": [0.223357, 0.177581], "target": [0.479821, 0.519637]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6658218889900455159, "offsets": {"J": [-0.34394, -0.867424], "E": [-0.932464, 0.504627], "P": [-0.164777, -0.341577], "A": [0.969177, -0.628278]}, "perturbation": {"block": "A", "new_offset": [0.359259, -0.009951]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 173376813714913533, "offsets": {"J": [-0.394374, -0.219814], "E": [0.710198, 0.68158], "P": [-0.347268, 0.495181], "A": [0.87332, 0.572603]}, "perturbation": {"block": "P", "new_offset": [0.164081, -0.907951]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2944336294014638754, "offsets": {"case": [0.505445, -0.055415], "target": [-0.051182, 0.061092]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4776203428026125295, "offsets": {"J": [0.808515, -0.007115], "E": [0.493569, 0.483455], "P": [-0.946306, -0.06883], "A": [0.244522, 0.366142]}, "perturbation": {"block": "A", "new_offset": [-0.860621, 0.33765]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5800041375060945490, "offsets": {"case": [-0.023637, -0.99319], "target": [0.998697, 0.360821]}, "regime": "standard"}
+{"task": "jepa", "seed": 5635756702311161668, "offsets": {"J": [0.952299, 0.838706], "E": [-0.393056, -0.042487], "P": [0.438104, -0.264071], "A": [-0.344443, -0.999148]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1253622080432302650, "offsets": {"J": [-0.248623, -0.559966], "E": [-0.413506, -0.634269], "P": [0.410728, -0.319603], "A": [0.451298, -0.330141]}, "perturbation": {"block": "A", "new_offset": [-0.323613, -0.393668]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7844868139375701447, "offsets": {"J": [0.851901, -0.196358], "E": [-0.080243, -0.0074], "P": [0.722523, -0.339371], "A": [-0.206903, -0.028586]}, "perturbation": {"block": "P", "new_offset": [-0.607987, 0.067185]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2649948687177467462, "offsets": {"cube": [0.098286, -0.491067]}, "regime": "standard"}
+{"task": "jepa", "seed": 5048404737860454135, "offsets": {"J": [-0.848707, -0.025387], "E": [-0.94544, -0.760042], "P": [0.453525, -0.92347], "A": [-0.21417, 0.771788]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3004712800083416034, "offsets": {"marker": [-0.5969, 0.467706], "holder": [0.015786, -0.230378]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3595668585069889430, "offsets": {"marker": [-0.003426, 0.168927], "holder": [-0.618547, -0.11142]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3652316467386885600, "offsets": {"J": [-0.167479, -0.590435], "E": [0.889428, -0.225176], "P": [-0.088311, -0.722245], "A": [-0.513873, -0.810109]}, "perturbation": {"block": "P", "new_offset": [0.262961, 0.902946]}, "regime": "standard"}
+{"task": "jepa", "seed": 1615404303345971359, "offsets": {"J": [0.780381, -0.50698], "E": [-0.888453, 0.639984], "P": [0.798299, -0.328484], "A": [0.361089, -0.415436]}, "regime": "standard"}
+{"task": "jepa", "seed": 8406401557050680479, "offsets": {"J": [-0.846231, -0.317993], "E": [-0.466595, 0.872942], "P": [-0.888961, 0.569921], "A": [-0.361553, -0.573954]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6457630639572102838, "offsets": {"cube": [0.353952, -0.368425]}, "regime": "standard"}
+{"task": "jepa", "seed": 3457065215095726350, "offsets": {"J": [-0.717428, 0.12364], "E": [0.442293, 0.65006], "P": [-0.909806, -0.880678], "A": [-0.010777, 0.811828]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4299366043168518692, "offsets": {"cube": [0.711308, -0.945895]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2493606116723543768, "offsets": {"case": [0.488504, -0.082226], "target": [-0.844415, 0.985609]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6068579898914821296, "offsets": {"cube": [0.826336, -0.726533]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4797028183738395720, "offsets": {"case": [-0.662646, 0.658755], "target": [0.883819, 0.138398]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8698141710853990371, "offsets": {"J": [-0.215907, -0.514974], "E": [0.60371, 0.271906], "P": [0.202569, 0.227002], "A": [0.509098, 0.493687]}, "perturbation": {"block": "J", "new_offset": [-0.334566, 0.09774]}, "regime": "standard"}
+{"task": "jepa", "seed": 4743198073285940028, "offsets": {"J": [0.879519, 0.803911], "E": [-0.998548, -0.046513], "P": [-0.170115, 0.834823], "A": [0.054564, 0.041663]}, "regime": "standard"}
+{"task": "jepa", "seed": 1253935192332422154, "offsets": {"J": [-0.299073, 0.770773], "E": [0.896519, -0.037632], "P": [0.973653, 0.176799], "A": [0.574017, 0.293364]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4429925657436757202, "offsets": {"marker": [0.299948, -0.309374], "holder": [0.968012, 0.922058]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 303200329806358236, "offsets": {"cube": [-0.331207, 0.252177]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7233117737566234965, "offsets": {"J": [0.04205, 0.163324], "E": [0.773643, -0.119666], "P": [-0.459833, -0.54775], "A": [0.943327, -0.710373]}, "perturbation": {"block": "J", "new_offset": [0.804844, -0.161542]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6079522280271178716, "offsets": {"cube": [-0.826957, 0.683752]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8948593739068244880, "offsets": {"marker": [-0.151926, -0.557975], "holder": [-0.488115, 0.663472]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8377107362475880150, "offsets": {"case": [0.29526, 0.566697], "target": [-0.070618, 0.47918]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8000405017986717118, "offsets": {"case": [-0.217239, 0.257891], "target": [0.345315, -0.466306]}, "regime": "standard"}
+{"task": "jepa", "seed": 2818511683222500346, "offsets": {"J": [-0.170731, -0.372305], "E": [-0.202448, 0.970676], "P": [0.843579, -0.324663], "A": [0.698515, -0.595617]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 978308553271662710, "offsets": {"marker": [-0.02611, -0.467849], "holder": [-0.287799, 0.294922]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1668159606360065792, "offsets": {"J": [-0.752062, -0.16225], "E": [0.883615, 0.159664], "P": [-0.907385, 0.797798], "A": [0.131114, -0.023403]}, "perturbation": {"block": "J", "new_offset": [0.523011, 0.296917]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6609765403617322274, "offsets": {"marker": [-0.859525, -0.496834], "holder": [-0.341969, -0.868272]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2067300236305022460, "offsets": {"case": [-0.576031, 0.772994], "target": [0.221694, 0.021549]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3800787931984552393, "offsets": {"J": [-0.478461, 0.934978], "E": [0.2998, -0.931155], "P": [0.462535, -0.665162], "A": [-0.312257, -0.865939]}, "perturbation": {"block": "A", "new_offset": [-0.614306, 0.725447]}, "regime": "standard"}
+{"task": "jepa", "seed": 2438849441950748452, "offsets": {"J": [0.858688, 0.529619], "E": [-0.887149, -0.946615], "P": [0.12382, 0.268369], "A": [0.670939, -0.68505]}, "regime": "standard"}
+{"task": "jepa", "seed": 187095062591348728, "offsets": {"J": [-0.13442, 0.315502], "E": [-0.415538, 0.975871], "P": [-0.395436, -0.929389], "A": [0.204784, -0.924136]}, "regime": "standard"}
+{"task": "jepa", "seed": 4751671168379689635, "offsets": {"J": [0.575719, -0.088071], "E": [0.171821, 0.3537], "P": [-0.933925, 0.04279], "A": [0.393893, -0.263938]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1340043167448697684, "offsets": {"case": [0.498629, 0.549511], "target": [0.559802, 0.586262]}, "regime": "standard"}
+{"task": "jepa", "seed": 8799871617376449260, "offsets": {"J": [-0.997354, 0.759201], "E": [-0.760682, 0.932069], "P": [0.95864, -0.346399], "A": [0.322919, 0.187627]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4322713240170695760, "offsets": {"cube": [0.343676, -0.414426]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5459578093575801439, "offsets": {"marker": [0.187063, 0.094088], "holder": [0.016906, -0.813126]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3170791887364761863, "offsets": {"cube": [-0.54276, -0.449932]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3053263672258433962, "offsets": {"case": [0.293691, 0.573247], "target": [0.617328, 0.620621]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2571856965157383918, "offsets": {"J": [-0.313066, 0.948434], "E": [-0.842476, 0.327054], "P": [0.191866, 0.818849], "A": [0.799655, 0.494745]}, "perturbation": {"block": "A", "new_offset": [-0.361938, -0.045045]}, "regime": "standard"}
+{"task": "jepa", "seed": 4655336558755110220, "offsets": {"J": [-0.349409, -0.933191], "E": [0.265867, -0.753585], "P": [0.484322, 0.439241], "A": [-0.45497, 0.491842]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4455966418067710768, "offsets": {"marker": [-0.78853, -0.708655], "holder": [0.484651, -0.785894]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6760619505357150474, "offsets": {"case": [-0.807998, -0.292566], "target": [0.726225, -0.146459]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7095301945632618067, "offsets": {"marker": [0.817588, -0.864792], "holder": [0.108238, 0.651657]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1048514809754889492, "offsets": {"cube": [0.654628, 0.857726]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1529323090695557812, "offsets": {"case": [-0.613001, 0.621048], "target": [0.404244, 0.960133]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7019837523853226817, "offsets": {"case": [0.754752, 0.611941], "target": [-0.681504, 0.433416]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7606030807411447382, "offsets": {"marker": [0.607646, -0.497153], "holder": [-0.184354, -0.870871]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8958825812287716255, "offsets": {"marker": [0.13321, 0.19374], "holder": [0.788788, -0.76433]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3275947674196725359, "offsets": {"case": [0.519639, 0.394106], "target": [-0.609815, 0.967322]}, "regime": "standard"}
+{"task": "jepa", "seed": 7474086458832441818, "offsets": {"J": [-0.912124, -0.384049], "E": [0.32709, -0.119748], "P": [-0.064603, -0.392209], "A": [-0.740144, 0.035355]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 9055220879895561356, "offsets": {"case": [-0.768382, 0.470949], "target": [-0.835084, -0.636777]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 530587277046368521, "offsets": {"marker": [-0.819323, -0.289269], "holder": [-0.55996, -0.673404]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2492251329641451607, "offsets": {"cube": [0.705013, -0.225465]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4823051345736536264, "offsets": {"J": [0.387852, 0.636037], "E": [0.236324, -0.079861], "P": [-0.692709, 0.479132], "A": [-0.087776, -0.111348]}, "perturbation": {"block": "E", "new_offset": [-0.327148, 0.369993]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7574759235308320227, "offsets": {"marker": [-0.207772, 0.410185], "holder": [-0.812602, -0.744328]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6872008282969141964, "offsets": {"J": [0.354815, 0.227917], "E": [0.939896, -0.032783], "P": [-0.984917, 0.282575], "A": [-0.102493, 0.260921]}, "perturbation": {"block": "A", "new_offset": [0.469093, -0.688864]}, "regime": "standard"}
+{"task": "jepa", "seed": 4059728116575260, "offsets": {"J": [0.754579, 0.889047], "E": [-0.434768, 0.070029], "P": [0.731361, 0.994017], "A": [0.333227, 0.466835]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6482287927079031505, "offsets": {"marker": [0.03532, -0.054132], "holder": [-0.778442, -0.105066]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2550775945042801318, "offsets": {"cube": [0.723719, -0.99037]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4858664233788252193, "offsets": {"J": [-0.51478, 0.823942], "E": [-0.467464, -0.774041], "P": [0.954923, 0.632776], "A": [0.826688, 0.770442]}, "perturbation": {"block": "E", "new_offset": [0.037469, -0.495443]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3489085708468714710, "offsets": {"marker": [0.434422, -0.720445], "holder": [0.215038, 0.636135]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7688854237538064396, "offsets": {"marker": [-0.455034, 0.196249], "holder": [-0.735578, 0.008654]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1188803265492578083, "offsets": {"case": [0.166108, 0.493246], "target": [-0.954409, -0.17822]}, "regime": "standard"}
+{"task": "jepa", "seed": 4479879346650599364, "offsets": {"J": [0.644307, 0.399262], "E": [0.420358, -0.246256], "P": [0.142484, 0.975435], "A": [0.753856, -0.492381]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1127909934493251713, "offsets": {"marker": [-0.109742, -0.122258], "holder": [0.344891, -0.118444]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6114668761066135931, "offsets": {"J": [0.285114, 0.695118], "E": [-0.073106, 0.469899], "P": [0.703762, -0.043655], "A": [0.241607, 0.14955]}, "perturbation": {"block": "A", "new_offset": [-0.284187, -0.273391]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2747436373965858379, "offsets": {"marker": [-0.25561, 0.379866], "holder": [0.008451, -0.507341]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5826763564184767564, "offsets": {"marker": [0.290356, 0.181893], "holder": [0.531409, -0.984413]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1920243417314785092, "offsets": {"cube": [0.409426, -0.973171]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4740368986098554747, "offsets": {"marker": [0.011676, -0.661129], "holder": [-0.515676, 0.23613]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1592176270986520110, "offsets": {"cube": [-0.937783, 0.890353]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4712866209058055653, "offsets": {"J": [0.688122, 0.488785], "E": [-0.108602, -0.536731], "P": [-0.626104, 0.993718], "A": [0.588694, 0.104858]}, "perturbation": {"block": "A", "new_offset": [-0.356831, -0.071542]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4449496650683620280, "offsets": {"cube": [0.960433, -0.408339]}, "regime": "standard"}
+{"task": "jepa", "seed": 3258700273583356696, "offsets": {"J": [-0.098453, 0.984378], "E": [-0.22836, -0.539804], "P": [0.750307, -0.040688], "A": [0.32917, 0.369207]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7820482034527958971, "offsets": {"case": [-0.416228, -0.892882], "target": [-0.697145, 0.557306]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 363210367781313769, "offsets": {"marker": [0.018449, 0.911332], "holder": [-0.19079, 0.427472]}, "regime": "standard"}
+{"task": "jepa", "seed": 3753136086015424519, "offsets": {"J": [0.216121, -0.356334], "E": [-0.637153, 0.165274], "P": [0.649499, 0.731151], "A": [-0.316008, 0.958554]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8645119132629822758, "offsets": {"J": [0.023636, -0.393119], "E": [-0.998799, 0.459359], "P": [0.21449, -0.119512], "A": [0.64602, 0.365894]}, "perturbation": {"block": "J", "new_offset": [-0.498942, -0.348776]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8910175311998717625, "offsets": {"cube": [-0.976491, 0.29556]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7339485936449901001, "offsets": {"cube": [-0.364236, 0.613056]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7091025789927679026, "offsets": {"cube": [-0.678579, 0.215369]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3927447137295022630, "offsets": {"J": [-0.206245, -0.378585], "E": [-0.17384, 0.419821], "P": [0.183376, -0.452128], "A": [-0.001686, 0.466478]}, "perturbation": {"block": "J", "new_offset": [0.269519, -0.131357]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6433161861981473161, "offsets": {"marker": [-0.049511, 0.453713], "holder": [-0.511361, 0.251401]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1436761183475611903, "offsets": {"J": [-0.255075, -0.346316], "E": [0.139088, 0.788765], "P": [-0.711971, -0.721501], "A": [-0.107705, 0.257964]}, "perturbation": {"block": "P", "new_offset": [0.300218, 0.184006]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2174439568668287306, "offsets": {"J": [0.834417, 0.969518], "E": [0.451045, 0.878282], "P": [-0.643261, -0.018533], "A": [0.655838, 0.684376]}, "perturbation": {"block": "E", "new_offset": [-0.380534, 0.415234]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8564290231305922439, "offsets": {"J": [-0.392242, -0.487067], "E": [-0.020665, 0.449842], "P": [-0.909312, 0.506484], "A": [0.276635, 0.050811]}, "perturbation": {"block": "E", "new_offset": [0.615558, 0.185345]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8191802587093114056, "offsets": {"case": [-0.098148, 0.121531], "target": [0.98794, -0.230257]}, "regime": "standard"}
+{"task": "jepa", "seed": 5251160741256716709, "offsets": {"J": [0.0491, 0.524901], "E": [0.431813, -0.114689], "P": [0.815381, 0.720599], "A": [-0.495843, -0.629412]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3808041373567018053, "offsets": {"J": [0.673364, -0.757915], "E": [-0.307455, -0.248497], "P": [-0.71992, 0.619995], "A": [-0.434568, -0.380514]}, "perturbation": {"block": "P", "new_offset": [-0.160169, -0.478694]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6987192027454010276, "offsets": {"J": [-0.021106, -0.380033], "E": [0.715145, 0.4555], "P": [0.92278, 0.275847], "A": [0.586354, -0.058362]}, "perturbation": {"block": "P", "new_offset": [-0.947589, -0.212421]}, "regime": "standard"}
+{"task": "jepa", "seed": 6596027567027042502, "offsets": {"J": [-0.254953, 0.452992], "E": [-0.294477, 0.808489], "P": [0.201672, 0.214884], "A": [0.742841, 0.822509]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5517844991001244376, "offsets": {"case": [0.937574, 0.03032], "target": [0.442999, -0.486154]}, "regime": "standard"}
+{"task": "jepa", "seed": 7807305211916623706, "offsets": {"J": [0.06484, -0.946492], "E": [-0.083295, -0.977629], "P": [0.109268, -0.348712], "A": [-0.696937, -0.342102]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5369187839409674729, "offsets": {"J": [-0.630539, 0.149862], "E": [-0.314387, -0.109889], "P": [0.619372, -0.710574], "A": [-0.188688, -0.088229]}, "perturbation": {"block": "A", "new_offset": [0.90376, -0.933487]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8492249120337286685, "offsets": {"J": [-0.033362, -0.987718], "E": [0.077838, 0.636699], "P": [0.777208, -0.882052], "A": [-0.875453, -0.441008]}, "perturbation": {"block": "P", "new_offset": [-0.358284, 0.426316]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6266981590936316958, "offsets": {"case": [-0.099732, 0.816425], "target": [-0.8774, -0.979602]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1126264490592145088, "offsets": {"J": [0.127619, -0.066867], "E": [0.278892, -0.709733], "P": [0.324403, 0.53822], "A": [0.909966, 0.666554]}, "perturbation": {"block": "A", "new_offset": [-0.808932, 0.831729]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4200782953395088927, "offsets": {"cube": [0.240891, 0.030722]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6178628154902559233, "offsets": {"cube": [0.622322, -0.724463]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 596631385908125593, "offsets": {"case": [0.157438, -0.004314], "target": [0.454125, -0.269372]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2040434080554964026, "offsets": {"case": [0.983792, 0.758053], "target": [-0.004767, -0.744874]}, "regime": "standard"}
+{"task": "jepa", "seed": 1761580967866320572, "offsets": {"J": [-0.399991, 0.005889], "E": [0.962298, -0.180821], "P": [0.636481, 0.39935], "A": [0.167826, -0.603086]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 307727328295892473, "offsets": {"cube": [0.344778, -0.849188]}, "regime": "standard"}
+{"task": "jepa", "seed": 8399635254964422118, "offsets": {"J": [0.123962, 0.963793], "E": [0.365401, -0.701502], "P": [0.690382, 0.436787], "A": [-0.593458, -0.356658]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1902480438018418293, "offsets": {"marker": [-0.496506, 0.952647], "holder": [0.925013, 0.951869]}, "regime": "standard"}
+{"task": "jepa", "seed": 6766914698319794019, "offsets": {"J": [-0.131337, -0.766264], "E": [-0.22786, 0.106959], "P": [0.67363, -0.703771], "A": [-0.060484, 0.937146]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4014223137827647695, "offsets": {"cube": [0.634238, 0.344857]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3521012020331987992, "offsets": {"case": [0.376311, -0.460304], "target": [0.994954, -0.800231]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7949728366855784486, "offsets": {"marker": [0.29581, 0.56957], "holder": [-0.845756, -0.84442]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5511965455386799000, "offsets": {"cube": [-0.708147, 0.822127]}, "regime": "standard"}
+{"task": "jepa", "seed": 9183082086525320698, "offsets": {"J": [0.88029, 0.999847], "E": [0.370637, -0.636356], "P": [0.828806, -0.425788], "A": [-0.764336, 0.301177]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6755552802235550747, "offsets": {"case": [-0.816091, 0.085505], "target": [-0.159069, -0.553051]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4741341102967462022, "offsets": {"case": [0.614489, -0.750862], "target": [-0.256824, -0.448246]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5636905584097548657, "offsets": {"marker": [-0.129976, 0.560444], "holder": [0.956277, 0.665052]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4750393724508207693, "offsets": {"J": [0.954912, -0.230032], "E": [0.927524, 0.660327], "P": [0.328321, 0.921047], "A": [0.520924, 0.097883]}, "perturbation": {"block": "E", "new_offset": [-0.456215, 0.593108]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7158668233760539439, "offsets": {"marker": [-0.48044, -0.978662], "holder": [-0.714467, -0.469706]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1228597477114551842, "offsets": {"marker": [-0.968304, 0.496951], "holder": [-0.366305, 0.96888]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2420689052750325080, "offsets": {"case": [0.060462, 0.805133], "target": [-0.455437, -0.367144]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3892467004947660067, "offsets": {"case": [0.182945, -0.068256], "target": [-0.637468, 0.455495]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6847018323533832773, "offsets": {"case": [0.236989, -0.77319], "target": [-0.792499, -0.593335]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4842217458410911913, "offsets": {"case": [-0.654661, -0.030352], "target": [0.215483, 0.813398]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2538697447479853185, "offsets": {"J": [0.310164, 0.456385], "E": [0.875471, 0.503052], "P": [-0.497346, 0.73286], "A": [0.015917, -0.449333]}, "perturbation": {"block": "J", "new_offset": [-0.463281, -0.367279]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6224119794327619109, "offsets": {"cube": [-0.971954, -0.747931]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5312063898918566660, "offsets": {"cube": [-0.589654, 0.349518]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7065789707958576038, "offsets": {"cube": [0.398694, -0.552383]}, "regime": "standard"}
+{"task": "jepa", "seed": 6140319355647269630, "offsets": {"J": [-0.935818, -0.034625], "E": [0.10778, -0.486128], "P": [0.514876, -0.491114], "A": [-0.652854, -0.561217]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 911841088326955170, "offsets": {"J": [-0.033743, 0.48358], "E": [0.752568, 0.17808], "P": [-0.931581, -0.61505], "A": [-0.368234, 0.173576]}, "perturbation": {"block": "P", "new_offset": [0.412958, -0.629319]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 743128220505393711, "offsets": {"J": [-0.643661, 0.674206], "E": [-0.710341, 0.259086], "P": [0.106726, -0.484447], "A": [-0.221392, -0.792836]}, "perturbation": {"block": "A", "new_offset": [0.809432, 0.566792]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1115809115807792151, "offsets": {"J": [-0.611907, 0.16161], "E": [0.490649, -0.266952], "P": [0.478028, 0.326747], "A": [-0.94075, -0.655969]}, "perturbation": {"block": "J", "new_offset": [-0.118539, -0.990965]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 9130347513878483886, "offsets": {"marker": [0.060911, -0.557867], "holder": [0.430507, -0.588955]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8236981027442165413, "offsets": {"J": [0.525143, -0.533324], "E": [-0.174097, -0.0786], "P": [-0.039997, -0.78482], "A": [0.894448, 0.743782]}, "perturbation": {"block": "E", "new_offset": [0.940419, -0.021762]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4297695681137579940, "offsets": {"J": [-0.990498, 0.190501], "E": [-0.303151, -0.338376], "P": [-0.256554, 0.187912], "A": [0.250588, -0.840291]}, "perturbation": {"block": "A", "new_offset": [-0.518033, -0.527934]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6965948022273620353, "offsets": {"J": [-0.350759, -0.639106], "E": [-0.84697, 0.240508], "P": [0.892449, -0.358107], "A": [0.833538, 0.208719]}, "perturbation": {"block": "P", "new_offset": [0.903457, 0.805665]}, "regime": "standard"}
+{"task": "jepa", "seed": 1263939104025833503, "offsets": {"J": [0.522421, 0.422625], "E": [-0.204346, 0.863356], "P": [-0.815179, 0.465005], "A": [0.746038, 0.344543]}, "regime": "standard"}
+{"task": "jepa", "seed": 5029885107354164506, "offsets": {"J": [0.612297, 0.287927], "E": [0.989491, -0.822416], "P": [-0.704155, -0.351958], "A": [0.998833, -0.163233]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3437674335545418064, "offsets": {"cube": [-0.787749, 0.756384]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 281958358825013002, "offsets": {"cube": [0.795297, 0.17131]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 531088350852557822, "offsets": {"marker": [-0.9327, -0.579769], "holder": [-0.089579, 0.489484]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6487149586962008997, "offsets": {"marker": [-0.044313, 0.75386], "holder": [0.044693, 0.431297]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3864053429675448551, "offsets": {"cube": [-0.130309, 0.974447]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1133589824059973728, "offsets": {"marker": [-0.26029, 0.204177], "holder": [0.275, 0.424178]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6259921703806863714, "offsets": {"marker": [0.058401, -0.824441], "holder": [-0.427019, 0.648832]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6851037867501512875, "offsets": {"marker": [0.283028, -0.943392], "holder": [-0.41713, -0.038009]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8497515732255388469, "offsets": {"marker": [-0.05547, 0.770802], "holder": [-0.247652, 0.365788]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4269584449826767413, "offsets": {"marker": [0.983743, 0.36322], "holder": [-0.615749, 0.127135]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5509587439101692892, "offsets": {"J": [0.663411, 0.60259], "E": [-0.860518, -0.033275], "P": [0.653596, -0.500144], "A": [0.641411, -0.528113]}, "perturbation": {"block": "E", "new_offset": [0.675095, 0.880496]}, "regime": "standard"}
+{"task": "jepa", "seed": 6479040109816024194, "offsets": {"J": [-0.913383, -0.990763], "E": [0.395035, 0.240638], "P": [-0.473841, 0.615516], "A": [-0.227777, -0.915568]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2959642778130017848, "offsets": {"J": [-0.553798, -0.578165], "E": [0.354334, -0.702289], "P": [0.059903, 0.288678], "A": [0.957436, -0.307151]}, "perturbation": {"block": "P", "new_offset": [0.616869, 0.668024]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2104577462265240443, "offsets": {"cube": [-0.649889, 0.81591]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5593452596700599698, "offsets": {"case": [-0.286518, 0.659108], "target": [0.324409, -0.31972]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1664677539258592160, "offsets": {"marker": [0.728335, 0.740558], "holder": [0.496086, 0.852605]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7438180426008053963, "offsets": {"marker": [0.343869, 0.397509], "holder": [0.865503, 0.896386]}, "regime": "standard"}
+{"task": "jepa", "seed": 3022063563970524166, "offsets": {"J": [-0.213272, 0.008828], "E": [0.966255, -0.499229], "P": [0.146693, 0.020302], "A": [0.6262, -0.245052]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8372253525800399832, "offsets": {"marker": [0.781265, 0.443748], "holder": [-0.885831, 0.583626]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6910297347917430443, "offsets": {"cube": [-0.23119, 0.43842]}, "regime": "standard"}
+{"task": "jepa", "seed": 2793973990783403246, "offsets": {"J": [0.655828, -0.367281], "E": [-0.144894, 0.345238], "P": [0.019889, -0.667327], "A": [0.537173, -0.082688]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3682067677298866000, "offsets": {"marker": [0.019191, -0.23462], "holder": [0.747663, -0.906987]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8992831394168950131, "offsets": {"marker": [0.472018, 0.802096], "holder": [0.130452, 0.708634]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1933247154416664754, "offsets": {"case": [-0.729785, 0.314652], "target": [0.766891, 0.764577]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7863696275128963741, "offsets": {"J": [0.031226, -0.82451], "E": [-0.294278, 0.859258], "P": [-0.452748, -0.976468], "A": [-0.890971, 0.565591]}, "perturbation": {"block": "P", "new_offset": [-0.491067, 0.777482]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4838003377465839742, "offsets": {"marker": [-0.791108, 0.857958], "holder": [0.445546, -0.521595]}, "regime": "standard"}
+{"task": "jepa", "seed": 8304043442590210038, "offsets": {"J": [0.526057, -0.029981], "E": [0.066897, 0.768272], "P": [-0.577929, 0.040278], "A": [0.258329, -0.836342]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1294622373399330583, "offsets": {"case": [0.567011, -0.661513], "target": [0.86532, -0.853211]}, "regime": "standard"}
+{"task": "jepa", "seed": 9065608634803259367, "offsets": {"J": [-0.172229, 0.929385], "E": [-0.488948, -0.994825], "P": [-0.406806, 0.737009], "A": [-0.223808, -0.06167]}, "regime": "standard"}
+{"task": "jepa", "seed": 5055529544307860758, "offsets": {"J": [0.747131, 0.692656], "E": [-0.191719, 0.193977], "P": [0.684064, -0.556398], "A": [0.786726, -0.912278]}, "regime": "standard"}
+{"task": "jepa", "seed": 2592236485467313187, "offsets": {"J": [-0.060984, 0.209474], "E": [-0.898999, -0.633385], "P": [-0.53037, -0.15169], "A": [0.122344, 0.378955]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8764269955127224504, "offsets": {"cube": [-0.589405, 0.240274]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2809869430280164657, "offsets": {"case": [0.915555, 0.553219], "target": [0.450641, 0.601247]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 288338428726742334, "offsets": {"J": [-0.769744, -0.187327], "E": [-0.947356, -0.481267], "P": [-0.883824, -0.513911], "A": [0.70314, 0.764414]}, "perturbation": {"block": "A", "new_offset": [-0.580163, 0.984624]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5667013563824332315, "offsets": {"case": [-0.154234, 0.412607], "target": [-0.50876, 0.209454]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 804743711297073944, "offsets": {"case": [-0.560515, 0.387055], "target": [-0.873815, -0.245681]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4558640479408665707, "offsets": {"case": [0.452368, 0.572628], "target": [-0.044725, 0.567009]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5918159165599080612, "offsets": {"case": [0.275399, 0.869227], "target": [0.243068, 0.844931]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8013334330989527965, "offsets": {"cube": [-0.493493, 0.677419]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5959220707004994087, "offsets": {"J": [0.793045, 0.34178], "E": [-0.194261, 0.728593], "P": [0.418243, 0.839301], "A": [-0.223434, -0.552591]}, "perturbation": {"block": "J", "new_offset": [-0.332628, 0.512191]}, "regime": "standard"}
+{"task": "jepa", "seed": 4545954175871247029, "offsets": {"J": [0.757978, -0.818483], "E": [0.868645, -0.727613], "P": [-0.812298, -0.953127], "A": [0.377406, 0.500965]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3236719940010495514, "offsets": {"case": [0.665079, -0.849655], "target": [-0.645234, 0.422294]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1729587856833732787, "offsets": {"cube": [-0.479087, -0.407447]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2175590477903702636, "offsets": {"cube": [0.676776, 0.518028]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5834626083692914254, "offsets": {"cube": [0.29555, 0.322983]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1185643534132180880, "offsets": {"cube": [-0.564862, 0.563488]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8601706525159820335, "offsets": {"cube": [-0.416975, 0.177833]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3074415088665794286, "offsets": {"case": [0.17196, 0.874937], "target": [-0.245078, 0.709137]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4945607178438660152, "offsets": {"J": [0.282385, -0.591098], "E": [-0.289173, 0.331471], "P": [0.23912, -0.731131], "A": [0.305447, 0.645275]}, "perturbation": {"block": "J", "new_offset": [0.014517, 0.07427]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8188540218506814403, "offsets": {"J": [-0.387111, -0.521287], "E": [-0.96452, -0.03724], "P": [-0.137101, 0.472953], "A": [-0.039786, 0.235065]}, "perturbation": {"block": "J", "new_offset": [-0.96056, -0.977711]}, "regime": "standard"}
+{"task": "jepa", "seed": 7722528907359076283, "offsets": {"J": [-0.410447, 0.384922], "E": [0.046015, 0.793902], "P": [0.81882, -0.080608], "A": [-0.528481, -0.222327]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7287681755137824546, "offsets": {"cube": [-0.713494, -0.730712]}, "regime": "standard"}
+{"task": "jepa", "seed": 8849259538637472490, "offsets": {"J": [0.797681, 0.558691], "E": [0.189151, -0.306482], "P": [-0.297392, -0.291524], "A": [0.084338, -0.657784]}, "regime": "standard"}
+{"task": "jepa", "seed": 6900216691437473478, "offsets": {"J": [0.547329, -0.891099], "E": [0.03387, 0.496987], "P": [-0.501156, 0.214037], "A": [0.245789, 0.340668]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3222187468608881367, "offsets": {"case": [-0.854189, -0.839705], "target": [0.750772, -0.184917]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8603938511624923490, "offsets": {"J": [0.677784, 0.574873], "E": [0.447702, -0.559192], "P": [-0.113705, -0.204946], "A": [0.046719, 0.263634]}, "perturbation": {"block": "J", "new_offset": [0.289439, -0.619439]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5922510360757775199, "offsets": {"marker": [0.413391, -0.380037], "holder": [0.593128, 0.186286]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2286222545537259585, "offsets": {"marker": [0.043642, 0.533982], "holder": [-0.70967, 0.023344]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7493735378451092721, "offsets": {"case": [-0.846511, 0.489918], "target": [0.624334, -0.49527]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2283834140099902055, "offsets": {"case": [-0.42957, -0.273333], "target": [0.284574, -0.494719]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2440900321631893394, "offsets": {"marker": [-0.211022, 0.604455], "holder": [0.993805, 0.9627]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4596178249366190376, "offsets": {"case": [0.919369, 0.514917], "target": [0.748077, -0.95255]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5356394172296669157, "offsets": {"marker": [0.859266, -0.330651], "holder": [0.914387, -0.002265]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7928354936159799821, "offsets": {"J": [0.477849, 0.928155], "E": [-0.395312, 0.858293], "P": [-0.14067, 0.058942], "A": [0.773425, 0.505483]}, "perturbation": {"block": "P", "new_offset": [0.923984, -0.037248]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7183275800249395120, "offsets": {"cube": [0.621457, 0.988058]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8807928637571881377, "offsets": {"J": [0.413104, 0.633735], "E": [-0.706976, -0.554624], "P": [0.771851, -0.629499], "A": [-0.226574, 0.05099]}, "perturbation": {"block": "P", "new_offset": [0.202455, 0.2574]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2900135094530546608, "offsets": {"marker": [-0.476778, -0.930271], "holder": [-0.670273, 0.924293]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5203898864597367457, "offsets": {"J": [0.970202, 0.24974], "E": [0.161156, -0.506051], "P": [-0.19228, -0.165166], "A": [0.086469, -0.028271]}, "perturbation": {"block": "J", "new_offset": [-0.478421, -0.697675]}, "regime": "standard"}
+{"task": "jepa", "seed": 2152274765523933660, "offsets": {"J": [0.217785, 0.508785], "E": [0.415427, 0.077977], "P": [-0.841668, -0.149871], "A": [0.510252, -0.469355]}, "regime": "standard"}
+{"task": "jepa", "seed": 1476577110052735594, "offsets": {"J": [-0.368056, -0.597568], "E": [-0.481711, 0.09729], "P": [0.74988, 0.196054], "A": [-0.064235, 0.21001]}, "regime": "standard"}
+{"task": "jepa", "seed": 404436122036760445, "offsets": {"J": [-0.721043, -0.286897], "E": [-0.308924, 0.011844], "P": [-0.595581, 0.571473], "A": [0.213712, 0.332056]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5973184648891881827, "offsets": {"J": [0.815681, 0.739817], "E": [-0.329269, 0.196871], "P": [0.795509, 0.062191], "A": [-0.750513, -0.334429]}, "perturbation": {"block": "P", "new_offset": [-0.837081, -0.343067]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 149310698203033063, "offsets": {"marker": [0.64398, 0.135113], "holder": [0.15389, -0.862711]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8430333069031934144, "offsets": {"cube": [0.931652, -0.253023]}, "regime": "standard"}
+{"task": "jepa", "seed": 1840133328184125902, "offsets": {"J": [0.633802, 0.136938], "E": [-0.340437, -0.274521], "P": [0.23629, -0.092584], "A": [-0.998334, 0.899168]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5397883962965956278, "offsets": {"marker": [0.936419, -0.165122], "holder": [-0.913124, 0.299641]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8714279646164753959, "offsets": {"marker": [0.247862, -0.344013], "holder": [-0.491874, 0.768208]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1076828285424524300, "offsets": {"case": [0.936202, 0.874947], "target": [-0.602148, -0.832855]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7883546548673310490, "offsets": {"marker": [0.392717, -0.72265], "holder": [0.288251, -0.200083]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7389604293470199876, "offsets": {"cube": [0.480734, 0.249157]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8745257292528928992, "offsets": {"marker": [-0.203366, 0.627741], "holder": [-0.476109, 0.279319]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8238973563237620985, "offsets": {"case": [0.792274, -0.7353], "target": [0.977659, 0.359837]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4511998020429351254, "offsets": {"marker": [0.849334, -0.90462], "holder": [-0.519224, 0.891286]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 850179674765578155, "offsets": {"J": [-0.521453, -0.580502], "E": [0.59302, -0.748959], "P": [-0.41503, -0.069258], "A": [-0.426995, -0.954242]}, "perturbation": {"block": "E", "new_offset": [-0.312101, -0.990268]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3260268523595654791, "offsets": {"case": [-0.1725, 0.60877], "target": [0.503493, -0.852195]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6591569285534464583, "offsets": {"marker": [-0.745368, 0.564578], "holder": [0.501371, -0.66917]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2545810573136983334, "offsets": {"marker": [-0.528511, -0.042949], "holder": [-0.97587, -0.802101]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8410546471171338752, "offsets": {"J": [-0.227323, 0.551985], "E": [-0.915674, -0.495509], "P": [-0.251093, 0.53282], "A": [-0.535873, 0.762708]}, "perturbation": {"block": "A", "new_offset": [-0.633634, -0.228987]}, "regime": "standard"}
+{"task": "jepa", "seed": 4452902871154489326, "offsets": {"J": [0.043458, -0.363805], "E": [-0.162942, -0.350984], "P": [0.229408, -0.848501], "A": [-0.643738, 0.788033]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4701178073332389838, "offsets": {"cube": [-0.296789, 0.678076]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 102163093700338514, "offsets": {"case": [0.952951, 0.14215], "target": [-0.389523, 0.349833]}, "regime": "standard"}
+{"task": "jepa", "seed": 8726346809016519436, "offsets": {"J": [0.602145, -0.611537], "E": [0.680139, 0.738064], "P": [0.15045, 0.629835], "A": [0.997861, 0.27485]}, "regime": "standard"}
+{"task": "jepa", "seed": 4698525878322565876, "offsets": {"J": [0.251394, -0.771217], "E": [-0.14484, -0.481711], "P": [0.341919, -0.0572], "A": [-0.140153, -0.046955]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8640998382276627888, "offsets": {"case": [-0.846319, 0.564348], "target": [0.636526, -0.9476]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8633770028879094087, "offsets": {"marker": [-0.493027, -0.066549], "holder": [0.830572, 0.586024]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1597339655567470373, "offsets": {"J": [-0.453354, 0.139652], "E": [0.019278, 0.64451], "P": [0.535014, -0.700993], "A": [-0.511769, -0.911953]}, "perturbation": {"block": "P", "new_offset": [0.630195, 0.330019]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5722355980133797414, "offsets": {"marker": [0.721051, 0.854308], "holder": [0.338724, -0.162603]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7082909160585464846, "offsets": {"J": [0.52276, -0.169105], "E": [0.662608, -0.634957], "P": [0.504855, 0.509982], "A": [-0.583993, -0.885066]}, "perturbation": {"block": "J", "new_offset": [-0.170732, 0.699599]}, "regime": "standard"}
+{"task": "jepa", "seed": 7809282330125619366, "offsets": {"J": [-0.817272, -0.937879], "E": [-0.895924, 0.205085], "P": [0.036122, -0.638294], "A": [-0.341351, 0.757796]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1242911926805719414, "offsets": {"J": [0.548294, 0.144908], "E": [-0.399047, 0.092656], "P": [0.076995, 0.450145], "A": [-0.508604, -0.858135]}, "perturbation": {"block": "A", "new_offset": [0.540539, 0.23507]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2548543897926286371, "offsets": {"J": [-0.11535, 0.860397], "E": [0.212901, -0.078966], "P": [-0.372663, 0.959934], "A": [0.856537, -0.583706]}, "perturbation": {"block": "J", "new_offset": [-0.01353, -0.918511]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8570409027041728822, "offsets": {"cube": [0.576302, -0.139653]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 22504326125496342, "offsets": {"case": [-0.08979, -0.659837], "target": [0.471642, 0.123305]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4424608734954176165, "offsets": {"cube": [-0.149949, 0.160526]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5971238611327225945, "offsets": {"cube": [0.105756, -0.253309]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2462051392586003108, "offsets": {"cube": [-0.862503, -0.017967]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 433310259899281169, "offsets": {"J": [0.609563, -0.773086], "E": [0.614772, -0.611107], "P": [0.316489, 0.069603], "A": [0.597202, 0.285833]}, "perturbation": {"block": "E", "new_offset": [0.816994, 0.138242]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8916106678164844784, "offsets": {"case": [0.489975, 0.308185], "target": [0.707101, 0.766371]}, "regime": "standard"}
+{"task": "jepa", "seed": 2763265487783898928, "offsets": {"J": [-0.423726, 0.484981], "E": [-0.079574, -0.741857], "P": [0.947976, 0.536117], "A": [0.939458, -0.7989]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5669354482061712009, "offsets": {"cube": [-0.629451, 0.022742]}, "regime": "standard"}
+{"task": "jepa", "seed": 8995478134376959163, "offsets": {"J": [0.97747, -0.948866], "E": [-0.359522, 0.587786], "P": [0.65925, 0.689538], "A": [0.736751, -0.584659]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4111764877918303568, "offsets": {"cube": [-0.168515, 0.540511]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1263491771127013683, "offsets": {"J": [0.085921, -0.860076], "E": [0.926185, -0.514001], "P": [-0.42994, 0.877812], "A": [-0.502116, 0.073388]}, "perturbation": {"block": "E", "new_offset": [0.857877, 0.106079]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1005213642876348006, "offsets": {"case": [-0.86015, -0.885354], "target": [0.119209, -0.544286]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3046965800792840750, "offsets": {"case": [0.595587, -0.623633], "target": [-0.290901, 0.007698]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1586796121326858748, "offsets": {"cube": [-0.875685, -0.584532]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4886990062005210957, "offsets": {"marker": [0.484514, 0.802526], "holder": [-0.147513, 0.420718]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1917118061889768196, "offsets": {"cube": [0.996605, -0.419858]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7845801690866317072, "offsets": {"cube": [0.0791, -0.353332]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4944601988343038350, "offsets": {"marker": [0.358495, 0.820062], "holder": [-0.949179, 0.859855]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1279885564432836277, "offsets": {"marker": [0.816264, 0.984583], "holder": [0.485736, -0.483051]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4991256955812186733, "offsets": {"J": [-0.277793, -0.365059], "E": [-0.647431, 0.270277], "P": [0.493327, -0.677269], "A": [-0.704777, -0.948743]}, "perturbation": {"block": "P", "new_offset": [-0.072591, -0.261419]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5052888386559396508, "offsets": {"case": [-0.664408, -0.341548], "target": [0.225462, -0.721755]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8953111397951813889, "offsets": {"cube": [-0.491738, 0.918902]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1972944917955595626, "offsets": {"case": [0.662937, -0.05552], "target": [-0.601571, -0.393436]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4945683737090447808, "offsets": {"cube": [-0.132801, 0.625328]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 663402558036718602, "offsets": {"cube": [-0.122279, -0.906279]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3026611018443600230, "offsets": {"J": [0.941738, -0.408785], "E": [0.165603, 0.043939], "P": [-0.747346, 0.235712], "A": [-0.339306, -0.525995]}, "perturbation": {"block": "E", "new_offset": [-0.186578, 0.599451]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7529078494931701828, "offsets": {"cube": [-0.790866, 0.674854]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5218267764365997370, "offsets": {"case": [-0.396449, -0.805197], "target": [0.01344, 0.575477]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3110043082225169866, "offsets": {"marker": [0.54805, 0.604747], "holder": [0.595839, 0.788946]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1593300196085776627, "offsets": {"J": [-0.063704, 0.557631], "E": [-0.186516, 0.818981], "P": [-0.966639, -0.950916], "A": [-0.593163, 0.855336]}, "perturbation": {"block": "J", "new_offset": [0.189592, -0.634308]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2002865150796184534, "offsets": {"marker": [0.027939, -0.952612], "holder": [0.242608, 0.773422]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6634771829660803867, "offsets": {"marker": [-0.216279, 0.895104], "holder": [-0.133787, -0.976768]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8683459677441961084, "offsets": {"cube": [-0.869397, -0.501814]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2489255301179574677, "offsets": {"J": [0.596577, 0.160288], "E": [-0.235335, -0.989129], "P": [-0.396291, -0.169772], "A": [-0.913266, 0.788022]}, "perturbation": {"block": "E", "new_offset": [0.003344, 0.668471]}, "regime": "standard"}
+{"task": "jepa", "seed": 8904250041760360218, "offsets": {"J": [-0.081491, -0.677968], "E": [0.477579, 0.046274], "P": [0.720849, -0.852178], "A": [0.790285, -0.922777]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8858794105442730350, "offsets": {"cube": [0.071184, 0.326852]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5639088949814963648, "offsets": {"J": [-0.88399, -0.576384], "E": [-0.669331, 0.922498], "P": [-0.013699, -0.055089], "A": [0.157331, 0.025788]}, "perturbation": {"block": "J", "new_offset": [0.649881, 0.81675]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4088986441273095102, "offsets": {"marker": [0.5631, 0.363977], "holder": [0.568457, -0.081116]}, "regime": "standard"}
+{"task": "jepa", "seed": 7746322295420939157, "offsets": {"J": [0.890194, 0.492831], "E": [-0.778436, 0.33572], "P": [-0.498054, 0.378289], "A": [0.062696, 0.250108]}, "regime": "standard"}
+{"task": "jepa", "seed": 2671695942417239500, "offsets": {"J": [0.792152, -0.857611], "E": [-0.671244, 0.339488], "P": [-0.627442, 0.981219], "A": [0.368706, 0.290953]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7649889738334316248, "offsets": {"J": [0.100519, -0.332795], "E": [0.459423, -0.978181], "P": [-0.129738, -0.339422], "A": [0.729494, 0.543384]}, "perturbation": {"block": "P", "new_offset": [-0.920785, -0.494086]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6786764350658186525, "offsets": {"J": [0.857551, -0.832347], "E": [0.479633, -0.561284], "P": [-0.249377, -0.924941], "A": [0.381558, -0.125621]}, "perturbation": {"block": "J", "new_offset": [-0.88293, 0.058362]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1844271319489634401, "offsets": {"marker": [-0.961736, 0.048505], "holder": [-0.641226, -0.245144]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5236796736673700443, "offsets": {"cube": [0.604327, -0.327033]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6553697333423243265, "offsets": {"cube": [0.599817, -0.517383]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1658610445795697410, "offsets": {"marker": [-0.254321, 0.764021], "holder": [0.269367, -0.494971]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6189964782764644990, "offsets": {"case": [0.116993, -0.399744], "target": [0.249437, 0.811043]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3129926207541457599, "offsets": {"marker": [0.759899, 0.337814], "holder": [0.893415, -0.333277]}, "regime": "standard"}
+{"task": "jepa", "seed": 7104802515577915135, "offsets": {"J": [-0.696384, -0.247576], "E": [-0.266974, -0.288895], "P": [0.195985, 0.925602], "A": [0.98262, -0.86914]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5587789762712565213, "offsets": {"cube": [-0.50524, 0.580972]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1584467555778925318, "offsets": {"marker": [-0.553528, -0.111418], "holder": [0.155362, 0.61614]}, "regime": "standard"}
+{"task": "jepa", "seed": 1211764755708311054, "offsets": {"J": [-0.248281, -0.316498], "E": [0.659017, 0.829138], "P": [-0.915248, -0.409969], "A": [-0.575685, -0.418585]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4466982442731565342, "offsets": {"cube": [-0.442136, -0.279142]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8300058856210502441, "offsets": {"cube": [-0.872625, -0.805766]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4204680482166226960, "offsets": {"case": [-0.808887, -0.15598], "target": [0.880178, -0.76705]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7315842097504575745, "offsets": {"marker": [-0.710579, -0.777311], "holder": [-0.925493, 0.583559]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6871618607448113285, "offsets": {"case": [0.894597, 0.328543], "target": [0.917252, 0.90211]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8235824281394002150, "offsets": {"cube": [-0.974641, 0.457838]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2916722075491112079, "offsets": {"J": [-0.039683, 0.67672], "E": [0.096034, -0.327049], "P": [0.769353, 0.61418], "A": [0.378815, 0.272193]}, "perturbation": {"block": "E", "new_offset": [0.559041, -0.908104]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3680478518540207215, "offsets": {"marker": [0.550403, -0.014375], "holder": [-0.807982, -0.95227]}, "regime": "standard"}
+{"task": "jepa", "seed": 5462721075994387245, "offsets": {"J": [-0.027404, 0.134584], "E": [-0.956975, 0.813404], "P": [-0.971782, -0.115303], "A": [0.654236, -0.989019]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2625877720344868734, "offsets": {"J": [-0.298051, 0.807266], "E": [-0.429607, 0.687821], "P": [0.647218, -0.945013], "A": [-0.340618, 0.066465]}, "perturbation": {"block": "A", "new_offset": [0.582364, -0.877078]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 9130785103361102748, "offsets": {"cube": [0.478987, 0.460285]}, "regime": "standard"}
+{"task": "jepa", "seed": 1037612820417564975, "offsets": {"J": [-0.250853, 0.467715], "E": [-0.259393, 0.277739], "P": [-0.925139, -0.376172], "A": [-0.971059, -0.119228]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 723982735401776121, "offsets": {"cube": [0.575826, -0.962793]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8460344491702422134, "offsets": {"J": [0.400051, -0.282903], "E": [-0.307202, 0.845169], "P": [-0.020006, -0.316304], "A": [-0.482636, 0.064597]}, "perturbation": {"block": "A", "new_offset": [0.276734, 0.543162]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5540306073388305935, "offsets": {"J": [0.0458, 0.691354], "E": [0.926157, -0.725847], "P": [-0.098455, -0.142683], "A": [-0.896977, 0.696731]}, "perturbation": {"block": "P", "new_offset": [0.425574, -0.569246]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8684744509996004117, "offsets": {"case": [0.637721, -0.414732], "target": [0.650115, 0.291637]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3002159411406267350, "offsets": {"cube": [-0.418147, -0.757751]}, "regime": "standard"}
+{"task": "jepa", "seed": 1642895456459355885, "offsets": {"J": [-0.581982, -0.403652], "E": [-0.24845, -0.931999], "P": [0.383143, 0.49487], "A": [-0.62988, 0.265246]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1670487477195335495, "offsets": {"cube": [-0.880199, -0.165758]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4325869992567616163, "offsets": {"case": [-0.600427, 0.057394], "target": [0.867755, -0.577122]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6435664633208673005, "offsets": {"J": [0.435073, -0.555333], "E": [-0.758651, -0.769053], "P": [-0.707684, -0.656611], "A": [0.267709, 0.198626]}, "perturbation": {"block": "E", "new_offset": [0.524439, 0.222264]}, "regime": "standard"}
+{"task": "jepa", "seed": 9031248279311388051, "offsets": {"J": [0.944048, 0.016586], "E": [-0.857477, -0.844049], "P": [-0.541486, 0.553374], "A": [0.58902, 0.328142]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3552341498174380649, "offsets": {"cube": [-0.034359, -0.353542]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5483726854754803527, "offsets": {"marker": [0.181144, 0.700362], "holder": [0.681401, -0.902437]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5992777995998163260, "offsets": {"J": [0.394667, 0.090555], "E": [-0.933332, 0.608845], "P": [-0.705352, -0.924317], "A": [0.86589, -0.132148]}, "perturbation": {"block": "E", "new_offset": [-0.413154, 0.256055]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4976388938954094504, "offsets": {"marker": [-0.810961, -0.617749], "holder": [0.86593, -0.127929]}, "regime": "standard"}
+{"task": "jepa", "seed": 4686569719455222687, "offsets": {"J": [0.313855, 0.395475], "E": [-0.139192, -0.946605], "P": [0.100939, -0.890549], "A": [-0.256166, 0.66015]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6884034349955912568, "offsets": {"cube": [-0.950783, -0.755173]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2647143302515595748, "offsets": {"cube": [0.461232, -0.497876]}, "regime": "standard"}
+{"task": "jepa", "seed": 6904063783636565182, "offsets": {"J": [0.582272, -0.92847], "E": [0.217572, -0.055046], "P": [0.260705, -0.675595], "A": [0.361754, -0.287669]}, "regime": "standard"}
+{"task": "jepa", "seed": 5357688187108557847, "offsets": {"J": [0.212864, -0.559151], "E": [-0.57701, -0.556655], "P": [-0.711017, 0.360048], "A": [0.333105, -0.448271]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1370856532721548285, "offsets": {"case": [-0.719764, 0.302861], "target": [0.745469, 0.914507]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3878264516226705176, "offsets": {"case": [0.571917, 0.174401], "target": [-0.729221, -0.562563]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4912731914718735273, "offsets": {"J": [0.409598, 0.006903], "E": [-0.352874, 0.679661], "P": [-0.551554, -0.909936], "A": [-0.148916, 0.432251]}, "perturbation": {"block": "E", "new_offset": [-0.271885, -0.229572]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 319415968482432591, "offsets": {"case": [-0.507058, 0.286413], "target": [-0.10507, 0.64904]}, "regime": "standard"}
+{"task": "jepa", "seed": 7235877624941223117, "offsets": {"J": [-0.546682, -0.004717], "E": [-0.61745, -0.14015], "P": [-0.112668, -0.495488], "A": [-0.36874, 0.428434]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8318288521773505186, "offsets": {"cube": [-0.09712, -0.487446]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6098500131519079705, "offsets": {"marker": [0.242684, -0.412841], "holder": [-0.667166, 0.270474]}, "regime": "standard"}
+{"task": "jepa", "seed": 4256739418818455798, "offsets": {"J": [-0.846117, 0.284924], "E": [0.811145, 0.698475], "P": [-0.475968, -0.862905], "A": [0.371184, 0.957797]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7743760265853227298, "offsets": {"case": [-0.068123, 0.875063], "target": [-0.483884, 0.685696]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4138806723399839376, "offsets": {"case": [-0.560769, -0.955485], "target": [0.384086, -0.817368]}, "regime": "standard"}
+{"task": "jepa", "seed": 9167636164086527555, "offsets": {"J": [0.675915, 0.041457], "E": [-0.146829, 0.752123], "P": [-0.498339, 0.526015], "A": [0.77427, 0.306436]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4910861600617608949, "offsets": {"marker": [-0.34487, -0.787731], "holder": [-0.45944, 0.80543]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3165821583062629591, "offsets": {"marker": [0.095019, -0.309229], "holder": [0.629066, -0.213581]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6741953027399960650, "offsets": {"marker": [0.293569, 0.270362], "holder": [0.421631, -0.512778]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1176924881011400618, "offsets": {"case": [-0.686823, -0.124927], "target": [-0.661613, -0.708898]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6055243851159834653, "offsets": {"cube": [0.014978, 0.536795]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 243655736841437356, "offsets": {"case": [0.914569, 0.913955], "target": [0.943156, 0.764689]}, "regime": "standard"}
+{"task": "jepa", "seed": 123596135008932404, "offsets": {"J": [-0.94785, 0.527127], "E": [-0.738922, -0.78986], "P": [-0.914652, 0.398667], "A": [-0.516603, -0.25202]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5596590037035626896, "offsets": {"cube": [0.992213, -0.354619]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 382137567589835723, "offsets": {"cube": [0.449403, 0.929797]}, "regime": "standard"}
+{"task": "jepa", "seed": 668984851839771723, "offsets": {"J": [-0.972449, -0.370027], "E": [0.382505, -0.707167], "P": [-0.864706, -0.588743], "A": [-0.988554, -0.134223]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 946800721141045919, "offsets": {"cube": [-0.771547, 0.524638]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6316574452292405465, "offsets": {"J": [-0.800996, -0.900316], "E": [-0.586525, 0.530358], "P": [-0.009746, -0.23161], "A": [0.981783, 0.199523]}, "perturbation": {"block": "P", "new_offset": [0.144386, 0.545468]}, "regime": "standard"}
+{"task": "jepa", "seed": 2855680125734499058, "offsets": {"J": [-0.765056, 0.560492], "E": [0.610467, 0.939599], "P": [0.199616, 0.267187], "A": [-0.812075, -0.656346]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2240703723088851646, "offsets": {"cube": [-0.409337, -0.765271]}, "regime": "standard"}
+{"task": "jepa", "seed": 9192147706739483193, "offsets": {"J": [0.071258, -0.432141], "E": [-0.935722, 0.635194], "P": [0.040798, -0.423943], "A": [-0.998904, -0.774488]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1164045512020421243, "offsets": {"case": [0.710164, -0.128887], "target": [0.852581, -0.03182]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1280574088704698410, "offsets": {"marker": [0.848763, -0.883024], "holder": [-0.024139, -0.47104]}, "regime": "standard"}
+{"task": "jepa", "seed": 4584739965719069734, "offsets": {"J": [0.167086, -0.19516], "E": [-0.940898, -0.196104], "P": [0.227508, -0.780533], "A": [0.15767, 0.724198]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 578302254665759200, "offsets": {"J": [-0.23295, -0.769616], "E": [-0.90627, 0.680194], "P": [-0.064371, -0.349676], "A": [0.15014, 0.928246]}, "perturbation": {"block": "A", "new_offset": [0.346047, -0.403837]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1296066618622995692, "offsets": {"marker": [0.753777, -0.955699], "holder": [-0.001481, -0.760418]}, "regime": "standard"}
+{"task": "jepa", "seed": 7083484801050532138, "offsets": {"J": [0.502139, -0.397731], "E": [-0.142689, 0.670401], "P": [-0.577548, 0.940729], "A": [0.185758, 0.729215]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8574357589414209649, "offsets": {"J": [0.361619, 0.681506], "E": [0.815, 0.378461], "P": [-0.408277, -0.50208], "A": [-0.85335, 0.251833]}, "perturbation": {"block": "A", "new_offset": [0.520009, -0.934737]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2572335690643476955, "offsets": {"cube": [-0.882594, -0.557173]}, "regime": "standard"}
+{"task": "jepa", "seed": 6811543034657498834, "offsets": {"J": [0.746477, 0.495916], "E": [0.229124, 0.579542], "P": [0.381424, -0.482848], "A": [-0.204864, 0.774104]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7472388993513166519, "offsets": {"case": [0.549226, 0.186695], "target": [-0.608596, -0.145868]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4047358849627293532, "offsets": {"marker": [-0.994799, 0.891323], "holder": [0.852566, -0.050536]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3112258147080730206, "offsets": {"cube": [0.354768, -0.396053]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2487530612194513056, "offsets": {"cube": [-0.213524, 0.52182]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4612106588390566803, "offsets": {"cube": [0.205358, 0.814917]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5001883701989045674, "offsets": {"cube": [-0.448408, -0.050689]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1249916009640405384, "offsets": {"case": [0.881216, 0.040747], "target": [0.362043, -0.164888]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3489176872771804880, "offsets": {"case": [0.102453, -0.226163], "target": [-0.276576, 0.227987]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6150796378591153293, "offsets": {"case": [-0.94024, 0.692656], "target": [-0.033803, 0.6757]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8456457728273882272, "offsets": {"marker": [0.809819, 0.479644], "holder": [0.144274, 0.879353]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5394897042146446661, "offsets": {"J": [-0.033619, 0.789326], "E": [0.861056, -0.752136], "P": [0.045398, -0.467547], "A": [0.113443, 0.531508]}, "perturbation": {"block": "A", "new_offset": [-0.805248, 0.108154]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8589923617243285298, "offsets": {"case": [-0.895516, -0.82085], "target": [-0.0085, 0.403989]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4837918142827131660, "offsets": {"cube": [0.985573, 0.350227]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8572461134750477034, "offsets": {"marker": [0.903706, -0.165838], "holder": [0.98233, -0.9229]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5658401375073794201, "offsets": {"case": [0.924733, -0.53557], "target": [-0.184484, 0.340208]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2967638467801935906, "offsets": {"J": [0.865201, -0.778637], "E": [0.847638, -0.665738], "P": [0.028964, -0.30612], "A": [-0.52869, -0.195598]}, "perturbation": {"block": "P", "new_offset": [-0.608171, -0.909794]}, "regime": "standard"}
+{"task": "jepa", "seed": 4507532636065406353, "offsets": {"J": [0.638739, 0.41686], "E": [0.432193, 0.82488], "P": [0.09789, 0.932072], "A": [0.687163, -0.44959]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4696488541855619602, "offsets": {"case": [0.763966, 0.040023], "target": [-0.093583, 0.220589]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8147110152515171222, "offsets": {"case": [0.572067, 0.714204], "target": [0.034634, -0.440702]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7237168379473325275, "offsets": {"cube": [0.973845, 0.801737]}, "regime": "standard"}
+{"task": "jepa", "seed": 7936539943128029791, "offsets": {"J": [-0.504975, 0.610139], "E": [-0.93176, -0.328377], "P": [-0.574723, 0.317706], "A": [-0.421703, -0.710784]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7072407847925136556, "offsets": {"marker": [0.846478, 0.891932], "holder": [0.545396, 0.857119]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 954359047540444768, "offsets": {"marker": [0.177649, 0.9067], "holder": [-0.592346, 0.661425]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1594413569613642739, "offsets": {"case": [0.621465, -0.409152], "target": [-0.647709, 0.891202]}, "regime": "standard"}
+{"task": "jepa", "seed": 9122968343664406502, "offsets": {"J": [-0.85768, -0.347217], "E": [0.615315, -0.192166], "P": [-0.884239, 0.153255], "A": [-0.217528, -0.072614]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4428835291385951883, "offsets": {"cube": [0.48844, 0.67796]}, "regime": "standard"}
+{"task": "jepa", "seed": 6059148344578256976, "offsets": {"J": [-0.581232, 0.746018], "E": [0.157274, -0.095639], "P": [-0.762151, 0.843464], "A": [-0.388908, 0.817296]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6494643144506920689, "offsets": {"case": [-0.117837, -0.613815], "target": [-0.092152, 0.999081]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6181470512114246058, "offsets": {"J": [0.055729, -0.435597], "E": [-0.662067, 0.161181], "P": [0.335531, 0.454063], "A": [0.450941, 0.474895]}, "perturbation": {"block": "J", "new_offset": [0.825955, 0.75796]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8778854075044004717, "offsets": {"J": [0.599542, 0.87042], "E": [-0.53033, -0.430827], "P": [0.348343, 0.576726], "A": [-0.511483, 0.274602]}, "perturbation": {"block": "J", "new_offset": [-0.400715, 0.71253]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7998434742098487057, "offsets": {"cube": [-0.140988, -0.018888]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 9192463993879869144, "offsets": {"marker": [0.380114, -0.190429], "holder": [0.877107, 0.205941]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4164237787837504760, "offsets": {"case": [-0.840819, -0.136651], "target": [0.798062, -0.023733]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1371014803607537345, "offsets": {"cube": [-0.417483, -0.276268]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8498854129070693646, "offsets": {"J": [0.32795, 0.73258], "E": [0.094468, -0.497832], "P": [0.993234, -0.075821], "A": [-0.756846, -0.268336]}, "perturbation": {"block": "J", "new_offset": [-0.006868, 0.0958]}, "regime": "standard"}
+{"task": "jepa", "seed": 7696331539110273367, "offsets": {"J": [-0.683392, -0.027194], "E": [0.021276, -0.44522], "P": [-0.828691, 0.4929], "A": [-0.870575, 0.384753]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2219245239168005109, "offsets": {"case": [0.479123, 0.160346], "target": [0.316413, 0.000507]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2632437008006594518, "offsets": {"cube": [-0.824237, -0.134903]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5893443656699392164, "offsets": {"case": [-0.379097, -0.234712], "target": [0.214344, 0.816151]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 544993780479267255, "offsets": {"cube": [0.563969, -0.034654]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4327040903592741475, "offsets": {"cube": [0.160614, -0.602809]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6154216472608067647, "offsets": {"cube": [-0.581387, -0.926468]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6024418728123877021, "offsets": {"cube": [-0.596714, 0.821141]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6047756953523544471, "offsets": {"J": [-0.200412, -0.61981], "E": [0.615914, 0.46371], "P": [0.478958, 0.258919], "A": [-0.17379, 0.814999]}, "perturbation": {"block": "P", "new_offset": [-0.433166, -0.634427]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2663999042598148533, "offsets": {"marker": [0.305547, 0.232366], "holder": [-0.147712, -0.531258]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2066854687339083625, "offsets": {"J": [-0.277041, 0.089555], "E": [0.465966, -0.368707], "P": [-0.192083, -0.090813], "A": [0.66984, -0.230538]}, "perturbation": {"block": "P", "new_offset": [0.786885, -0.855047]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1293675532728530141, "offsets": {"marker": [0.359463, 0.734878], "holder": [-0.64513, 0.903506]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8038101740737887208, "offsets": {"case": [0.121565, 0.228936], "target": [-0.42175, -0.894525]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1042178561978467711, "offsets": {"marker": [-0.994776, 0.228762], "holder": [0.585006, -0.119305]}, "regime": "standard"}
+{"task": "jepa", "seed": 6330099158016599941, "offsets": {"J": [0.322535, -0.609635], "E": [-0.232128, -0.497159], "P": [0.690898, -0.066809], "A": [0.954517, -0.66687]}, "regime": "standard"}
+{"task": "jepa", "seed": 3917044932590115528, "offsets": {"J": [0.047014, 0.964829], "E": [-0.464106, -0.386391], "P": [-0.939816, 0.82237], "A": [-0.326501, 0.660484]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3684403044528168219, "offsets": {"marker": [-0.25837, -0.720536], "holder": [-0.56619, 0.360751]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1588908654177790084, "offsets": {"marker": [0.849863, 0.653806], "holder": [-0.974235, 0.656505]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1443568128359308358, "offsets": {"case": [0.626358, -0.410504], "target": [-0.502021, -0.242476]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8086380575296709594, "offsets": {"cube": [0.633611, -0.698789]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 9084309761956694721, "offsets": {"cube": [0.30754, 0.550417]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4587725193949698522, "offsets": {"case": [0.920703, -0.873078], "target": [0.545002, -0.697112]}, "regime": "standard"}
+{"task": "jepa", "seed": 8988113762450755417, "offsets": {"J": [0.438549, -0.481456], "E": [0.58688, -0.661307], "P": [-0.538635, -0.465351], "A": [0.70851, 0.282983]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 147083310084683680, "offsets": {"J": [-0.978642, -0.284175], "E": [-0.169032, 0.715838], "P": [0.115065, 0.498915], "A": [-0.402432, 0.816917]}, "perturbation": {"block": "E", "new_offset": [-0.178795, 0.159043]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4324530676115784836, "offsets": {"cube": [0.697432, 0.294296]}, "regime": "standard"}
+{"task": "jepa", "seed": 2423197385853779221, "offsets": {"J": [-0.987766, -0.111275], "E": [0.397095, -0.810988], "P": [0.478114, 0.958646], "A": [-0.090818, -0.117322]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5456619912439452879, "offsets": {"cube": [0.611857, 0.920887]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4018966448072189508, "offsets": {"J": [0.77936, 0.593681], "E": [-0.409722, -0.613323], "P": [0.775062, 0.035903], "A": [0.975937, -0.959169]}, "perturbation": {"block": "E", "new_offset": [-0.040404, 0.255076]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4995703220391340224, "offsets": {"marker": [-0.24395, -0.737469], "holder": [-0.891436, 0.532317]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6155128997948531046, "offsets": {"J": [-0.004545, 0.312396], "E": [0.677737, 0.731993], "P": [0.003234, 0.428916], "A": [0.233947, -0.553617]}, "perturbation": {"block": "A", "new_offset": [-0.972258, -0.481605]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4495717906169834816, "offsets": {"J": [0.360483, 0.567031], "E": [-0.153277, 0.14155], "P": [-0.67101, 0.645887], "A": [0.976893, -0.561712]}, "perturbation": {"block": "J", "new_offset": [-0.747382, 0.724071]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6521555694752475369, "offsets": {"cube": [-0.571136, -0.961474]}, "regime": "standard"}
+{"task": "jepa", "seed": 1767219925626003832, "offsets": {"J": [-0.318629, -0.47091], "E": [0.500953, -0.149229], "P": [0.792821, 0.255711], "A": [0.807013, 0.044888]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8398296051614617108, "offsets": {"case": [0.629867, -0.813892], "target": [0.413309, -0.730233]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7731324638240248479, "offsets": {"J": [-0.773442, -0.143301], "E": [-0.640671, -0.179206], "P": [0.047788, -0.444145], "A": [-0.125307, -0.818634]}, "perturbation": {"block": "A", "new_offset": [-0.869079, 0.128339]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1185874068057601942, "offsets": {"case": [-0.837513, -0.219082], "target": [0.094438, -0.46463]}, "regime": "standard"}
+{"task": "jepa", "seed": 3637145047307615184, "offsets": {"J": [-0.060966, 0.508457], "E": [0.060985, 0.621558], "P": [0.857912, 0.13142], "A": [-0.49232, 0.167001]}, "regime": "standard"}
+{"task": "jepa", "seed": 7418786833262879798, "offsets": {"J": [0.730125, -0.585564], "E": [0.133531, 0.51174], "P": [0.518021, -0.781062], "A": [0.027793, -0.662335]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3343250059121329112, "offsets": {"J": [0.782555, 0.546484], "E": [0.640889, -0.446349], "P": [0.317087, -0.661787], "A": [0.192346, -0.556776]}, "perturbation": {"block": "P", "new_offset": [0.920678, -0.708216]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3059497072284354247, "offsets": {"cube": [0.820248, 0.966632]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3746962532863769747, "offsets": {"case": [-0.03131, -0.240173], "target": [-0.340105, 0.69309]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8838038101222099035, "offsets": {"J": [-0.880803, 0.833204], "E": [0.702964, 0.99174], "P": [0.253789, 0.90888], "A": [0.282796, -0.615407]}, "perturbation": {"block": "A", "new_offset": [-0.215406, 0.965298]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6484491933233415936, "offsets": {"J": [-0.490824, 0.372959], "E": [-0.601307, -0.672808], "P": [0.139673, -0.878697], "A": [-0.594193, -0.422989]}, "perturbation": {"block": "A", "new_offset": [0.886063, 0.028426]}, "regime": "standard"}
+{"task": "jepa", "seed": 6256969757501926357, "offsets": {"J": [0.935374, -0.88667], "E": [-0.807528, 0.879751], "P": [-0.458498, 0.21393], "A": [0.667558, 0.63173]}, "regime": "standard"}
+{"task": "jepa", "seed": 4619712294019751906, "offsets": {"J": [0.475819, 0.387001], "E": [-0.882349, -0.992031], "P": [0.602116, 0.078542], "A": [-0.808667, 0.725213]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1972696201281773756, "offsets": {"J": [-0.292435, 0.152477], "E": [0.174794, 0.043254], "P": [-0.562261, -0.682589], "A": [0.318606, -0.076073]}, "perturbation": {"block": "E", "new_offset": [-0.924244, -0.562052]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4555094864812694755, "offsets": {"cube": [-0.702066, -0.065385]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4295700113061125406, "offsets": {"marker": [0.482027, 0.672515], "holder": [0.362636, -0.133483]}, "regime": "standard"}
+{"task": "jepa", "seed": 1987491816197868130, "offsets": {"J": [0.575922, 0.622359], "E": [-0.888185, -0.126065], "P": [-0.225776, 0.381275], "A": [0.622582, -0.366513]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8449339573864219442, "offsets": {"cube": [-0.443486, -0.275367]}, "regime": "standard"}
+{"task": "jepa", "seed": 5368390420843651040, "offsets": {"J": [-0.674906, 0.752895], "E": [-0.122405, 0.283722], "P": [0.432376, -0.1914], "A": [-0.757361, -0.374327]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8931678061234741334, "offsets": {"marker": [-0.275729, -0.714993], "holder": [-0.219331, -0.821682]}, "regime": "standard"}
+{"task": "jepa", "seed": 6945652459697491929, "offsets": {"J": [0.474359, -0.414165], "E": [-0.074979, 0.696395], "P": [-0.236455, -0.316886], "A": [-0.849454, -0.725957]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2169862224903832296, "offsets": {"cube": [-0.742807, 0.394691]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1611754382204924233, "offsets": {"case": [-0.432185, -0.351742], "target": [-0.651825, 0.331016]}, "regime": "standard"}
+{"task": "jepa", "seed": 8527773863530290639, "offsets": {"J": [0.443473, 0.406887], "E": [0.911535, 0.584075], "P": [0.450235, 0.126974], "A": [-0.640496, -0.973059]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5113117688926236310, "offsets": {"cube": [-0.231184, -0.603657]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4881306648729747994, "offsets": {"case": [0.839022, 0.895522], "target": [0.146742, 0.107788]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4838363952535371512, "offsets": {"cube": [-0.471949, -0.772264]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7810606450021159936, "offsets": {"marker": [-0.607245, 0.481224], "holder": [0.300847, 0.094557]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5364693081063681534, "offsets": {"J": [0.5348, -0.650527], "E": [0.237874, -0.740433], "P": [0.541551, -0.570956], "A": [-0.466373, 0.37236]}, "perturbation": {"block": "P", "new_offset": [0.100754, 0.465289]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4856121291606667792, "offsets": {"cube": [-0.319531, 0.20797]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6766273329403415566, "offsets": {"marker": [0.480319, -0.339681], "holder": [-0.715153, 0.177026]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6804185691912296808, "offsets": {"J": [-0.951753, -0.003118], "E": [-0.371882, 0.153401], "P": [0.955878, -0.576666], "A": [-0.111468, 0.616844]}, "perturbation": {"block": "J", "new_offset": [-0.746953, 0.621323]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3566610019811430925, "offsets": {"case": [-0.432058, 0.394607], "target": [-0.196347, -0.386531]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5864114327721340827, "offsets": {"cube": [-0.728029, -0.372471]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5526449347134314460, "offsets": {"J": [0.993439, -0.093185], "E": [0.387815, -0.151712], "P": [0.098082, 0.834131], "A": [0.57909, 0.071681]}, "perturbation": {"block": "E", "new_offset": [-0.730764, 0.399552]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4878443396240478666, "offsets": {"marker": [0.250361, 0.58309], "holder": [-0.553519, 0.883965]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7695937157817890748, "offsets": {"case": [0.133565, -0.409333], "target": [-0.965865, 0.741593]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 635073402620025581, "offsets": {"J": [-0.93543, -0.017562], "E": [-0.714825, -0.462007], "P": [-0.705901, -0.674255], "A": [0.366149, 0.618761]}, "perturbation": {"block": "A", "new_offset": [-0.639003, -0.855381]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 144231580806211278, "offsets": {"case": [0.206958, 0.4935], "target": [0.738041, 0.309174]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5200580865532483271, "offsets": {"cube": [-0.029907, -0.740639]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7352811082718137831, "offsets": {"cube": [0.631354, 0.750225]}, "regime": "standard"}
+{"task": "jepa", "seed": 1335451341562007271, "offsets": {"J": [-0.615979, -0.626784], "E": [0.587059, -0.744549], "P": [-0.057824, -0.939406], "A": [-0.436353, -0.446036]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7543807688009910244, "offsets": {"J": [-0.033697, -0.959042], "E": [-0.177285, -0.999844], "P": [0.653335, 0.121475], "A": [-0.107128, -0.748457]}, "perturbation": {"block": "J", "new_offset": [0.736002, -0.437748]}, "regime": "standard"}
+{"task": "jepa", "seed": 1882921196515024448, "offsets": {"J": [0.572499, -0.292266], "E": [-0.473892, 0.64206], "P": [0.832155, -0.605585], "A": [-0.520985, 0.814885]}, "regime": "standard"}
+{"task": "jepa", "seed": 3295811657345663799, "offsets": {"J": [0.483859, -0.198937], "E": [0.281499, -0.636132], "P": [0.92656, -0.60276], "A": [-0.964946, -0.46093]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4637051608794781496, "offsets": {"cube": [-0.47908, 0.105423]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 139414833009182205, "offsets": {"marker": [0.876909, -0.03447], "holder": [-0.54023, -0.037093]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8429690219271137333, "offsets": {"J": [0.693181, -0.197215], "E": [-0.226992, -0.865265], "P": [0.610816, 0.443396], "A": [0.073386, -0.914002]}, "perturbation": {"block": "J", "new_offset": [-0.410178, -0.927135]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1131381987968571833, "offsets": {"marker": [0.330294, -0.049918], "holder": [0.8293, -0.351978]}, "regime": "standard"}
+{"task": "jepa", "seed": 7858162963152990714, "offsets": {"J": [0.382522, -0.435598], "E": [0.067959, 0.464162], "P": [-0.609697, 0.683803], "A": [0.239741, 0.229152]}, "regime": "standard"}
+{"task": "jepa", "seed": 7688670426930320729, "offsets": {"J": [-0.927155, 0.950802], "E": [-0.952705, -0.106051], "P": [-0.605896, -0.898712], "A": [0.610064, -0.711922]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2846408349284219802, "offsets": {"case": [-0.237743, -0.249255], "target": [-0.167922, -0.855856]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 626635991618624358, "offsets": {"cube": [-0.822468, 0.356402]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4540162629234854819, "offsets": {"case": [-0.257702, -0.844912], "target": [-0.067803, 0.462811]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8639081271797812245, "offsets": {"case": [0.043692, 0.70141], "target": [0.200461, -0.421681]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1532629561314653173, "offsets": {"marker": [-0.097638, -0.982335], "holder": [-0.546879, -0.216026]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1484935051572838397, "offsets": {"marker": [-0.962067, -0.324908], "holder": [0.652305, 0.015459]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7029122783618531934, "offsets": {"J": [0.6525, -0.192623], "E": [-0.081088, 0.436112], "P": [-0.728975, 0.484146], "A": [-0.674614, 0.801579]}, "perturbation": {"block": "E", "new_offset": [-0.145048, -0.325097]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 811070591885350972, "offsets": {"marker": [-0.969294, 0.45691], "holder": [-0.501005, -0.509928]}, "regime": "standard"}
+{"task": "jepa", "seed": 8131351481449514358, "offsets": {"J": [-0.515935, -0.048823], "E": [0.545651, -0.224107], "P": [0.294031, 0.076983], "A": [0.522349, -0.505389]}, "regime": "standard"}
+{"task": "jepa", "seed": 6721057124484910691, "offsets": {"J": [-0.616388, 0.832198], "E": [-0.886044, 0.407012], "P": [0.650833, -0.02955], "A": [-0.037652, -0.745402]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3815620219734393472, "offsets": {"J": [-0.177427, -0.574141], "E": [0.380206, 0.328814], "P": [0.436282, 0.263216], "A": [-0.49556, -0.924882]}, "perturbation": {"block": "E", "new_offset": [0.627368, -0.4203]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6590992953240199215, "offsets": {"cube": [-0.518967, 0.34889]}, "regime": "standard"}
+{"task": "jepa", "seed": 1406550780303062585, "offsets": {"J": [-0.5491, 0.718489], "E": [-0.176403, 0.753463], "P": [-0.830441, 0.535368], "A": [0.053267, -0.366769]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3631856985086658926, "offsets": {"case": [-0.970278, 0.666855], "target": [0.741212, -0.084931]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4514433757865216903, "offsets": {"marker": [0.235268, 0.931432], "holder": [0.837692, 0.603988]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3835537544911487155, "offsets": {"cube": [0.624187, -0.22584]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7944366935682711236, "offsets": {"J": [-0.293228, -0.087498], "E": [0.788914, 0.261728], "P": [-0.780457, -0.25796], "A": [0.767083, 0.453975]}, "perturbation": {"block": "J", "new_offset": [0.556039, -0.665449]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7297284412607638557, "offsets": {"case": [0.701613, -0.642545], "target": [-0.522572, 0.899474]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4943345625462546784, "offsets": {"cube": [0.087083, -0.269305]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8779307734365584109, "offsets": {"case": [-0.175826, 0.37466], "target": [-0.721909, -0.835395]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8353357495601062669, "offsets": {"cube": [-0.673704, -0.898542]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8171471277562165940, "offsets": {"marker": [-0.824544, 0.274085], "holder": [-0.493386, 0.287544]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7368443357857016959, "offsets": {"cube": [0.775998, 0.212169]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 963537316179238717, "offsets": {"J": [0.239984, -0.098633], "E": [-0.684022, 0.261342], "P": [-0.672123, -0.198998], "A": [0.205083, 0.489903]}, "perturbation": {"block": "A", "new_offset": [0.445257, -0.29126]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3978250658334726241, "offsets": {"J": [-0.733193, 0.438148], "E": [0.45143, -0.274061], "P": [-0.602798, -0.987977], "A": [-0.796048, 0.44653]}, "perturbation": {"block": "J", "new_offset": [0.498706, 0.669218]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 651927405655078437, "offsets": {"marker": [-0.746543, -0.712431], "holder": [-0.376787, 0.26815]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1771403256649022870, "offsets": {"cube": [0.190069, 0.182777]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7870670751303042883, "offsets": {"J": [0.370108, -0.415755], "E": [-0.298011, -0.99241], "P": [0.733239, -0.410343], "A": [0.270281, -0.296222]}, "perturbation": {"block": "A", "new_offset": [-0.842253, -0.708183]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3735933681195699346, "offsets": {"case": [-0.849156, -0.374925], "target": [0.306795, -0.781296]}, "regime": "standard"}
+{"task": "jepa", "seed": 1751883539846594903, "offsets": {"J": [-0.221163, -0.508421], "E": [0.417938, 0.17129], "P": [-0.331692, -0.03986], "A": [0.785631, 0.555798]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8163867370531286679, "offsets": {"case": [0.547543, 0.290065], "target": [-0.327194, -0.724961]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3029258164001034037, "offsets": {"J": [0.744867, 0.645809], "E": [0.802733, 0.540506], "P": [-0.45137, -0.595515], "A": [-0.542845, 0.839418]}, "perturbation": {"block": "A", "new_offset": [0.099976, 0.412505]}, "regime": "standard"}
+{"task": "jepa", "seed": 255755313252899526, "offsets": {"J": [-0.086174, -0.233557], "E": [-0.351436, 0.182694], "P": [-0.731574, 0.997998], "A": [-0.792733, 0.964251]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6813165067108684793, "offsets": {"case": [-0.402708, 0.278018], "target": [-0.803061, -0.760151]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7977079622417182412, "offsets": {"marker": [0.845384, -0.540297], "holder": [-0.864391, 0.216798]}, "regime": "standard"}
+{"task": "jepa", "seed": 4035905215197919190, "offsets": {"J": [0.576743, -0.962169], "E": [0.430476, -0.241162], "P": [-0.322462, 0.773893], "A": [-0.63206, -0.777735]}, "regime": "standard"}
+{"task": "jepa", "seed": 7532364329661211004, "offsets": {"J": [-0.4678, 0.02691], "E": [-0.505188, -0.376178], "P": [0.693963, 0.554047], "A": [-0.411498, 0.037854]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6060844166232697501, "offsets": {"marker": [0.892251, -0.046656], "holder": [0.651017, -0.094385]}, "regime": "standard"}
+{"task": "jepa", "seed": 5048338771014461017, "offsets": {"J": [0.967307, -0.928702], "E": [0.658884, 0.233995], "P": [-0.74144, -0.290529], "A": [0.708272, 0.975039]}, "regime": "standard"}
+{"task": "jepa", "seed": 8146005808561796152, "offsets": {"J": [0.439334, -0.173998], "E": [-0.219245, 0.52305], "P": [0.050349, 0.774714], "A": [-0.25485, 0.510904]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7569999108807269670, "offsets": {"cube": [-0.418043, 0.37714]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6317218474013932533, "offsets": {"cube": [-0.959082, -0.073629]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 454200000155550431, "offsets": {"marker": [0.591695, 0.986853], "holder": [-0.399476, 0.18273]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6074394975429845909, "offsets": {"cube": [-0.473225, -0.92794]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2267848673012966401, "offsets": {"case": [-0.587609, -0.422099], "target": [-0.69024, 0.157676]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8190094119313706133, "offsets": {"marker": [0.5018, -0.253731], "holder": [-0.800007, -0.718228]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5446285291996160094, "offsets": {"cube": [-0.544573, 0.002634]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6096846815938393509, "offsets": {"J": [0.642187, -0.457282], "E": [-0.341986, -0.378402], "P": [-0.335873, 0.137136], "A": [-0.002927, -0.683466]}, "perturbation": {"block": "A", "new_offset": [0.590213, 0.234683]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8748851578863560842, "offsets": {"marker": [0.186464, -0.965349], "holder": [-0.884035, 0.170951]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6746724670451484346, "offsets": {"case": [0.635809, -0.417311], "target": [0.582783, 0.852787]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4536970645372569226, "offsets": {"J": [0.041563, 0.872042], "E": [-0.363775, -0.161285], "P": [0.64916, -0.60597], "A": [-0.920115, -0.935299]}, "perturbation": {"block": "P", "new_offset": [-0.545565, 0.248005]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7743151271123654349, "offsets": {"J": [0.710774, -0.752978], "E": [0.84065, -0.808387], "P": [-0.073143, 0.008648], "A": [-0.980378, 0.202684]}, "perturbation": {"block": "A", "new_offset": [-0.020529, -0.3503]}, "regime": "standard"}
+{"task": "jepa", "seed": 4339829135965555153, "offsets": {"J": [0.710291, 0.522379], "E": [-0.354117, 0.955792], "P": [0.676273, 0.916005], "A": [0.826345, 0.671831]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7975324034633331785, "offsets": {"cube": [-0.234804, 0.576506]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6308191199468705772, "offsets": {"marker": [-0.018746, 0.588345], "holder": [0.887599, 0.732017]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4566288962601002487, "offsets": {"J": [-0.673414, 0.693669], "E": [0.463772, -0.209409], "P": [-0.489581, 0.583689], "A": [0.564658, -0.542403]}, "perturbation": {"block": "E", "new_offset": [-0.966105, 0.723532]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3485060818936994440, "offsets": {"J": [0.401086, -0.59602], "E": [-0.540677, -0.03951], "P": [-0.342919, -0.008122], "A": [-0.249334, 0.553708]}, "perturbation": {"block": "P", "new_offset": [0.943602, -0.487007]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2783663126041862039, "offsets": {"marker": [-0.407109, -0.288961], "holder": [0.613084, 0.441212]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8022237647879183570, "offsets": {"case": [-0.725003, 0.278988], "target": [-0.947602, -0.383499]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3816825523293075463, "offsets": {"cube": [0.089429, 0.615535]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2769510767016569875, "offsets": {"marker": [0.530705, 0.193054], "holder": [0.937285, -0.617129]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8423036497033985112, "offsets": {"J": [0.92121, -0.847457], "E": [0.349801, -0.274971], "P": [0.925084, 0.454058], "A": [0.292799, 0.000987]}, "perturbation": {"block": "P", "new_offset": [-0.551631, -0.539224]}, "regime": "standard"}
+{"task": "jepa", "seed": 4028431013927285260, "offsets": {"J": [0.464936, 0.07287], "E": [-0.971254, 0.346984], "P": [-0.083026, -0.243578], "A": [-0.426652, -0.660223]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1285797871636944556, "offsets": {"case": [-0.794115, -0.118172], "target": [0.359884, -0.526232]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6658246127868060617, "offsets": {"case": [0.530646, -0.567248], "target": [0.008285, 0.899372]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5476398172843130780, "offsets": {"marker": [0.244084, 0.152125], "holder": [-0.120257, -0.637582]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6537610127480000719, "offsets": {"J": [-0.575605, 0.665148], "E": [-0.750139, 0.895791], "P": [0.232507, 0.012621], "A": [-0.42768, 0.330566]}, "perturbation": {"block": "J", "new_offset": [-0.108813, -0.080611]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4163583191382157139, "offsets": {"marker": [-0.975049, 0.662811], "holder": [-0.898578, -0.318772]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1656516553177099599, "offsets": {"cube": [0.265526, -0.038]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2341300552488551802, "offsets": {"case": [-0.093439, 0.832795], "target": [0.461085, -0.096685]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7384259856355467579, "offsets": {"J": [0.485606, -0.71683], "E": [0.340778, -0.689235], "P": [0.924226, 0.433624], "A": [-0.146471, -0.969582]}, "perturbation": {"block": "E", "new_offset": [-0.228081, 0.706573]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8293813189010354214, "offsets": {"marker": [0.240885, -0.864321], "holder": [-0.483883, -0.526905]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5156002935305123973, "offsets": {"J": [0.871583, 0.76974], "E": [-0.395238, 0.920698], "P": [0.475927, 0.291312], "A": [0.604652, -0.92603]}, "perturbation": {"block": "P", "new_offset": [-0.74153, 0.779979]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 637739591089023209, "offsets": {"cube": [0.713141, 0.701242]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5795411438101320282, "offsets": {"case": [0.203533, 0.882531], "target": [0.018846, -0.186576]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7256824106720580398, "offsets": {"marker": [-0.203148, -0.170668], "holder": [0.227249, -0.144805]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7511574827731175912, "offsets": {"J": [0.409574, -0.543024], "E": [-0.905175, -0.062665], "P": [-0.370951, -0.429785], "A": [-0.440179, 0.325759]}, "perturbation": {"block": "P", "new_offset": [0.764066, -0.198907]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3401964875918853258, "offsets": {"case": [0.40058, -0.22844], "target": [0.136288, 0.025865]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4389415161015172510, "offsets": {"cube": [0.025498, 0.042714]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4489771532931904595, "offsets": {"case": [0.667856, -0.93219], "target": [0.217054, 0.106509]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5322155763777965400, "offsets": {"cube": [-0.840404, 0.690228]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3246174584704839457, "offsets": {"marker": [-0.887245, 0.042717], "holder": [0.196351, 0.364685]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6356451071414157938, "offsets": {"marker": [-0.672011, 0.110412], "holder": [-0.693278, 0.741323]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 9088955466423707852, "offsets": {"case": [-0.872965, 0.28787], "target": [0.428502, -0.016285]}, "regime": "standard"}
+{"task": "jepa", "seed": 536482151448249679, "offsets": {"J": [0.395757, -0.103076], "E": [-0.752503, -0.366845], "P": [-0.353177, 0.843604], "A": [-0.045117, 0.102152]}, "regime": "standard"}
+{"task": "jepa", "seed": 6588950265535240228, "offsets": {"J": [-0.414997, 0.201971], "E": [-0.337212, 0.785128], "P": [-0.741629, 0.857908], "A": [0.989127, 0.208063]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8671822079487926488, "offsets": {"marker": [0.322404, -0.626718], "holder": [-0.300796, 0.055876]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3965478844630762630, "offsets": {"case": [0.837419, -0.218636], "target": [-0.042308, -0.553375]}, "regime": "standard"}
+{"task": "jepa", "seed": 8844880330287854006, "offsets": {"J": [-0.144499, -0.720486], "E": [0.321365, 0.6944], "P": [0.474993, -0.283622], "A": [-0.492078, 0.059617]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8061939211781000775, "offsets": {"cube": [-0.984771, -0.040328]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 957678650310245002, "offsets": {"case": [-0.185164, -0.265902], "target": [0.368587, 0.217036]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1777557849436457378, "offsets": {"marker": [0.849488, 0.398125], "holder": [0.632649, 0.874833]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1161829674268161236, "offsets": {"case": [0.307582, -0.57393], "target": [-0.489497, -0.120976]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6652939495363680114, "offsets": {"cube": [0.944213, 0.430854]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 391043175987281396, "offsets": {"case": [0.992247, 0.263497], "target": [-0.302717, 0.725178]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7914421429922538737, "offsets": {"case": [-0.657572, -0.81347], "target": [-0.136895, -0.961342]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3910489768598776163, "offsets": {"case": [-0.574954, -0.545904], "target": [0.064187, 0.778718]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 380698216554816542, "offsets": {"case": [0.683508, -0.724725], "target": [0.11284, 0.230894]}, "regime": "standard"}
+{"task": "jepa", "seed": 1264297648780048394, "offsets": {"J": [-0.245645, 0.505096], "E": [-0.182002, -0.964674], "P": [-0.827009, -0.581324], "A": [0.623048, 0.878104]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4029773559549853947, "offsets": {"case": [-0.814413, -0.129376], "target": [-0.818047, -0.904121]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4117660342907009648, "offsets": {"J": [-0.324578, 0.229917], "E": [0.909328, 0.813794], "P": [-0.898766, 0.328258], "A": [0.626844, 0.262014]}, "perturbation": {"block": "E", "new_offset": [-0.394064, -0.810244]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8170632874853829132, "offsets": {"marker": [-0.472696, -0.917872], "holder": [0.17408, -0.775345]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1230155658518207519, "offsets": {"cube": [-0.273838, -0.465332]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8111532226950867245, "offsets": {"marker": [-0.253737, -0.794083], "holder": [-0.844431, -0.030642]}, "regime": "standard"}
+{"task": "jepa", "seed": 2009300019040439950, "offsets": {"J": [0.214058, -0.16617], "E": [-0.194139, -0.115264], "P": [0.550832, -0.629343], "A": [-0.206937, 0.592393]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5864583706812574575, "offsets": {"cube": [-0.598577, 0.989644]}, "regime": "standard"}
+{"task": "jepa", "seed": 1573899698327247722, "offsets": {"J": [0.90023, -0.674429], "E": [-0.023299, -0.773187], "P": [0.793506, 0.12115], "A": [-0.422798, 0.793619]}, "regime": "standard"}
+{"task": "jepa", "seed": 2181341601901139095, "offsets": {"J": [0.45483, -0.200034], "E": [-0.321381, 0.649565], "P": [-0.326674, 0.586212], "A": [-0.219972, 0.856546]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 890079544235498640, "offsets": {"J": [-0.48369, -0.241601], "E": [-0.191936, 0.432383], "P": [-0.501704, -0.621951], "A": [-0.85463, -0.313576]}, "perturbation": {"block": "E", "new_offset": [0.348523, -0.655229]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4665087418157411023, "offsets": {"marker": [0.491271, -0.856907], "holder": [0.429169, 0.95701]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3182586954290662558, "offsets": {"marker": [0.293634, 0.253073], "holder": [0.656, 0.769067]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4248310597414296721, "offsets": {"J": [0.17266, -0.008451], "E": [0.096865, 0.806398], "P": [0.025352, -0.762117], "A": [0.442605, 0.078323]}, "perturbation": {"block": "A", "new_offset": [0.632099, 0.973775]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1401402539469614421, "offsets": {"marker": [-0.759812, 0.458048], "holder": [-0.626824, 0.137617]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2065497671733145051, "offsets": {"J": [0.893214, 0.285828], "E": [0.396594, 0.23704], "P": [0.821463, -0.158829], "A": [0.75318, -0.075039]}, "perturbation": {"block": "P", "new_offset": [-0.440127, -0.779926]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2774542004853560930, "offsets": {"marker": [-0.246748, -0.606497], "holder": [-0.535867, 0.420897]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1999031413507291191, "offsets": {"case": [-0.927852, 0.895414], "target": [-0.02323, -0.346802]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4513967105696721718, "offsets": {"cube": [0.009689, -0.760299]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6837165024064450721, "offsets": {"J": [-0.438804, 0.397018], "E": [0.586887, 0.412415], "P": [-0.382697, -0.27703], "A": [0.353396, -0.307485]}, "perturbation": {"block": "A", "new_offset": [-0.981797, 0.48142]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3176284516647030109, "offsets": {"marker": [0.575258, -0.34713], "holder": [-0.545656, 0.354491]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 770139366690178182, "offsets": {"case": [0.79066, -0.08249], "target": [-0.911578, -0.833581]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8741617787809065529, "offsets": {"J": [0.009912, 0.322391], "E": [-0.744456, 0.973892], "P": [-0.240868, 0.801871], "A": [-0.490096, 0.870514]}, "perturbation": {"block": "P", "new_offset": [0.621637, 0.855343]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8017065926865091563, "offsets": {"marker": [-0.67497, 0.750635], "holder": [-0.937629, 0.807094]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6495698020198770514, "offsets": {"case": [0.714691, -0.760648], "target": [-0.754896, -0.951431]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4336569911679771032, "offsets": {"J": [0.616071, -0.028339], "E": [-0.145434, -0.93404], "P": [0.840544, 0.084205], "A": [0.518397, -0.439573]}, "perturbation": {"block": "P", "new_offset": [0.7952, 0.924599]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8102847776695302979, "offsets": {"marker": [0.646413, -0.397998], "holder": [0.352578, -0.922867]}, "regime": "standard"}
+{"task": "jepa", "seed": 7646731335455321262, "offsets": {"J": [-0.334169, 0.131431], "E": [0.890246, -0.355631], "P": [-0.23787, 0.38136], "A": [0.540075, -0.569635]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5653060129968706358, "offsets": {"case": [-0.956403, -0.727266], "target": [-0.839306, 0.857475]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7167673452455847986, "offsets": {"cube": [-0.539233, -0.694881]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1973511823043153434, "offsets": {"J": [-0.466058, -0.222564], "E": [-0.795271, 0.828358], "P": [0.851799, 0.249982], "A": [-0.543071, 0.961571]}, "perturbation": {"block": "A", "new_offset": [0.79938, -0.423998]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8459708924550485845, "offsets": {"case": [-0.288463, 0.158447], "target": [-0.26609, 0.148827]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7658017076825334122, "offsets": {"case": [-0.308542, -0.687061], "target": [-0.018768, 0.229097]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 769845774324459773, "offsets": {"marker": [-0.763992, 0.257391], "holder": [0.764685, -0.381744]}, "regime": "standard"}
+{"task": "jepa", "seed": 6897262759231086653, "offsets": {"J": [-0.672643, 0.192601], "E": [-0.370867, -0.375976], "P": [-0.397487, 0.681043], "A": [-0.008492, 0.185659]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5123552105593341857, "offsets": {"cube": [0.235245, -0.308767]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2826142262912092770, "offsets": {"marker": [0.591139, -0.584457], "holder": [0.849598, -0.539785]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8294819059079834799, "offsets": {"J": [-0.658089, 0.860014], "E": [0.411018, -0.903083], "P": [-0.764582, 0.169318], "A": [0.372659, -0.745976]}, "perturbation": {"block": "P", "new_offset": [-0.369712, -0.705816]}, "regime": "standard"}
+{"task": "jepa", "seed": 4023759753475432734, "offsets": {"J": [-0.210366, 0.094791], "E": [-0.717518, 0.355915], "P": [0.507738, -0.857066], "A": [0.563728, -0.587379]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 620506103863962941, "offsets": {"case": [-0.262351, -0.769898], "target": [0.360925, 0.697593]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8139586313987876713, "offsets": {"cube": [0.677761, -0.175887]}, "regime": "standard"}
+{"task": "jepa", "seed": 7853762796007459801, "offsets": {"J": [-0.543521, 0.319706], "E": [-0.497679, 0.231152], "P": [0.814861, 0.26853], "A": [0.858601, 0.461415]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 391950530114877732, "offsets": {"cube": [0.061116, -0.394046]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2526618891533246787, "offsets": {"J": [0.554616, -0.139689], "E": [0.215551, -0.283761], "P": [0.979994, 0.283516], "A": [-0.936803, 0.361129]}, "perturbation": {"block": "P", "new_offset": [-0.482334, -0.273793]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2136488523385143402, "offsets": {"case": [-0.331627, 0.607488], "target": [0.09148, -0.934402]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1110451553921615655, "offsets": {"marker": [-0.397713, -0.462305], "holder": [-0.892036, 0.043344]}, "regime": "standard"}
+{"task": "jepa", "seed": 2632912900904850028, "offsets": {"J": [0.672754, -0.943905], "E": [0.518975, -0.415222], "P": [0.517846, 0.740164], "A": [0.52726, 0.822546]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3839422839129136639, "offsets": {"case": [0.512858, -0.869776], "target": [-0.050211, 0.816974]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 102638431684447162, "offsets": {"cube": [-0.718757, -0.714197]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5519830142659618422, "offsets": {"case": [-0.067485, 0.783132], "target": [-0.438654, 0.235119]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 400453032310168372, "offsets": {"marker": [0.168888, 0.918607], "holder": [0.35523, -0.325052]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3592860744587916750, "offsets": {"case": [0.865106, -0.604109], "target": [0.969136, 0.234233]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 399288541359911030, "offsets": {"cube": [-0.327424, 0.490796]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6488749907265904815, "offsets": {"marker": [0.169749, 0.93896], "holder": [0.214829, 0.970368]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6654917847338549826, "offsets": {"cube": [-0.353562, -0.34447]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 182357260084765716, "offsets": {"marker": [-0.282904, 0.707938], "holder": [0.639991, 0.625134]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1409620122705767348, "offsets": {"cube": [0.577118, -0.941247]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2008459307466731584, "offsets": {"marker": [-0.354409, -0.847223], "holder": [0.40215, 0.378639]}, "regime": "standard"}
+{"task": "jepa", "seed": 5860984497479573734, "offsets": {"J": [0.206577, 0.86316], "E": [0.482944, -0.259125], "P": [0.637077, -0.768214], "A": [0.561114, 0.207046]}, "regime": "standard"}
+{"task": "jepa", "seed": 271364776305164562, "offsets": {"J": [-0.675309, 0.914348], "E": [0.79958, 0.007324], "P": [-0.217607, -0.511565], "A": [0.330529, 0.659992]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7380968362448737343, "offsets": {"case": [-0.613948, 0.983482], "target": [0.330612, 0.64467]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8548546179768456512, "offsets": {"cube": [-0.571817, 0.387446]}, "regime": "standard"}
+{"task": "jepa", "seed": 827215789188490791, "offsets": {"J": [0.198105, 0.835944], "E": [-0.663387, -0.697342], "P": [-0.768465, 0.139726], "A": [0.495489, 0.210924]}, "regime": "standard"}
+{"task": "jepa", "seed": 3032379690293455458, "offsets": {"J": [-0.710082, 0.817866], "E": [-0.230883, 0.440207], "P": [0.833933, -0.547916], "A": [0.888667, 0.058051]}, "regime": "standard"}
+{"task": "jepa", "seed": 3869685158101398461, "offsets": {"J": [0.008059, 0.45399], "E": [0.751098, 0.640878], "P": [-0.332248, -0.825533], "A": [0.797783, 0.934105]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 104642495972598769, "offsets": {"J": [0.534867, 0.074322], "E": [-0.032185, -0.657026], "P": [0.774525, -0.074516], "A": [0.759472, -0.3748]}, "perturbation": {"block": "E", "new_offset": [-0.575185, 0.082474]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8113784693085933910, "offsets": {"cube": [0.355426, -0.650628]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 612402823020306478, "offsets": {"J": [0.311925, -0.753187], "E": [0.3912, -0.466754], "P": [-0.121305, -0.481908], "A": [-0.194699, -0.739573]}, "perturbation": {"block": "P", "new_offset": [-0.830111, 0.165032]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4325706823820625183, "offsets": {"J": [0.597177, 0.815534], "E": [0.082299, -0.452672], "P": [-0.00096, -0.721701], "A": [0.209876, -0.301681]}, "perturbation": {"block": "E", "new_offset": [0.096183, 0.435439]}, "regime": "standard"}
+{"task": "jepa", "seed": 3620077377054210483, "offsets": {"J": [0.118769, 0.06649], "E": [0.664987, 0.899246], "P": [0.529119, -0.242939], "A": [0.08749, 0.509383]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2905535295831746396, "offsets": {"case": [-0.318247, -0.368484], "target": [0.468085, 0.538557]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3962058395782384630, "offsets": {"J": [0.837172, -0.678865], "E": [-0.431082, -0.499238], "P": [-0.54839, 0.484056], "A": [-0.750079, 0.194651]}, "perturbation": {"block": "A", "new_offset": [0.352786, -0.212478]}, "regime": "standard"}
+{"task": "jepa", "seed": 4186458499893074578, "offsets": {"J": [-0.075242, 0.574758], "E": [-0.295682, -0.338176], "P": [-0.306112, -0.472969], "A": [0.82494, 0.686249]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8867784663926175093, "offsets": {"case": [-0.995749, -0.060641], "target": [0.6374, 0.458248]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7889887677517141980, "offsets": {"case": [-0.687928, -0.127958], "target": [-0.883957, 0.749968]}, "regime": "standard"}
+{"task": "jepa", "seed": 2672020344913586279, "offsets": {"J": [-0.040521, 0.004278], "E": [-0.084385, -0.876876], "P": [0.170121, -0.849739], "A": [0.282331, -0.673369]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4399691054112384891, "offsets": {"J": [0.303476, 0.280666], "E": [-0.681533, 0.918172], "P": [0.671133, -0.565051], "A": [-0.816942, 0.560182]}, "perturbation": {"block": "J", "new_offset": [0.948712, 0.875755]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 151503268070127604, "offsets": {"J": [-0.152115, -0.728292], "E": [0.303756, 0.259461], "P": [0.088653, -0.662503], "A": [-0.263597, 0.061949]}, "perturbation": {"block": "E", "new_offset": [-0.877499, 0.628108]}, "regime": "standard"}
+{"task": "jepa", "seed": 2695443778993839818, "offsets": {"J": [0.935743, -0.229561], "E": [-0.728379, -0.074427], "P": [0.919045, 0.988851], "A": [-0.802194, 0.896796]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 783397228350865936, "offsets": {"marker": [0.974651, -0.253509], "holder": [-0.566647, 0.174868]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8077672618511725585, "offsets": {"marker": [0.989664, -0.211536], "holder": [-0.925457, 0.40698]}, "regime": "standard"}
+{"task": "jepa", "seed": 2665404008385380398, "offsets": {"J": [0.8687, -0.125842], "E": [0.511709, -0.027305], "P": [0.00029, 0.109059], "A": [0.758355, -0.02313]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 1566962834462779393, "offsets": {"J": [0.232686, 0.277346], "E": [0.503723, 0.858468], "P": [-0.590261, 0.52686], "A": [-0.372231, 0.214606]}, "perturbation": {"block": "J", "new_offset": [-0.605829, 0.497803]}, "regime": "standard"}
+{"task": "jepa", "seed": 7713902716534216204, "offsets": {"J": [-0.448329, 0.797005], "E": [-0.67491, -0.082343], "P": [-0.16052, 0.253551], "A": [-0.82832, 0.692873]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4158421153199102102, "offsets": {"case": [-0.757071, 0.781455], "target": [-0.322788, -0.831577]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6408309912597132471, "offsets": {"J": [0.287837, -0.8875], "E": [0.813775, 0.374499], "P": [0.369451, -0.739547], "A": [-0.590197, -0.477842]}, "perturbation": {"block": "A", "new_offset": [-0.415026, 0.918427]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2220936685960647489, "offsets": {"marker": [0.051269, -0.502947], "holder": [-0.318191, -0.409284]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4747426767370051856, "offsets": {"J": [0.181071, 0.417169], "E": [-0.999792, -0.725142], "P": [0.577769, -0.071329], "A": [-0.132322, -0.811631]}, "perturbation": {"block": "A", "new_offset": [0.992694, -0.518181]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 340354983001620418, "offsets": {"J": [0.080246, -0.395221], "E": [0.534491, 0.149091], "P": [0.56485, -0.798628], "A": [-0.942713, 0.48781]}, "perturbation": {"block": "A", "new_offset": [0.940844, -0.608162]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2502597200986494127, "offsets": {"cube": [-0.578024, 0.065907]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3751218695192368418, "offsets": {"J": [-0.100414, 0.270272], "E": [0.312644, -0.8978], "P": [-0.521926, 0.862356], "A": [-0.794236, -0.604548]}, "perturbation": {"block": "P", "new_offset": [0.501183, 0.557253]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7126346151255058361, "offsets": {"J": [-0.09524, -0.286195], "E": [-0.544849, 0.326273], "P": [0.793869, 0.452457], "A": [0.579951, -0.163464]}, "perturbation": {"block": "A", "new_offset": [0.131172, -0.735713]}, "regime": "standard"}
+{"task": "jepa", "seed": 5112164239079835172, "offsets": {"J": [-0.313987, 0.541383], "E": [0.351093, -0.828702], "P": [-0.846886, -0.180182], "A": [0.448843, -0.175468]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1532200457611616284, "offsets": {"cube": [-0.614716, 0.143186]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5430198427112815510, "offsets": {"case": [0.008857, -0.19457], "target": [-0.144171, 0.216749]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7633212235237929195, "offsets": {"cube": [0.904811, 0.95084]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3765087578804625044, "offsets": {"J": [0.208504, -0.800489], "E": [-0.340852, -0.634244], "P": [0.502859, -0.186195], "A": [-0.195237, 0.576825]}, "perturbation": {"block": "J", "new_offset": [-0.557998, -0.311024]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6232186822791842660, "offsets": {"case": [0.395329, 0.603028], "target": [0.5532, -0.19842]}, "regime": "standard"}
+{"task": "jepa", "seed": 7793640802560155759, "offsets": {"J": [-0.877232, 0.726341], "E": [-0.677382, -0.000258], "P": [0.973141, 0.293924], "A": [0.293171, -0.710581]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5843545215134705526, "offsets": {"marker": [0.55297, -0.29136], "holder": [-0.845629, -0.579964]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7639774432808890755, "offsets": {"marker": [0.235387, -0.323193], "holder": [0.59487, 0.229036]}, "regime": "standard"}
+{"task": "jepa", "seed": 8333908046140460163, "offsets": {"J": [0.424528, -0.643017], "E": [-0.009664, -0.232864], "P": [-0.684769, 0.07358], "A": [0.292491, 0.768455]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6506627928019691300, "offsets": {"cube": [0.696552, 0.308449]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7334410921402672706, "offsets": {"marker": [-0.082592, -0.999723], "holder": [-0.378741, -0.206955]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5208101880599771262, "offsets": {"marker": [0.215583, 0.279491], "holder": [0.753903, 0.851658]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8807914239684049711, "offsets": {"case": [0.657066, -0.021642], "target": [-0.103689, 0.474568]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 774012014268818675, "offsets": {"J": [0.051183, 0.011386], "E": [0.861634, 0.903262], "P": [0.49002, -0.388114], "A": [-0.567887, 0.053047]}, "perturbation": {"block": "A", "new_offset": [0.987925, 0.872421]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3186048299797957457, "offsets": {"cube": [0.775668, -0.32381]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 304492686659874230, "offsets": {"marker": [0.969247, 0.794657], "holder": [-0.133048, -0.608042]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7009060839838076065, "offsets": {"marker": [-0.720713, -0.990993], "holder": [-0.597659, -0.18358]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7950304994390124345, "offsets": {"case": [0.293838, -0.783527], "target": [-0.867655, 0.373889]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 9219379140562876378, "offsets": {"cube": [0.155616, 0.554088]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1317989279823811441, "offsets": {"cube": [0.439797, -0.221321]}, "regime": "standard"}
+{"task": "jepa", "seed": 7353549612944145058, "offsets": {"J": [-0.513676, -0.5771], "E": [-0.525779, -0.349063], "P": [-0.210526, 0.838924], "A": [0.989442, -0.560518]}, "regime": "standard"}
+{"task": "jepa", "seed": 3071529887727052411, "offsets": {"J": [-0.450999, -0.679807], "E": [0.844318, -0.923998], "P": [-0.421742, 0.444684], "A": [-0.505737, -0.499239]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3786827447348421606, "offsets": {"marker": [-0.854126, -0.309125], "holder": [0.015406, 0.506554]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8943091955032783199, "offsets": {"marker": [0.975245, -0.695846], "holder": [0.407105, -0.248224]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6720905994447337422, "offsets": {"marker": [0.441712, 0.613872], "holder": [-0.735882, 0.780751]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8625792461296201508, "offsets": {"case": [-0.361494, 0.371551], "target": [0.305958, -0.570854]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6348218696836119211, "offsets": {"case": [0.421258, 0.051093], "target": [-0.511159, -0.688303]}, "regime": "standard"}
+{"task": "jepa", "seed": 5702739915093424955, "offsets": {"J": [0.601037, 0.539843], "E": [-0.634912, -0.37615], "P": [-0.211264, -0.84978], "A": [-0.377354, 0.534783]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 4019529412358292402, "offsets": {"cube": [-0.916668, -0.8529]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5412756546591996326, "offsets": {"marker": [0.821536, -0.276962], "holder": [-0.431904, 0.340404]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6813307828580717102, "offsets": {"case": [-0.09591, 0.223211], "target": [0.025929, 0.771211]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6258492718592413392, "offsets": {"cube": [0.763187, -0.399156]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2027201021430787686, "offsets": {"marker": [0.205624, 0.696213], "holder": [0.96714, -0.940199]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4044431544780743269, "offsets": {"J": [-0.807938, 0.560745], "E": [-0.491542, 0.320324], "P": [0.566475, 0.772964], "A": [-0.178006, 0.562555]}, "perturbation": {"block": "A", "new_offset": [0.449872, -0.308231]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 2432789453610113083, "offsets": {"marker": [-0.78077, 0.258884], "holder": [-0.336591, -0.060316]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6799248432376353459, "offsets": {"J": [-0.286254, 0.97927], "E": [-0.001314, -0.341186], "P": [0.773342, -0.598593], "A": [-0.536905, 0.2859]}, "perturbation": {"block": "J", "new_offset": [0.070564, 0.405189]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6234878595520401584, "offsets": {"marker": [0.979416, -0.749884], "holder": [-0.566891, 0.061579]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 198432481144944073, "offsets": {"marker": [0.533051, -0.268191], "holder": [-0.44908, 0.88574]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 692373753099829488, "offsets": {"case": [0.256939, 0.787201], "target": [0.563576, 0.278473]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1785560277579951917, "offsets": {"cube": [-0.245932, 0.094302]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7919199825295383202, "offsets": {"case": [-0.892241, 0.725897], "target": [-0.895015, -0.812129]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6520047491858481197, "offsets": {"marker": [-0.343896, 0.54127], "holder": [-0.982404, -0.965484]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6550617334461555031, "offsets": {"cube": [0.800364, -0.693493]}, "regime": "standard"}
+{"task": "jepa", "seed": 3100181203898784119, "offsets": {"J": [0.828039, 0.587995], "E": [0.568793, 0.463268], "P": [0.977398, -0.435952], "A": [0.498723, 0.84504]}, "regime": "standard"}
+{"task": "jepa", "seed": 7088087078798755547, "offsets": {"J": [0.523389, 0.361338], "E": [-0.183323, -0.99214], "P": [-0.416958, -0.046602], "A": [0.038258, 0.08812]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8229526695665927953, "offsets": {"J": [0.748163, -0.541359], "E": [-0.693806, -0.440896], "P": [0.350929, 0.391206], "A": [-0.480475, 0.539207]}, "perturbation": {"block": "E", "new_offset": [0.130601, -0.465792]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6343592986538778784, "offsets": {"cube": [0.808296, -0.552364]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4143633027807558951, "offsets": {"marker": [0.65706, 0.996256], "holder": [-0.035543, -0.477392]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4936453207921459678, "offsets": {"J": [-0.990708, -0.271829], "E": [0.105683, 0.131106], "P": [-0.302183, -0.454659], "A": [-0.943989, -0.097099]}, "perturbation": {"block": "E", "new_offset": [-0.983533, 0.211353]}, "regime": "standard"}
+{"task": "jepa", "seed": 8428215401867227333, "offsets": {"J": [0.896369, 0.628239], "E": [0.353916, -0.969406], "P": [-0.490393, 0.923099], "A": [0.820388, 0.853776]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1734260491281698270, "offsets": {"case": [0.972254, -0.676449], "target": [0.470804, -0.888467]}, "regime": "standard"}
+{"task": "jepa", "seed": 1897837826310433502, "offsets": {"J": [0.475489, 0.403073], "E": [-0.169, -0.795171], "P": [-0.110635, 0.9686], "A": [0.558122, 0.452156]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3155459993647661782, "offsets": {"marker": [-0.620867, 0.797778], "holder": [0.212213, -0.055889]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1924993792375285662, "offsets": {"case": [-0.347061, 0.845422], "target": [-0.285025, 0.848482]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2910418727540061641, "offsets": {"J": [-0.605071, 0.721814], "E": [-0.17094, 0.93706], "P": [0.488445, -0.558602], "A": [0.146578, 0.853501]}, "perturbation": {"block": "J", "new_offset": [0.772445, 0.054418]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7966136400371100907, "offsets": {"marker": [-0.991727, 0.787746], "holder": [0.447046, -0.861055]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8514158210563919789, "offsets": {"case": [0.691286, -0.255803], "target": [0.683352, -0.558406]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 496297278299632260, "offsets": {"marker": [0.248524, 0.721952], "holder": [0.121288, -0.763982]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5105116309447665949, "offsets": {"case": [-0.390091, -0.699065], "target": [-0.522585, -0.335198]}, "regime": "standard"}
+{"task": "jepa", "seed": 7243786564523762053, "offsets": {"J": [0.515676, -0.611813], "E": [0.356271, -0.643176], "P": [0.398026, -0.265758], "A": [-0.72077, 0.997763]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5740353371407514473, "offsets": {"cube": [0.868902, -0.013146]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6236982614830499252, "offsets": {"case": [0.43721, 0.009914], "target": [0.271328, 0.421258]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8987963551280330224, "offsets": {"cube": [-0.574302, -0.129057]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8732999204401024090, "offsets": {"J": [-0.984805, 0.570906], "E": [-0.283473, -0.91174], "P": [0.891734, -0.773366], "A": [-0.143754, -0.089605]}, "perturbation": {"block": "E", "new_offset": [0.333023, 0.004215]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 5390512832095783803, "offsets": {"cube": [-0.568042, 0.617646]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3539349521781636373, "offsets": {"case": [-0.116638, -0.29601], "target": [-0.162227, 0.02202]}, "regime": "standard"}
+{"task": "jepa", "seed": 6007540117562857050, "offsets": {"J": [-0.103314, 0.843436], "E": [-0.479922, -0.495422], "P": [0.187443, -0.242966], "A": [0.937436, -0.792467]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1057217681791264829, "offsets": {"cube": [-0.438029, 0.803658]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6179816376188418942, "offsets": {"case": [-0.904939, -0.188354], "target": [0.889772, -0.634952]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2915188831189348420, "offsets": {"case": [-0.66751, -0.259182], "target": [-0.133287, -0.982022]}, "regime": "standard"}
+{"task": "jepa", "seed": 8050976343743159038, "offsets": {"J": [0.934158, 0.624057], "E": [0.673463, -0.045303], "P": [-0.330638, 0.660547], "A": [-0.181442, -0.878664]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7847013303992568167, "offsets": {"cube": [-0.433823, 0.102719]}, "regime": "standard"}
+{"task": "jepa", "seed": 1770111684952870553, "offsets": {"J": [-0.833722, 0.134102], "E": [0.015107, 0.849764], "P": [0.127717, 0.182471], "A": [0.721077, -0.556398]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4295326370686605422, "offsets": {"case": [0.7104, 0.067954], "target": [-0.258386, 0.302597]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8087628884222819968, "offsets": {"cube": [-0.268134, -0.599436]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 3942915296395574923, "offsets": {"cube": [-0.059068, -0.255774]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2930456693205245441, "offsets": {"J": [0.581127, -0.402498], "E": [-0.349312, 0.400559], "P": [-0.429127, -0.88802], "A": [-0.464695, -0.848347]}, "perturbation": {"block": "E", "new_offset": [0.809161, -0.360782]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8865854895921474756, "offsets": {"case": [-0.125657, -0.764029], "target": [0.711795, 0.798431]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 4224831288184529564, "offsets": {"J": [0.886348, -0.703365], "E": [0.840538, 0.040641], "P": [0.510907, -0.697686], "A": [0.63329, 0.768715]}, "perturbation": {"block": "A", "new_offset": [-0.433192, -0.535824]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2267625126085570980, "offsets": {"J": [-0.658324, -0.689803], "E": [0.04429, 0.551445], "P": [0.08013, -0.363779], "A": [0.060509, 0.061567]}, "perturbation": {"block": "P", "new_offset": [0.841388, 0.720955]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 3377631372940442435, "offsets": {"marker": [-0.105738, 0.819335], "holder": [-0.158383, -0.701992]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 2335521585224622862, "offsets": {"case": [0.349691, -0.82327], "target": [0.266009, 0.6025]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 7807932994405344564, "offsets": {"marker": [-0.524734, -0.861565], "holder": [-0.725666, -0.699778]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 89748225972873682, "offsets": {"marker": [0.019962, -0.348184], "holder": [-0.901473, 0.010277]}, "regime": "standard"}
+{"task": "jepa", "seed": 1805753153046085566, "offsets": {"J": [0.983986, -0.469888], "E": [0.085169, -0.25196], "P": [0.427864, -0.856496], "A": [0.435714, -0.39847]}, "regime": "standard"}
+{"task": "jepa", "seed": 6941322498442640897, "offsets": {"J": [-0.392427, -0.735904], "E": [-0.103756, -0.955055], "P": [0.417374, 0.295959], "A": [0.870788, -0.611214]}, "regime": "standard"}
+{"task": "jepa", "seed": 9160436203367873909, "offsets": {"J": [0.651038, 0.829046], "E": [0.085876, -0.854659], "P": [-0.600779, -0.885238], "A": [-0.531156, -0.519893]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1721607450546025241, "offsets": {"case": [0.091744, -0.45728], "target": [0.362211, -0.767516]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1365036215279495568, "offsets": {"marker": [0.033958, -0.023808], "holder": [-0.793819, -0.041818]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 3499574149042601760, "offsets": {"case": [0.060167, 0.825519], "target": [-0.056545, 0.575243]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 8630555640998460654, "offsets": {"cube": [-0.499753, -0.534059]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1585680330692005027, "offsets": {"marker": [-0.016847, 0.229984], "holder": [-0.268731, -0.832409]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 5895115732499460677, "offsets": {"case": [-0.250343, -0.129414], "target": [-0.432477, -0.847662]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4215984455899616, "offsets": {"case": [0.116664, 0.061742], "target": [-0.393997, 0.329494]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7397849081517684248, "offsets": {"J": [-0.347619, 0.424561], "E": [0.608593, -0.974815], "P": [-0.269391, 0.565267], "A": [-0.889975, 0.079012]}, "perturbation": {"block": "J", "new_offset": [-0.463074, -0.232085]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 8346303818495595093, "offsets": {"marker": [0.028831, 0.586445], "holder": [-0.220081, -0.705221]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 895364714927096950, "offsets": {"marker": [0.230895, -0.506087], "holder": [-0.853016, -0.969789]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5592906459956191891, "offsets": {"marker": [-0.928845, 0.743464], "holder": [0.78181, 0.486672]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7486034309895241394, "offsets": {"case": [-0.87402, 0.991331], "target": [-0.781836, 0.057757]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8913064696983574917, "offsets": {"J": [0.087833, -0.076868], "E": [0.003118, -0.054577], "P": [0.817219, -0.937717], "A": [0.524552, -0.31084]}, "perturbation": {"block": "A", "new_offset": [0.629305, 0.609582]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 4660042437749241348, "offsets": {"marker": [0.377973, -0.583922], "holder": [-0.627073, 0.32456]}, "regime": "standard"}
+{"task": "jepa", "seed": 2403568576264020382, "offsets": {"J": [-0.242558, 0.271887], "E": [-0.730126, -0.718719], "P": [0.504309, 0.595475], "A": [0.435623, -0.001432]}, "regime": "standard"}
+{"task": "jepa", "seed": 4831361538043672728, "offsets": {"J": [0.651006, 0.623061], "E": [0.149853, -0.370168], "P": [0.352098, -0.397367], "A": [-0.400721, 0.309017]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2781576434576693729, "offsets": {"J": [0.786566, 0.452795], "E": [-0.38634, -0.070133], "P": [0.415705, -0.637255], "A": [-0.275209, 0.862287]}, "perturbation": {"block": "E", "new_offset": [0.919121, -0.124945]}, "regime": "standard"}
+{"task": "jepa", "seed": 7920076197988059994, "offsets": {"J": [0.708335, 0.782828], "E": [0.438675, 0.314888], "P": [0.902722, -0.156222], "A": [0.962405, 0.531575]}, "regime": "standard"}
+{"task": "jepa", "seed": 6352181785322702486, "offsets": {"J": [0.502799, -0.467392], "E": [-0.711866, -0.920271], "P": [0.475576, 0.850562], "A": [-0.199146, -0.094961]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3793258923880076993, "offsets": {"J": [-0.983809, 0.114295], "E": [0.411975, -0.032622], "P": [0.926623, -0.960724], "A": [0.086499, -0.962792]}, "perturbation": {"block": "P", "new_offset": [0.502888, -0.496134]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 9193218401834258099, "offsets": {"case": [-0.820578, -0.354097], "target": [0.146704, -0.987037]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 8209261053058732016, "offsets": {"J": [-0.580875, 0.548811], "E": [0.863049, 0.055244], "P": [-0.599643, 0.074591], "A": [0.300034, 0.536876]}, "perturbation": {"block": "J", "new_offset": [0.763355, 0.217982]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 2269247026046416757, "offsets": {"J": [0.151374, -0.707651], "E": [-0.480901, -0.309096], "P": [-0.769534, 0.967312], "A": [0.722175, 0.314234]}, "perturbation": {"block": "P", "new_offset": [0.332421, 0.725981]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 1118126713991625268, "offsets": {"cube": [0.802646, -0.672858]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 1024835888145927545, "offsets": {"marker": [0.908781, 0.711364], "holder": [0.048912, -0.068422]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 6444615857867911488, "offsets": {"marker": [0.579266, -0.727477], "holder": [-0.303389, -0.624761]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 6594848137689101211, "offsets": {"cube": [0.452347, -0.947099]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 7990196961737289378, "offsets": {"J": [-0.186579, 0.256771], "E": [0.677935, -0.21269], "P": [0.703014, 0.484056], "A": [0.265672, -0.249244]}, "perturbation": {"block": "E", "new_offset": [-0.529991, -0.467153]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 6011493517911009611, "offsets": {"J": [-0.991798, 0.22498], "E": [-0.500785, -0.004778], "P": [-0.381643, 0.850166], "A": [0.782157, 0.929183]}, "perturbation": {"block": "A", "new_offset": [-0.413604, 0.162988]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4388886223349969634, "offsets": {"case": [-0.625178, 0.757558], "target": [-0.232018, -0.849157]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 4749120394074148772, "offsets": {"case": [-0.596767, 0.49533], "target": [-0.658089, 0.271635]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8177987042094300679, "offsets": {"case": [-0.888056, -0.883845], "target": [-0.272461, -0.092892]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 219362764308341161, "offsets": {"J": [0.097069, -0.373364], "E": [-0.106801, -0.5255], "P": [-0.981852, -0.27376], "A": [-0.071943, 0.495652]}, "perturbation": {"block": "A", "new_offset": [0.404766, 0.236431]}, "regime": "standard"}
+{"task": "jepa", "seed": 7738855292478602757, "offsets": {"J": [0.921782, -0.44267], "E": [0.494229, 0.513202], "P": [0.060496, 0.305204], "A": [0.561551, -0.08786]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 6224113818439420030, "offsets": {"case": [-0.327792, 0.319303], "target": [-0.377832, -0.901014]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5198374558430625627, "offsets": {"J": [-0.503412, 0.055611], "E": [-0.305978, -0.968462], "P": [0.805754, 0.598042], "A": [0.220181, 0.47379]}, "perturbation": {"block": "A", "new_offset": [-0.127081, -0.808495]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 2288048290188490191, "offsets": {"cube": [-0.241445, 0.598985]}, "regime": "standard"}
+{"task": "jepa", "seed": 5890864561344065498, "offsets": {"J": [-0.587639, -0.939062], "E": [0.178979, -0.480042], "P": [0.604343, 0.447628], "A": [0.914327, -0.599915]}, "regime": "standard"}
+{"task": "jepa", "seed": 7350520121392280175, "offsets": {"J": [-0.917614, -0.117637], "E": [-0.64655, -0.547304], "P": [-0.830769, -0.066469], "A": [0.335419, -0.947517]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 307680562654540322, "offsets": {"J": [-0.87721, -0.555428], "E": [0.627087, 0.968078], "P": [0.096876, -0.707886], "A": [0.232544, 0.567645]}, "perturbation": {"block": "J", "new_offset": [-0.104235, 0.289039]}, "regime": "standard"}
+{"task": "jepa", "seed": 3969325859710553423, "offsets": {"J": [-0.757048, -0.150074], "E": [0.157564, -0.048487], "P": [0.582747, -0.915177], "A": [-0.790614, 0.877554]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 8069521652012078007, "offsets": {"case": [0.015639, 0.159425], "target": [-0.197564, 0.516372]}, "regime": "standard"}
+{"task": "jepa", "seed": 833958930502788788, "offsets": {"J": [0.582269, -0.531518], "E": [-0.410608, -0.367589], "P": [0.526862, -0.432623], "A": [-0.839533, 0.5081]}, "regime": "standard"}
+{"task": "jepa", "seed": 5240901340894509166, "offsets": {"J": [0.421064, 0.95385], "E": [0.534654, 0.443378], "P": [-0.25762, 0.590961], "A": [-0.430661, -0.238057]}, "regime": "standard"}
+{"task": "jepa", "seed": 2191827091215981862, "offsets": {"J": [0.068114, 0.213581], "E": [0.861181, 0.859404], "P": [-0.575662, 0.978188], "A": [-0.73923, 0.732383]}, "regime": "standard"}
+{"task": "jepa", "seed": 7738476998528123024, "offsets": {"J": [0.313377, -0.074913], "E": [-0.901645, 0.727054], "P": [-0.434662, -0.486027], "A": [-0.338137, 0.821933]}, "regime": "standard"}
+{"task": "jepa", "seed": 2317640123873234086, "offsets": {"J": [-0.843276, -0.627556], "E": [0.706851, -0.221251], "P": [0.480952, 0.050205], "A": [0.818925, 0.785286]}, "regime": "standard"}
+{"task": "jepa", "seed": 1482307523007716868, "offsets": {"J": [-0.208819, 0.534705], "E": [0.029136, 0.645521], "P": [0.360672, -0.502567], "A": [0.216913, -0.438128]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 7624899680845286690, "offsets": {"case": [-0.533468, -0.078205], "target": [-0.645359, -0.998748]}, "regime": "standard"}
+{"task": "airpods_insertion", "seed": 1548693938543034627, "offsets": {"case": [0.683053, 0.691388], "target": [-0.866111, 0.978096]}, "regime": "standard"}
+{"task": "marker_insertion", "seed": 5619244218708876396, "offsets": {"marker": [0.303428, 0.39084], "holder": [0.796938, 0.679073]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 3470424593437479500, "offsets": {"J": [0.309763, 0.885023], "E": [0.281462, 0.742021], "P": [0.378462, 0.20282], "A": [-0.556451, -0.48041]}, "perturbation": {"block": "J", "new_offset": [-0.832723, -0.318709]}, "regime": "standard"}
+{"task": "cube_turn", "seed": 7401434390793365716, "offsets": {"cube": [0.955959, -0.729865]}, "regime": "standard"}
+{"task": "jepa_perturbation", "seed": 5610293860485531933, "offsets": {"J": [-0.354257, 0.037259], "E": [-0.162673, 0.638925], "P": [-0.842837, 0.986648], "A": [-0.214378, 0.498519]}, "perturbation": {"block": "J", "new_offset": [0.790081, -0.32833]}, "regime": "standard"}
