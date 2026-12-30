@@ -27,6 +27,13 @@ use std::thread::{spawn, JoinHandle};
 // ---------------------------------------------------------------------------
 
 const HALF_PI: f64 = PI / 2.;
+
+// Motion timing (policy-side target-stream shaping; env servo gains fixed).
+const MOVE_MIN: usize = 30;   // min interpolation steps per move (fast mode)
+const MOVE_RATE: f64 = 120.;  // steps per radian of joint travel (fast mode)
+const GRIP_W: f64 = 40.;      // gripper travel weighting (fast mode)
+const HOLD_NUM: usize = 20;   // fast-mode hold scaling numerator (/20)
+const HOLD_DEN: usize = 20;
 const SQRT1_2: f64 = 0.7071067812;
 
 /// Rest pose for both arms: 6 joints + gripper (metres) per arm.
@@ -210,6 +217,12 @@ fn reach_offset(a: usize, x: f64, y: f64) -> f64 {
 struct Controller {
     /// Current joint state (14 DOF), updated after every committed move.
     q: [f64; 14],
+    /// Fast motion timing for tasks whose contact dynamics tolerate it
+    /// (jepa/marker); cube/airpods keep the conservative timing.
+    fast: bool,
+    /// Set once an external push is seen: disables fast transit so every
+    /// post-push re-grasp/re-place settles at conservative timing.
+    perturbed: bool,
     /// Sends actions/camera-requests to the FFI side.
     tx: SyncSender<(i32, [f64; 14])>,
     /// Receives RGB frames (or None on shutdown) from the FFI side.
@@ -228,11 +241,12 @@ impl Controller {
         } else if arm == 2 {
             d = PARK_JOINTS;
         }
+        let (min, rate, gw) = if self.fast { (MOVE_MIN, MOVE_RATE, GRIP_W) } else { (45, 140., 40.) };
         let mut dm = 0.0f64;
         for i in 0..14 {
-            dm = dm.max((d[i] - self.q[i]).abs() * if i == 6 || i == 13 { 40. } else { 1. });
+            dm = dm.max((d[i] - self.q[i]).abs() * if i == 6 || i == 13 { gw } else { 1. });
         }
-        let n = if arm == 3 { 0 } else { 45usize.max((dm * 140.).ceil() as usize) };
+        let n = if arm == 3 { 0 } else { min.max((dm * rate).ceil() as usize) };
         for k in 1..=n {
             let u = k as f64 / n as f64;
             let f = u * u * (3. - 2. * u);
@@ -245,6 +259,7 @@ impl Controller {
             }
         }
         self.q = d;
+        let hold = if self.fast { hold * HOLD_NUM / HOLD_DEN } else { hold };
         for _ in 0..hold {
             if self.tx.send((3, self.q)).is_err() || self.rx.recv().ok().flatten().is_none() {
                 return false;
@@ -344,6 +359,7 @@ impl Controller {
 
         if norm[2] > 1.35 * norm[0] {
             // Blue table => airpods_insertion.
+            self.fast = false;
             self.task_airpods(&img, norm);
         } else {
             let yp = self.yellow_blocks(&img, norm);
@@ -359,10 +375,15 @@ impl Controller {
                 }
             });
             if yp.len() > 35 && x1 - x0 < 165. {
+                self.fast = false;
                 self.task_cube_turn(&yp);
             } else if yp.len() > 35 {
+                // jepa/perturbation: precision-critical placement under fixed
+                // servo gains needs conservative timing (fast interp loses mm).
+                self.fast = false;
                 self.task_jepa(img);
             } else {
+                self.fast = true;
                 self.task_marker(&img, norm);
             }
         }
@@ -532,6 +553,10 @@ impl Controller {
                     })
                     .count() > 140
             {
+                // External push detected: drop to conservative timing so the
+                // re-grasp/re-place settles precisely (fast holds skip settling).
+                self.fast = false;
+                self.perturbed = true;
                 ph = img;
                 if !self.move_to(3, [0.; 6], 0., 100) { return; }
                 let Some(x) = self.request_frame(0) else { return };
@@ -631,7 +656,10 @@ impl Controller {
         // Precision placement verification with the wrist camera. The head
         // camera carries a ~3 mm shape/parallax bias that can hide a 5-7 mm
         // placement error; the wrist view (short range, near-nadir) resolves it.
-        // Re-place any letter outside the 5 mm / 5 deg scoring window.
+        // Re-place any letter outside the 5 mm / 5 deg scoring window. Use
+        // conservative timing here so the precision re-place settles exactly.
+        let was_fast = self.fast;
+        self.fast = false;
         for i in 0..4 {
             let Some(img) = self.request_frame(0) else { return };
             let m = median_normalize(&img);
@@ -682,6 +710,7 @@ impl Controller {
             if !self.move_ik(a, qx, qy, 72., yq, t[3], 1.25, 15) { return; }
             if !self.park_arm(a, 65) { return; }
         }
+        self.fast = was_fast;
         self.move_to(2, [0.; 6], 0., 200);
     }
 
@@ -754,7 +783,7 @@ pub struct Policy {
 pub extern "C" fn policy_new() -> *mut Policy {
     let (t1, r1) = sync_channel(0);
     let (t2, r2) = sync_channel(0);
-    let mut controller = Controller { q: PARK_JOINTS, tx: t2, rx: r1 };
+    let mut controller = Controller { q: PARK_JOINTS, fast: false, perturbed: false, tx: t2, rx: r1 };
     let th = spawn(move || controller.run());
     Box::into_raw(Box::new(Policy { tx: t1, rx: r2, th: Some(th) }))
 }
