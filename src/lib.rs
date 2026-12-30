@@ -53,6 +53,16 @@ const LETTER_GOAL_OFFSETS: [[f64; 7]; 4] = [
     [0., 24., HALF_PI, 28., 10., -1.8, -0.4],
 ];
 
+/// Systematic head-camera measurement bias per letter at the goal pose
+/// (dx mm, dy mm, dyaw rad): top-surface parallax + shape-projection PCA skew.
+/// Subtracted only in the acceptance test so a well-placed letter reads ~0.
+const LETTER_MEAS_BIAS: [[f64; 3]; 4] = [
+    [-1.129, -3.184, 0.04174],
+    [2.156, -1.248, 0.0],
+    [2.378, 2.639, 0.10415],
+    [1.358, -3.138, 0.01662],
+];
+
 /// Head-camera back-projection matrix (origin, focal, axis terms).
 const HEAD_CAMERA: CamMatrix = [0., -420., 650., 304.65, SQRT1_2, SQRT1_2, 0., 1.];
 
@@ -484,13 +494,36 @@ impl Controller {
             if !self.grasp(1, nx - 9.5 * sa, ny + 9.5 * ca, 31., 85., wrap_angle(a + HALF_PI), 35., 15., HALF_PI) { return; }
             if !self.grasp(1, or.0 + 5. * sa, or.1 - 5. * ca, 31. + 12. * p, 85., wrap_angle(a + HALF_PI), 15., 35., HALF_PI - p) { return; }
         }
+        // Closed-loop placement: after the flip only the 6 base stickers remain
+        // on top, so their centroid sits at the cube's original grasp point
+        // (center + 9.5 mm along local -Y). Re-measure and nudge rigidly if the
+        // drift exceeds 5 mm (scoring limit 10 mm). Unity gain: translating the
+        // wrist by the measured error moves the cube by exactly that error.
+        let (tgx, tgy) = (or.0 + 9.5 * sa, or.1 - 9.5 * ca);
+        for _ in 0..2 {
+            self.move_to(2, [0.; 6], 0., 40);
+            let Some(img) = self.request_frame(0) else { return };
+            let all: Vec<Point> = self.yellow_blocks(&img, median_normalize(&img));
+            let tight: Vec<Point> = all.iter().copied().filter(|&(x, y)| (x - tgx).hypot(y - tgy) < 45.).collect();
+            let pts: Vec<Point> = if tight.len() >= 50 { tight } else { all.into_iter().filter(|&(x, y)| (x - tgx).hypot(y - tgy) < 160.).collect() };
+            if pts.len() < 50 { break; }
+            let (nx, ny) = centroid(&pts);
+            let (ex, ey) = (tgx - nx, tgy - ny);
+            if ex.hypot(ey) < 5. { break; }
+            let p = reach_offset(0, nx, ny);
+            let zh = if (nx - ARM_BASES[0].0).hypot(ny - ARM_BASES[0].1) > 400. { 75. } else { 88. };
+            if !self.grasp(0, nx, ny, 31. + 12. * p, zh, wrap_angle(a + HALF_PI), 35., 10., HALF_PI - p) { return; }
+            if !self.grasp(0, nx + ex, ny + ey, 31. + 12. * p, zh, wrap_angle(a + HALF_PI), 10., 35., HALF_PI - p) { return; }
+            if !self.park_arm(0, 10) { return; }
+        }
         self.move_to(2, [0.; 6], 0., 500);
     }
 
     // -- jepa / jepa_perturbation ------------------------------------------
     fn task_jepa(&mut self, mut img: Vec<u8>) {
         let (mut ph, mut st) = (vec![], 0);
-        for _ in 0..24 {
+        let mut tries = [0usize; 4];
+        for _ in 0..30 {
             // React to a scripted displacement: large head-frame change => re-look.
             if !ph.is_empty()
                 && ph.chunks_exact(3).zip(img.chunks_exact(3))
@@ -521,7 +554,10 @@ impl Controller {
             let mut pf = None;
             for i in 0..4 {
                 if let Some((x, y, a)) = fd[i] {
-                    if (x - (90. * i as f64 - 135.)).hypot(y + 75.) > 9. || a.abs() > 0.18 {
+                    let ac = wrap_angle(a - LETTER_MEAS_BIAS[i][2]);
+                    let e_ = (x - (90. * i as f64 - 135.)).hypot(y + 75.);
+                    if e_ > 20. { tries[i] = 0; }  // external displacement => fresh retry budget
+                    if tries[i] < 6 && (e_ > 5.0 || ac.abs() > 0.08) {
                         pf = Some((i, x, y));
                         break;
                     }
@@ -539,6 +575,7 @@ impl Controller {
                 break;
             };
             st = 0;
+            tries[i] += 1;
             let (gx, gy, a) = (90. * i as f64 - 135., -75., if x < 0. { 0 } else { 1 });
             let ry = if i == 0 && fd[1].map_or(true, |p| p.1 > 0.) { -65. } else { 45. };
             let (tx_, ty_) = if (gx - ARM_BASES[a].0).hypot(gy - ARM_BASES[a].1) > 360. {
@@ -591,6 +628,61 @@ impl Controller {
             let Some(x) = self.request_frame(0) else { return };
             img = x;
         }
+        // Precision placement verification with the wrist camera. The head
+        // camera carries a ~3 mm shape/parallax bias that can hide a 5-7 mm
+        // placement error; the wrist view (short range, near-nadir) resolves it.
+        // Re-place any letter outside the 5 mm / 5 deg scoring window.
+        for i in 0..4 {
+            let Some(img) = self.request_frame(0) else { return };
+            let m = median_normalize(&img);
+            let mut gp = vec![];
+            scan_region(&img, m, 15, 238, 2, 318, |p, c, r| {
+                if (c < 38. || c > 282.) && r > 198. { return; }
+                if classify_letter_color(p) == Some(i) {
+                    let q = project_to_plane(HEAD_CAMERA, c, r, 6.);
+                    if q.1 < 320. && q.1 > -160. && q.0.abs() < 420. { gp.push(q); }
+                }
+            });
+            if gp.len() < 20 { continue; }
+            let (hx, hy, ha) = blob_pose(&gp, LETTER_COLOR_MOMENTS[i], 0.);
+            // Only spend a wrist hover on letters the head view flags as
+            // borderline; confidently-placed letters skip it (saves steps so
+            // long perturbation episodes stay under the budget).
+            let he = (hx - (90. * i as f64 - 135.)).hypot(hy + 75.);
+            if he < 3.5 && wrap_angle(ha - LETTER_MEAS_BIAS[i][2]).abs() < 0.05 { continue; }
+            let a = if hx < 0. { 0 } else { 1 };
+            let Some(cm) = self.wrist_camera_matrix(a, hx, hy, 35.) else { continue };
+            let Some(w) = self.request_frame(1 + a as i32) else { continue };
+            let mw = median_normalize(&w);
+            let mut pt = vec![];
+            scan_region(&w, mw, 5, 235, 5, 315, |p, c, r| {
+                if classify_letter_color(p) == Some(i) {
+                    let q = project_to_plane(cm, c, r, 6.);
+                    if (q.0 - hx).hypot(q.1 - hy) < 70. { pt.push(q); }
+                }
+            });
+            if pt.len() < 80 { continue; }
+            let (wx, wy, wa) = blob_pose(&pt, LETTER_COLOR_MOMENTS[i], 0.);
+            let (gx, gy) = (90. * i as f64 - 135., -75.);
+            if (wx - gx).hypot(wy - gy) < 4.5 && wa.abs() < 0.07 { continue; }
+            let t = LETTER_GOAL_OFFSETS[i];
+            let (sa, ca) = wa.sin_cos();
+            let (px, py) = (wx + t[0] * ca - t[1] * sa, wy + t[0] * sa + t[1] * ca);
+            let (qx, qy) = (gx + t[0] + t[5], gy + t[1] + t[6]);
+            let (yp, yq) = (wrap_angle(wa + t[2]), wrap_angle(t[2]));
+            let dp_ = (px - ARM_BASES[a].0).hypot(py - ARM_BASES[a].1);
+            let po_ = if dp_ > 420. { HALF_PI - 0.14 } else { HALF_PI };
+            if !self.move_ik(a, px, py, 72., yp, t[3], 1.25, 15) { return; }
+            if !self.move_ik(a, px, py, 8., yp, t[3], po_, 15) { return; }
+            if !self.move_ik(a, px, py, 8., yp, t[4], po_, 25) { return; }
+            if !self.move_ik(a, px, py, 72., yp, t[4], 1.25, 15) { return; }
+            if !self.move_ik(a, qx, qy, 72., yq, t[4], 1.25, 15) { return; }
+            if !self.move_ik(a, qx, qy, 8., yq, t[4], HALF_PI, 25) { return; }
+            if !self.move_ik(a, qx, qy, 8., yq, t[3], HALF_PI, 20) { return; }
+            if !self.move_ik(a, qx, qy, 72., yq, t[3], 1.25, 15) { return; }
+            if !self.park_arm(a, 65) { return; }
+        }
+        self.move_to(2, [0.; 6], 0., 200);
     }
 
     // -- marker_insertion ---------------------------------------------------
@@ -611,7 +703,7 @@ impl Controller {
         });
         let gp: Vec<_> = gr_.into_iter().filter(|&(r, _)| r <= g0 + 12.).map(|(_, q)| q).collect();
         let (cx, cy) = centroid(&gp);
-        let cy = cy - 16.;
+        let cy = cy - 11.;
         for i in 0..2 {
             let (mx, my) = centroid(&mp[i]);
             let Some(cm) = self.wrist_camera_matrix(i, mx, my, 30.) else { return };
@@ -632,8 +724,11 @@ impl Controller {
             let dd = (tx_ - ARM_BASES[i].0).hypot(ty_ - ARM_BASES[i].1);
             let (ux, uy) = ((tx_ - ARM_BASES[i].0) / dd, (ty_ - ARM_BASES[i].1) / dd);
             if !self.grasp(i, gx, gy, 8., 100., dr, 24., 5., HALF_PI) { return; }
-            for &(d, z, g) in &[(-60., 230., 5.), (0., 230., 5.), (0., 145., 5.), (0., 145., 28.), (0., 200., 28.), (-70., 200., 28.)] {
-                if !self.move_ik(i, tx_ + d * ux, ty_ + d * uy, z, 10., g, 0.0, 20) { return; }
+            // Staged descent with a long settle at the release height so the
+            // hanging pen (a ~117 mm pendulum) stops swinging before it is let
+            // go -- the dominant cause of off-center landings and lean.
+            for &(d, z, g) in &[(-60., 230., 5.), (0., 230., 5.), (0., 185., 5.), (0., 145., 5.), (0., 145., 5.), (0., 145., 28.), (0., 200., 28.), (-70., 200., 28.)] {
+                if !self.move_ik(i, tx_ + d * ux, ty_ + d * uy, z, 10., g, 0.0, 30) { return; }
             }
             if !self.park_arm(i, 20) { return; }
         }
@@ -665,6 +760,11 @@ pub unsafe extern "C" fn policy_free(p: *mut Policy) {
     if !p.is_null() {
         let mut o = Box::from_raw(p);
         let _ = o.tx.send(None);
+        // Close the action receiver before joining: if the episode ended early
+        // (timeout/exception) the policy thread may still be blocked sending an
+        // action or the final "done"; dropping the receiver makes those sends
+        // fail fast so the thread unwinds and join cannot deadlock.
+        drop(o.rx);
         if let Some(h) = o.th.take() {
             let _ = h.join();
         }
