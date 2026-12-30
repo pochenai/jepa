@@ -78,7 +78,9 @@ class RustJepaBenchmarkTests(unittest.TestCase):
     def test_rust_source_audit(self):
         src = RUST_SRC.read_text(encoding="utf-8")
         raw = RUST_SRC.read_bytes()
-        self.assertLess(len(raw), 20000, f"src/lib.rs must stay compact (< 20 KB), got {len(raw)}")
+        # Code size is no longer constrained (structured, readable implementation
+        # is preferred over golfing); keep only a loose sanity bound against bloat.
+        self.assertLess(len(raw), 200_000, f"src/lib.rs unexpectedly large: {len(raw)}")
         cargo = CARGO_TOML.read_text(encoding="utf-8")
         # Ensure zero external crates in [dependencies]
         dep_match = re.search(r"\[dependencies\](.*?)(\n\[|\Z)", cargo, re.S)

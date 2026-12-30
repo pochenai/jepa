@@ -1,6 +1,6 @@
 # jepa — 用启发式策略在纯 RGB 上解决 JEPA 机械臂基准
 
-> 一个**零依赖、零神经网络、零示教数据**的纯 Rust 策略，只读 240×320 RGB 帧，通过解析 IK + 颜色分割 + 固定编排完成 5 个双臂操作任务；Python + MuJoCo 负责独立评测与审计。基线（v35）在 dev 上 99.8%、standard 99.3%、perturbed 98.3%，审计单测 5/5 通过。
+> 一个**零依赖、零神经网络、零示教数据**的纯 Rust 策略，只读 240×320 RGB 帧，通过解析 IK + 颜色分割 + 固定编排完成 5 个双臂操作任务；Python + MuJoCo 负责独立评测与审计。v35 在 dev 上 99.8%、standard 99.3%、perturbed 98.3%，审计单测 5/5 通过。实现为 struct/method 结构化 Rust，与紧凑基线**逐局行为一致**（3000/3000 局成功标记零差异）。
 
 ## 解决什么问题
 
@@ -40,7 +40,7 @@ JEPA 基准要求策略在**只有像素输入**（没有关节角、没有物�
 | `marker_insertion` | 把黑/红两支笔插入笔筒 | 相对筒心 <26 mm、z∈(64,74)、竖直 |
 | `airpods_insertion` | 耳机 + 配对件入座并合盖 | 相对 case <2.5 mm、入座高度、盖角 <5° |
 
-## 结果（基线 v35，纯 Rust 13.3 KB）
+## 结果（v35，结构化纯 Rust；与紧凑基线逐局一致）
 
 每 split 5 任务 × 200 = 1000 局；`lb95` 为 Clopper–Pearson 单侧 95% 下界。
 
@@ -84,7 +84,7 @@ cargo build --release                                  # 编译策略 .so
 ## 目录
 
 ```
-src/lib.rs            纯 Rust 策略（基线为紧凑版；后续重构为 struct/method 结构化版）
+src/lib.rs            纯 Rust 策略（struct/method 结构化实现：视觉/运动学原语 + Controller + C ABI）
 benchmark/            Python 评测 harness：scene/rig/glyphs/generate/evaluate/rust_bridge/test_benchmark
 reports/              dev/standard/perturbed 评测报告（含逐局结果与代码/输入 SHA-256）
 media/                5 任务演示视频
