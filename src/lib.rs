@@ -459,23 +459,23 @@ impl Controller {
         let (bx, by) = (cx + 9.5 * sa, cy - 9.5 * ca);
         let (p, zh) = (reach_offset(0, bx, by), if (bx - ARM_BASES[0].0).hypot(by - ARM_BASES[0].1) > 400. { 75. } else { 88. });
         let (ex_, ey_) = (cx + 6.2 * sa - 24. * p * ca - 14. * p * sa, cy - 6.2 * ca - 24. * p * sa + 14. * p * ca);
-        if !self.grasp(0, bx, by, 31., zh, wrap_angle(a + HALF_PI), 35., 12., HALF_PI - p) { return; }
-        if !self.move_to(0, [-0.2627, 1.5691, -0.7432, -1.0418, 0.9123, -1.126], 12., 25) { return; }
+        if !self.grasp(0, bx, by, 31., zh, wrap_angle(a + HALF_PI), 35., 10., HALF_PI - p) { return; }
+        if !self.move_to(0, [-0.2627, 1.5691, -0.7432, -1.0418, 0.9123, -1.126], 10., 25) { return; }
         let (ca_, mut cr) = (
             [-0.0096, 1.3949, -0.8731, 0.8318, 1.22, 1.2476],
             [0.217, 1.4996, -0.7552, 0.9763, 0.9855, 1.1879],
         );
         if !self.move_to(1, ca_, 35., 15) { return; }
         if !self.move_to(1, cr, 35., 15) { return; }
-        if !self.move_to(1, cr, 12., 30) { return; }
+        if !self.move_to(1, cr, 10., 30) { return; }
         for &t in &[0.825, 1.63, 1.73, 1.81, 1.73] {
             cr[5] = 1.1879 - t;
-            if !self.move_to(1, cr, 12., 30) { return; }
+            if !self.move_to(1, cr, 10., 30) { return; }
         }
         if !self.move_to(1, cr, 35., 20) { return; }
         if !self.move_to(1, ca_, 35., 10) { return; }
         if !self.park_arm(1, 10) { return; }
-        if !self.grasp(0, ex_, ey_, 31. + 12. * p, zh, wrap_angle(a + HALF_PI), 12., 35., HALF_PI - p) { return; }
+        if !self.grasp(0, ex_, ey_, 31. + 12. * p, zh, wrap_angle(a + HALF_PI), 10., 35., HALF_PI - p) { return; }
         if rl {
             self.move_to(2, [0.; 6], 0., 40);
             let Some(img) = self.request_frame(0) else { return };
