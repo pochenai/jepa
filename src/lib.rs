@@ -672,11 +672,14 @@ impl Controller {
                 }
             });
             if gp.len() < 20 { continue; }
-            let (hx, hy, _ha) = blob_pose(&gp, LETTER_COLOR_MOMENTS[i], 0.);
-            // Always verify with the wrist camera: the head view carries a
-            // shape/parallax bias (up to ~3 mm, yaw-dependent) that can hide a
-            // 5 mm placement error, so a head-based "confident" gate skips
-            // letters that are actually out of tolerance.
+            let (hx, hy, ha) = blob_pose(&gp, LETTER_COLOR_MOMENTS[i], 0.);
+            // Correct the head view's per-letter shape/parallax bias before
+            // judging confidence; uncorrected, a 5 mm error can read as ~2 mm
+            // and slip past the gate. Bias-corrected, confident letters skip
+            // the wrist hover (saves steps) and borderline ones get verified.
+            let (hx, hy) = (hx - LETTER_MEAS_BIAS[i][0], hy - LETTER_MEAS_BIAS[i][1]);
+            let he = (hx - (90. * i as f64 - 135.)).hypot(hy + 75.);
+            if he < 3.5 && wrap_angle(ha - LETTER_MEAS_BIAS[i][2]).abs() < 0.05 { continue; }
             let a = if hx < 0. { 0 } else { 1 };
             let Some(cm) = self.wrist_camera_matrix(a, hx, hy, 35.) else { continue };
             let Some(w) = self.request_frame(1 + a as i32) else { continue };
