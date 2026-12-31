@@ -753,6 +753,13 @@ impl Controller {
             let dd = (tx_ - ARM_BASES[i].0).hypot(ty_ - ARM_BASES[i].1);
             let (ux, uy) = ((tx_ - ARM_BASES[i].0) / dd, (ty_ - ARM_BASES[i].1) / dd);
             if !self.grasp(i, gx, gy, 8., 100., dr, 24., 5., HALF_PI) { return; }
+            // Lift straight up at the grasp spot and let the hanging pen settle
+            // BEFORE translating over the cup: a still-swinging pen carried over
+            // the cup clips the pen already placed there (dominant lean failure).
+            if i == 1 {
+                if !self.move_ik(i, gx, gy, 230., 10., 5., 0.0, 40) { return; }
+                if !self.move_ik(i, gx, gy, 230., 10., 5., 0.0, 140) { return; }
+            }
             // Staged descent with a long settle at the release height so the
             // hanging pen (a ~117 mm pendulum) stops swinging before it is let
             // go -- the dominant cause of off-center landings and lean.
