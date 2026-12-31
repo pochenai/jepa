@@ -672,12 +672,11 @@ impl Controller {
                 }
             });
             if gp.len() < 20 { continue; }
-            let (hx, hy, ha) = blob_pose(&gp, LETTER_COLOR_MOMENTS[i], 0.);
-            // Only spend a wrist hover on letters the head view flags as
-            // borderline; confidently-placed letters skip it (saves steps so
-            // long perturbation episodes stay under the budget).
-            let he = (hx - (90. * i as f64 - 135.)).hypot(hy + 75.);
-            if he < 3.5 && wrap_angle(ha - LETTER_MEAS_BIAS[i][2]).abs() < 0.05 { continue; }
+            let (hx, hy, _ha) = blob_pose(&gp, LETTER_COLOR_MOMENTS[i], 0.);
+            // Always verify with the wrist camera: the head view carries a
+            // shape/parallax bias (up to ~3 mm, yaw-dependent) that can hide a
+            // 5 mm placement error, so a head-based "confident" gate skips
+            // letters that are actually out of tolerance.
             let a = if hx < 0. { 0 } else { 1 };
             let Some(cm) = self.wrist_camera_matrix(a, hx, hy, 35.) else { continue };
             let Some(w) = self.request_frame(1 + a as i32) else { continue };
@@ -692,7 +691,7 @@ impl Controller {
             if pt.len() < 80 { continue; }
             let (wx, wy, wa) = blob_pose(&pt, LETTER_COLOR_MOMENTS[i], 0.);
             let (gx, gy) = (90. * i as f64 - 135., -75.);
-            if (wx - gx).hypot(wy - gy) < 4.5 && wa.abs() < 0.07 { continue; }
+            if (wx - gx).hypot(wy - gy) < 3.0 && wa.abs() < 0.06 { continue; }
             let t = LETTER_GOAL_OFFSETS[i];
             let (sa, ca) = wa.sin_cos();
             let (px, py) = (wx + t[0] * ca - t[1] * sa, wy + t[0] * sa + t[1] * ca);
