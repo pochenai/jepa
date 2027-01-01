@@ -1,92 +1,164 @@
-# jepa — 用启发式策略在纯 RGB 上解决 JEPA 机械臂基准
+# jepa — solving a dual-arm RGB manipulation benchmark with a heuristic policy
 
-> 一个**零依赖、零神经网络、零示教数据**的纯 Rust 策略，只读 240×320 RGB 帧，通过解析 IK + 颜色分割 + 固定编排完成 5 个双臂操作任务；Python + MuJoCo 负责独立评测与审计。v35 在 dev 上 99.8%、standard 99.3%、perturbed 98.3%，审计单测 5/5 通过。实现为 struct/method 结构化 Rust，与紧凑基线**逐局行为一致**（3000/3000 局成功标记零差异）。
+[中文文档](README-ZH.md)
 
-## 解决什么问题
+> A **zero-dependency, zero-neural-network, zero-demonstration** pure-Rust policy that reads only
+> 240×320 RGB frames and completes 5 contact-rich dual-arm tasks via analytic IK + color
+> segmentation + per-task choreography with closed-loop visual verification. Python + MuJoCo
+> provide independent evaluation and auditing. Current build: **dev 100% / standard 100% /
+> perturbed 99.6%** (200 episodes/task), audit unit tests **5/5** passing.
 
-JEPA 基准要求策略在**只有像素输入**（没有关节角、没有物体位姿、没有状态特权信息）的情况下，驱动两台 6-DOF 机械臂 + 夹爪完成 5 个接触丰富的操作任务，并在**未见过的随机初始布局**和**加宽扰动**下保持高成功率。难点不是"更快"，而是"没有它做不到"的那件事：
+## What problem this solves
 
-- 不能查状态 → 必须从 RGB **重建**物体位姿；
-- 不能学习 → 必须用**可解释的启发式**（几何 + 编排）而非训练权重；
-- 要泛化 → 扰动会加宽初始位姿、光照、质量、摩擦，策略不能依赖特定数值。
+The JEPA benchmark requires a policy to drive two 6-DOF arms + grippers through 5 contact-rich
+tasks using **pixels only** — no joint angles, no object poses, no privileged state — and to keep a
+high success rate on **unseen randomized layouts** and **widened perturbations**. The hard part is
+not speed; it is doing the task *without* the information a learned policy would normally rely on:
 
-参考实现：[brian-muen/2265](https://github.com/brian-muen/2265)、[HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa)、[ziangit/5kb-robot](https://github.com/ziangit/5kb-robot)、[CoreSheep/code-to-jepa-without-nn](https://github.com/CoreSheep/code-to-jepa-without-nn)。
+- no state access → object poses must be **reconstructed from RGB**;
+- no learning → must use **interpretable heuristics** (geometry + choreography), not trained weights;
+- generalization → perturbations widen initial poses, lighting, mass and friction, so the policy
+  cannot depend on specific numbers.
 
-## 方案定义（一句话）
+Reference implementations: [brian-muen/2265](https://github.com/brian-muen/2265),
+[HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa),
+[ziangit/5kb-robot](https://github.com/ziangit/5kb-robot),
+[CoreSheep/code-to-jepa-without-nn](https://github.com/CoreSheep/code-to-jepa-without-nn).
 
-**像素 → 中值归一化颜色分割 → 平面投影重建世界 XY → 解析平面 5-DOF IK → PCA 朝向估计 → 每任务固定编排（jepa 带视觉伺服重试）**，全程无学习、无外部 crate。
+## Approach in one line
+
+**pixels → median-normalized color segmentation → planar back-projection to world XY → analytic
+planar 5-DOF IK → PCA orientation estimate → per-task choreography with closed-loop visual
+verification**, with no learning and no external crates.
 
 ```
- RGB 帧 (240x320x3)
-   │  md()  逐通道中值归一化（抗光照抖动）
+ RGB frame (240x320x3)
+   │  median_normalize()  per-channel median (lighting-jitter robust)
    ▼
- 颜色分类 ci() / 阈值扫描 sc()
-   │  pr()  针孔反投影到指定高度平面 → 世界 XY 点云
+ color classify / threshold scan
+   │  project_to_plane()  pinhole back-projection onto a height plane → world XY cloud
    ▼
- 质心 mn() + PCA 朝向 mo()（solid-blob 主轴）
-   │  ik()  平面 5-DOF 解析逆解（臂基座固定）
+ centroid + PCA orientation (solid-blob principal axis)
+   │  planar_ik()  analytic planar 5-DOF inverse kinematics (fixed arm bases)
    ▼
- 关节目标 [F;14] ──act() 平滑插值──► MuJoCo step
-   └─ hv() 腕相机 FK 投影，用于视觉伺服重定位
+ joint targets [f64;14] ──smooth interpolation──► MuJoCo step
+   └─ wrist-camera FK projection for visual-servo re-localization / verification
 ```
 
-## 五个任务
+## The five tasks
 
-| 任务 | 目标 | 成功判据（独立评分） |
+| Task | Goal | Success criterion (independent scoring) |
 |---|---|---|
-| `jepa` | 把 J/E/P/A 四个字母块摆到指定槽位 | 位置误差 <5 mm，朝向 <5°，曾 lifted >50 mm |
-| `jepa_perturbation` | 同上，但执行中脚本手会**两次**挪走块 | 同上 + 恰好响应 2 次位移 |
-| `cube_turn` | 双臂协作把魔方翻转 90° | turn=90±5°、双臂同时持握、XY 漂移 <10 mm |
-| `marker_insertion` | 把黑/红两支笔插入笔筒 | 相对筒心 <26 mm、z∈(64,74)、竖直 |
-| `airpods_insertion` | 耳机 + 配对件入座并合盖 | 相对 case <2.5 mm、入座高度、盖角 <5° |
+| `jepa` | Place J/E/P/A letter blocks into target slots | position err <5 mm, yaw <5°, lifted >50 mm |
+| `jepa_perturbation` | Same, but a scripted hand displaces blocks **twice** mid-episode | same + exactly 2 displacement responses |
+| `cube_turn` | Bimanually flip a cube 90° | turn=90±5°, both arms holding, XY drift <10 mm |
+| `marker_insertion` | Insert black/red pens into a cup | rel. to cup <26 mm, z∈(64,74), upright |
+| `airpods_insertion` | Seat earbud + mate and close the lid | rel. to case <2.5 mm, seat height, lid <5° |
 
-## 结果（v35，结构化纯 Rust；与紧凑基线逐局一致）
+## Results
 
-每 split 5 任务 × 200 = 1000 局；`lb95` 为 Clopper–Pearson 单侧 95% 下界。
+### Official splits (5 tasks × 200 = 1000 episodes each)
 
-| 任务 | dev | standard | perturbed |
+`lb95` is the one-sided 95% Clopper–Pearson lower bound.
+
+| Split | Overall | Notes |
+|---|---|---|
+| dev | **100.0%** (1000/1000) | every task 200/200 |
+| standard | **100.0%** (1000/1000) | every task 200/200 |
+| perturbed | **99.6%** (996/1000) | airpods 198/200, marker 198/200, rest 200/200 |
+
+### Held-out validation (perturbed, 1000 episodes/task, master seed 987654321)
+
+| Task | Success | Rate | lb95 |
 |---|---|---|---|
-| airpods_insertion | 200/200 | 200/200 | 198/200 |
-| cube_turn | 199/200 | 199/200 | 195/200 |
-| jepa | 200/200 | 200/200 | 200/200 |
-| jepa_perturbation | 200/200 | 199/200 | 194/200 |
-| marker_insertion | 199/200 | 195/200 | 196/200 |
-| **总体** | **99.8%** | **99.3%** | **98.3%** |
+| jepa | 1000/1000 | 100.0% | 99.70% |
+| jepa_perturbation | 997/1000 | 99.7% | 99.23% |
+| marker_insertion | 998/1000 | 99.8% | 99.37% |
+| cube_turn | 988/1000 | 98.8% | 98.06% |
+| airpods_insertion | 992/1000 | 99.2% | 98.56% |
 
-审计单测 `benchmark.test_benchmark` **5/5 通过**：源码约束审计、隔离子进程回放 SHA-256 一致性、黑屏/静止/陈旧帧负对照、相机与 step 边界、数据划分与统计下界。
+Audit unit tests `benchmark.test_benchmark` **5/5 passing**: source-constraint audit, isolated
+subprocess playback SHA-256 equality, black-frame/static/stale-frame negative controls, camera/step
+boundary checks, and split/statistical-bound validation.
 
-**已知局限**：perturbed 加宽了初始位姿/光照/质量/摩擦，`marker`（黑笔落姿）、`jepa_perturbation`（放置精度 5–7 mm）、`cube_turn`（漂移尾段）、`airpods`（耳机入座姿态）尚未全部达到 99.5% 目标，将在结构化重构后的增强阶段集中修复。
+### Closed-loop improvements (this revision)
 
-## 约束与 FFI 协议
+The biggest gains came from upgrading open-loop choreography to **sense → act → verify → retry**:
 
-- **纯 Rust，零外部 crate**（`Cargo.toml` 的 `[dependencies]` 为空）；禁用 `std::fs/env/net/process`、`include_bytes!/include_str!`。
-- **纯 RGB 输入**：跨 FFI 只有 230400 字节帧进、相机索引/14-DOF 关节向量/done 出。
-- C ABI：`policy_new() -> *Policy`、`policy_step(p, rgb, out) -> i32`、`policy_free(p)`。
-  - 返回 `0/1/2`：请求 head/wrist0/wrist1 相机帧（下一轮传入 `rgb`）；
-  - 返回 `3`：`out[14]` 为关节目标，执行一步仿真；
-  - 返回 `4`：结束。
-- 策略在独立线程运行，通过同步通道与 FFI 交换帧/动作，保证回放确定性。
+- **marker (98.3% → 99.8%)**: the second pen was carried over the cup still swinging and knocked the
+  already-placed first pen. Fix: lift vertically at the grasp spot and let the pendulum settle
+  *before* translating over the cup (applied only to the second pen).
+- **jepa_perturbation (99.4% → 99.7%)**: the head camera's ~3 mm yaw-dependent parallax bias could
+  hide a 5 mm placement error. Fix: bias-correct the head measurement before the confidence gate,
+  then wrist-verify borderline letters and re-place when wrist error >3 mm.
 
-## 运行
+### Episode duration (sim seconds, dev mean)
+
+| Task | mean | max |
+|---|---|---|
+| airpods_insertion | 8.9 s | 9.5 s |
+| marker_insertion | 10.7 s | 12.0 s |
+| cube_turn | 11.3 s | 17.6 s |
+| jepa | 26.3 s | 41.0 s |
+| jepa_perturbation | 33.0 s | 49.8 s |
+
+### Known limitations (honest)
+
+- **cube_turn (98.8%)** and **airpods_insertion (99.2%)** have not yet cleared the 99% lb95 bar.
+  Root causes isolated: cube fails mainly at the *right-arm face grasp* (the cube slips in the left
+  gripper during the lift); airpods fails because the bud is not fully uprighted before insertion
+  (a grasp-roll / wrist-kinematics limitation). The confirmed fix direction is closed-loop visual
+  servoing (the blue face / bud tilt is detectable in the wrist camera), which is a structural
+  choreography change rather than parameter tuning.
+- **jepa / jepa_perturbation are servo-limited**: with the fixed pure-PD position actuators the
+  joints lag a moving target, so precise placement needs settling holds. Velocity feedforward would
+  speed this up but changes the dynamics the choreography is calibrated against (it regresses
+  accuracy unless re-calibrated per yaw), so it is not enabled.
+
+## Constraints & FFI protocol
+
+- **Pure Rust, zero external crates** (`Cargo.toml` `[dependencies]` is empty); no
+  `std::fs/env/net/process`, no `include_bytes!/include_str!`.
+- **RGB-only input**: across the FFI only a 230400-byte frame goes in; camera index / 14-DOF joint
+  vector / done come out.
+- C ABI: `policy_new() -> *Policy`, `policy_step(p, rgb, out) -> i32`, `policy_free(p)`.
+  - returns `0/1/2`: request head/wrist0/wrist1 camera frame (passed as `rgb` next call);
+  - returns `3`: `out[14]` is the joint target, advance one sim step;
+  - returns `4`: done.
+- The policy runs on its own thread and exchanges frames/actions over a synchronous channel,
+  guaranteeing deterministic playback.
+
+## Running
 
 ```bash
-cargo build --release                                  # 编译策略 .so
-.venv/bin/python -m benchmark.generate                 # 生成 dev/standard/perturbed（固定主种子）
-.venv/bin/python -m benchmark.evaluate --split dev --jobs 14 --out reports/dev.json
-.venv/bin/python -m benchmark.evaluate --split standard --jobs 14 --out reports/standard.json
-.venv/bin/python -m benchmark.evaluate --split perturbed --jobs 14 --out reports/perturbed.json
-.venv/bin/python -m unittest benchmark.test_benchmark -v   # 审计
-.venv/bin/python record_videos.py                      # 录制 5 任务视频到 media/
+cargo build --release                                  # build the policy .so
+.venv/bin/python -m benchmark.generate                 # generate dev/standard/perturbed (fixed master seed)
+.venv/bin/python -m benchmark.evaluate --split dev --jobs 24 --out reports/dev.json
+.venv/bin/python -m benchmark.evaluate --split standard --jobs 24 --out reports/standard.json
+.venv/bin/python -m benchmark.evaluate --split perturbed --jobs 24 --out reports/perturbed.json
+.venv/bin/python -m unittest benchmark.test_benchmark -v   # audit
+.venv/bin/python misc/record_videos.py                   # record 5-task videos into media/
 ```
 
-评测依赖：`mujoco`、`numpy`（视频另需 `imageio-ffmpeg`、`pillow`）。
+Evaluation deps: `mujoco`, `numpy` (videos additionally need `imageio-ffmpeg`, `pillow`).
 
-## 目录
+Helper/diagnostic scripts live in `misc/` (they bootstrap the repo root onto `sys.path`, so run them
+as `python misc/<script>.py` from the repo root):
+
+```bash
+.venv/bin/python misc/diagnose.py <seed> [...]        # dump full success-criterion detail for seeds
+.venv/bin/python misc/snap.py <seed> [steps...]       # render head-camera snapshots at sim steps
+.venv/bin/python misc/survey_cube.py [trace <seed>]   # cube drift distribution over dev
+.venv/bin/python misc/calib_wrist.py [task] [cam]     # wrist-camera object-centroid calibration
+```
+
+## Layout
 
 ```
-src/lib.rs            纯 Rust 策略（struct/method 结构化实现：视觉/运动学原语 + Controller + C ABI）
-benchmark/            Python 评测 harness：scene/rig/glyphs/generate/evaluate/rust_bridge/test_benchmark
-reports/              dev/standard/perturbed 评测报告（含逐局结果与代码/输入 SHA-256）
-media/                5 任务演示视频
-record_videos.py      视频录制（独立高分辨率渲染，不扰动策略输入）
+src/lib.rs            pure-Rust policy (vision/kinematics primitives + Controller + C ABI)
+benchmark/            Python eval harness: scene/rig/glyphs/generate/evaluate/rust_bridge/test_benchmark
+reports/              dev/standard/perturbed reports (per-episode results + code/input SHA-256)
+media/                5-task demo videos
+misc/                 helper scripts: record_videos / diagnose / snap / survey_cube / calib_wrist
+runs/                 validation manifests (val_trials) and iteration reports
 ```

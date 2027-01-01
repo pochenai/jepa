@@ -11,6 +11,9 @@ import json
 import os
 import subprocess
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 os.environ.setdefault("MUJOCO_GL", "egl")
 
@@ -22,7 +25,7 @@ from PIL import Image
 from benchmark.rust_bridge import make_policy
 from benchmark.scene import Scene
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 TASKS = ["jepa", "cube_turn", "marker_insertion", "airpods_insertion", "jepa_perturbation"]
 
 

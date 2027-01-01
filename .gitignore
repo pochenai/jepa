@@ -15,7 +15,4 @@ runs/
 # Demo videos are deliverables
 !media/*.mp4
 
-# Local diagnostic scratch (not part of the deliverable)
-/diagnose.py
-/survey_cube.py
-/snap.py
+# Helper scripts now live in misc/ (tracked); their scratch outputs stay in runs/ (ignored).
