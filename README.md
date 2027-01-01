@@ -115,6 +115,41 @@ The biggest gains came from upgrading open-loop choreography to **sense → act 
   speed this up but changes the dynamics the choreography is calibrated against (it regresses
   accuracy unless re-calibrated per yaw), so it is not enabled.
 
+## Design notes: reference comparison & pitfalls
+
+The reference is [HaochenZhao/myjepa](https://github.com/HaochenZhao/myjepa) (cloned for study):
+a transparent **custom workcell** with a 4,335-byte RGB-only heuristic policy, reporting
+**24,980/25,000 (99.92%)** held-out (cube 100%, marker 99.98%, buds 99.98%, jepa 99.90%,
+push 99.74%). It honors the core challenge constraint — a tiny RGB-only policy with **no privileged
+state, no demonstrations, no learning** — and is explicit that it is "not an official benchmark".
+
+**Why it reaches 99.9% and we currently do not is largely an interface / physics design difference,
+not a heuristic limit.** The reference policy emits **Cartesian tool poses** `(x,y,z,yaw,grip)`×2 arms;
+the *environment* does IK, velocity feedforward and 5 substeps, with much stiffer servos
+(arm `kp=6000/kv=80` vs our `400/14`). Our benchmark instead passes **14 joint targets** straight into
+**pure-PD position actuators** (`ctrl==target`, no feedforward, single step), so the policy must do its
+own IK and calibrate open-loop choreography against laggy dynamics. `ctrl==target` is a self-imposed
+audit assertion here, **not** a challenge requirement, and is removable.
+
+Pitfalls we hit, and how the reference's design avoids each:
+
+| Pitfall (our build) | Why the reference avoids it |
+|---|---|
+| airpods bud not uprighted before insertion (grasp-roll / wrist-kinematics limit) | it inserts the bud **directly with one arm** (downward tool) — **no left→right transfer** to introduce roll |
+| cube right-arm face-grasp miss (hardcoded joint configs `ca_`/`cr`) | choreography is **object-relative Cartesian poses**; env IK adapts to the actual layout instead of assuming a fixed presentation |
+| servo lag → long settling holds, dynamics-sensitive calibration | **velocity feedforward + stiff servos + 5 substeps** give tight, smooth tracking |
+| reachability / joint-limit failures under wide perturbation | **`az()` wrist-yaw branch search** over ±2π picks the min-rotation, in-limit solution |
+| jepa grasp failures | **`present()` wrist-camera grasp verification + up to 5 retries** (we adopted this; it works) |
+
+Note the comparison is not apples-to-apples: the reference's stiffer servos + feedforward make its
+environment easier to control. Catching up legitimately means adopting the same env design
+(feedforward, optionally stiffer servos, env-side IK) **and** re-calibrating the choreography to it,
+then re-auditing and re-reporting.
+
+**Catch-up plan:** (1) airpods — drop the transfer, insert the bud directly; (2) cube/airpods —
+object-relative Cartesian choreography instead of hardcoded joints; (3) env — add velocity
+feedforward and re-calibrate; (4) wrist-yaw branch optimization for reachability.
+
 ## Constraints & FFI protocol
 
 - **Pure Rust, zero external crates** (`Cargo.toml` `[dependencies]` is empty); no
