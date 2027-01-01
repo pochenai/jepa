@@ -63,21 +63,9 @@ def main() -> None:
         graphs.append(g); labels.append(f"[t{i}]")
 
     row = "".join(labels) + "hstack=inputs=5[row]"
-    canvas = f"[row]pad=1920:1080:0:230:color={BG}[cv]"
-    banners = [
-        dt(BOLD, txt("title", "Five tasks from RGB"), 60, WHITE, 60, 66),
-        dt(FONT, txt("sub", "pure Rust  \u00b7  0 crates  \u00b7  no neural nets  \u00b7  no demos"), 28, MINT, 62, 150),
-        dt(BOLD, txt("brand", "jepa"), 44, MINT, "w-tw-60", 70),
-        dt(FONT, txt("spec", "RGB-only  \u00b7  320\u00d7240 (official spec)"), 22, GRAY, "w-tw-60", 132),
-        f"drawbox=x=60:y=690:w=1800:h=2:color=0x2A3A4A:t=fill",
-        dt(BOLD, txt("overall", "99.5% overall"), 56, MINT, 60, 720),
-        dt(FONT, txt("trials", "4,975 / 5,000 held-out perturbed trials"), 30, WHITE, 560, 742),
-        dt(FONT, txt("subline", "dev & standard: 100% (1,000/1,000 each)  \u00b7  analytic IK + closed-loop visual verify"), 25, GRAY, 62, 820),
-        dt(FONT, txt("foot", "official INTACT-Zero observation spec  \u00b7  no privileged state  \u00b7  no learning"), 22, GRAY, 62, 866),
-    ]
-    chain = ";".join(graphs + [row, canvas]) + ";[cv]" + ",".join(banners) + "[out]"
+    chain = ";".join(graphs + [row])
     out = MEDIA / "five-tiles.mp4"
-    cmd = [FF, "-y", *inputs, "-filter_complex", chain, "-map", "[out]",
+    cmd = [FF, "-y", *inputs, "-filter_complex", chain, "-map", "[row]",
            "-t", f"{tmax:.3f}", "-r", "25", "-c:v", "libx264", "-preset", "medium",
            "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out)]
     r = subprocess.run(cmd, capture_output=True, text=True)
