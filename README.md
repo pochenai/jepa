@@ -174,6 +174,12 @@ Catching up to 99.9% therefore means aligning the workcell (arm bases + stiff en
 **and** porting the reference's Cartesian, no-transfer choreography — a full rebuild, not a
 parameter tweak.
 
+**Camera resolution gap (decisive):** the reference overhead camera renders **2048×1152**
+(wrist 144×192); our benchmark feeds the policy **240×320**. That is ~28× more visual pixels,
+so the reference's pose estimation is far more accurate. Combined with the compact arms and
+stiff servo, the reference's 99.9% is on a **substantially easier setup** than ours. Our 99.5%
+on the harder low-res / wide-arm / soft-servo workcell is not directly comparable to it.
+
 ## Constraints & FFI protocol
 
 - **Pure Rust, zero external crates** (`Cargo.toml` `[dependencies]` is empty); no
