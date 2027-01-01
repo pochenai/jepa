@@ -150,6 +150,30 @@ then re-auditing and re-reporting.
 object-relative Cartesian choreography instead of hardcoded joints; (3) env — add velocity
 feedforward and re-calibrate; (4) wrist-yaw branch optimization for reachability.
 
+### Empirical test of the stiffness hypothesis (and the workcell gap)
+
+We reproduced the reference env and measured (dev / held-out perturbed):
+
+| Config | dev airpods | dev cube | dev marker | perturbed overall |
+|---|---|---|---|---|
+| our soft servo (400/14) | 99.2% | 98.8% | 99.8% | **99.5%** |
+| stiff only (2400/2600/1700…) | 99.5% | 0.5% | 71% | — |
+| stiff + feedforward | 100% | 98.5% | 36.5% | — |
+| stiff + feedforward + 5 substeps | 100% | 100% | 95→100% | **99.26%** |
+
+Stiffness **is** a major precision factor (dev airpods/cube hit 100%), but with our
+soft-calibrated choreography the stiff env is *slightly worse* on held-out perturbed
+(99.26% vs 99.5%) and *slower* (substeps make each policy step 5× longer). The reference's
+99.9% comes from its choreography being **designed for** the stiff env, not stiffness alone.
+
+**Critical workcell difference:** reference arm bases are **±114 mm, −337 mm**; ours are
+**±220 mm, −260 mm**. The reference's arms sit close enough to center that arm-0 inserts the
+bud directly (no transfer). In our layout arm-0→case is **mean 421 mm / max 505 mm (55% beyond
+the ~415 mm reach limit)**, so the no-transfer airpods is infeasible without moving the arms.
+Catching up to 99.9% therefore means aligning the workcell (arm bases + stiff env + substeps)
+**and** porting the reference's Cartesian, no-transfer choreography — a full rebuild, not a
+parameter tweak.
+
 ## Constraints & FFI protocol
 
 - **Pure Rust, zero external crates** (`Cargo.toml` `[dependencies]` is empty); no
