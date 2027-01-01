@@ -125,8 +125,10 @@ state, no demonstrations, no learning** — and is explicit that it is "not an o
 
 **Why it reaches 99.9% and we currently do not is largely an interface / physics design difference,
 not a heuristic limit.** The reference policy emits **Cartesian tool poses** `(x,y,z,yaw,grip)`×2 arms;
-the *environment* does IK, velocity feedforward and 5 substeps, with much stiffer servos
-(arm `kp=6000/kv=80` vs our `400/14`). Our benchmark instead passes **14 joint targets** straight into
+the *environment* does IK, velocity feedforward and 5 substeps, with stiffer servos
+(arm big joints `kp=2400/2600/1700`, `kv=62/68/36` vs our uniform `400/14` — ~6× on the big
+joints; the `6000/80` figure is the reference's *old Cartesian* `scene.py` baseline, **not** the
+RGB rig that scores 99.9%). Our benchmark instead passes **14 joint targets** straight into
 **pure-PD position actuators** (`ctrl==target`, no feedforward, single step), so the policy must do its
 own IK and calibrate open-loop choreography against laggy dynamics. `ctrl==target` is a self-imposed
 audit assertion here, **not** a challenge requirement, and is removable.
@@ -174,11 +176,17 @@ Catching up to 99.9% therefore means aligning the workcell (arm bases + stiff en
 **and** porting the reference's Cartesian, no-transfer choreography — a full rebuild, not a
 parameter tweak.
 
-**Camera resolution gap (decisive):** the reference overhead camera renders **2048×1152**
-(wrist 144×192); our benchmark feeds the policy **240×320**. That is ~28× more visual pixels,
-so the reference's pose estimation is far more accurate. Combined with the compact arms and
-stiff servo, the reference's 99.9% is on a **substantially easier setup** than ours. Our 99.5%
-on the harder low-res / wide-arm / soft-servo workcell is not directly comparable to it.
+**Camera resolution — we follow the official spec; the reference deviates.** The original
+INTACT-Zero observation is **three 320×240 RGB cameras** (head + left/right wrist). Our benchmark
+feeds exactly that: all three cameras render at **240×320** (H×W = 320×240 W×H), inherited from
+[brian-muen/2265](https://github.com/brian-muen/2265) — our `scene.py`/`rig.py` are a direct fork
+(identical `mj.Renderer(height=240, width=320)`, head-camera pose and `240*320*3` FFI contract),
+and 2265's `rig.py` states the pose is estimated from *"INTACT-Zero's 320x240 head view."*
+The reference myjepa instead renders its overhead camera at **2048×1152** (wrist 144×192) —
+**~28× more pixels than the official spec**, a deliberate deviation. More pixels do ease pose
+estimation, so the reference's 99.9% is partly on a **non-spec, easier observation setup**; our
+99.5% is on the **official-resolution** workcell (also wider arms + soft servo). The two are not
+directly comparable — and our resolution is *not* a knob we lowered, it **is** the spec itself.
 
 ## Constraints & FFI protocol
 
