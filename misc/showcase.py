@@ -88,6 +88,32 @@ def main() -> None:
                     str(MEDIA / "five-tiles.jpg")], capture_output=True, text=True)
     print("wrote", out, "duration", round(dur(out), 2), "s")
 
+    # five individual per-task videos (each <= 25 s), same styling
+    FULL = {"jepa": "01  JEPA arrangement", "cube_turn": "02  Cube face turn",
+            "marker_insertion": "03  Marker insertion", "airpods_insertion": "04  Earbuds + lid",
+            "jepa_perturbation": "05  JEPA recovery"}
+    for t, label, rate, p in TILES:
+        k = 2 * p
+        nf = txt(f"sname_{t}", FULL[t])
+        sf = txt(f"sstat_{t}", f"\u2713 {rate}   {p}\u00d7 {'real-time' if p == 1 else 'speed'}")
+        bf = txt(f"sbrand_{t}", "jepa")
+        cf = txt(f"sctx_{t}", "held-out perturbed \u00b7 1000 trials/task")
+        ch = (f"[0:v]scale=800:600,setpts=PTS/{k},fps=25,pad=1280:720:240:70:color={BG},"
+              + dt(BOLD, nf, 34, WHITE, 60, 22) + ","
+              + dt(BOLD, bf, 34, MINT, "w-tw-60", 22) + ","
+              + dt(BOLD, sf, 30, MINT, 60, 676) + ","
+              + dt(FONT, cf, 22, GRAY, "w-tw-60", 682) + "[out]")
+        so = MEDIA / f"solo_{t}.mp4"
+        cmd = [FF, "-y", "-i", str(MEDIA / f"{t}.mp4"), "-filter_complex", ch, "-map", "[out]",
+               "-t", f"{real[t]:.3f}", "-r", "25", "-c:v", "libx264", "-preset", "medium",
+               "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(so)]
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode != 0:
+            print(r.stderr[-2000:]); raise SystemExit(r.returncode)
+        subprocess.run([FF, "-y", "-ss", f"{real[t]*0.8:.2f}", "-i", str(so), "-vframes", "1",
+                        str(MEDIA / f"solo_{t}.jpg")], capture_output=True, text=True)
+        print("wrote", so, round(dur(so), 2), "s")
+
 
 if __name__ == "__main__":
     main()
