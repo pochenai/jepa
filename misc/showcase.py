@@ -55,17 +55,19 @@ def main() -> None:
         k = 2 * p; pad = max(0.0, tmax - real[t])
         nf = txt(f"name{i}", label)
         sf = txt(f"stat{i}", f"\u2713 {rate}   {p}\u00d7")
-        g = (f"[{i}:v]scale=384:288,setpts=PTS/{k},fps=25,"
+        g = (f"[{i}:v]crop=640:360:0:120,setpts=PTS/{k},fps=25,"
              f"tpad=stop_mode=clone:stop_duration={pad:.3f},"
-             f"pad=384:360:0:36:color={BG},"
-             + dt(BOLD, nf, 20, WHITE, 12, 9) + ","
-             + dt(BOLD, sf, 22, MINT, 12, 329) + f"[t{i}]")
+             f"pad=640:440:0:40:color={BG},"
+             + dt(BOLD, nf, 26, WHITE, 16, 10) + ","
+             + dt(BOLD, sf, 28, MINT, 16, 404) + f"[t{i}]")
         graphs.append(g); labels.append(f"[t{i}]")
 
-    row = "".join(labels) + "hstack=inputs=5[row]"
-    chain = ";".join(graphs + [row])
+    top = "[t0][t1][t2]hstack=inputs=3,pad=1920:460:0:0:color=" + BG + "[top]"
+    bot = "[t3][t4]hstack=inputs=2,pad=1920:440:320:0:color=" + BG + "[bot]"
+    grid = "[top][bot]vstack=inputs=2,pad=1920:940:0:20:color=" + BG + "[out]"
+    chain = ";".join(graphs + [top, bot, grid])
     out = MEDIA / "five-tiles.mp4"
-    cmd = [FF, "-y", *inputs, "-filter_complex", chain, "-map", "[row]",
+    cmd = [FF, "-y", *inputs, "-filter_complex", chain, "-map", "[out]",
            "-t", f"{tmax:.3f}", "-r", "25", "-c:v", "libx264", "-preset", "medium",
            "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out)]
     r = subprocess.run(cmd, capture_output=True, text=True)
